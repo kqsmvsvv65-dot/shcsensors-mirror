@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: /sitemap.xml
+Sitemap: https://kqsmvsvv65-dot.github.io/shcsensors-mirror/sitemap.xml
