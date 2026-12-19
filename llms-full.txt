@@ -1,0 +1,369 @@
+# XASHC — full specification tables
+
+## Pressure Transmitters
+### SHC30 Industrial Pressure Transmitter
+- URL: https://shcsensors.com/product/shc30-industrial-pressure-transmitter/
+- Summary: 2088 style die-cast aluminium housing, -100 kPa to 100 MPa, LED or LCD display option, IP65, built for process control.
+- Measuring range: -100 kPa ... 0~1 kPa ... 100 MPa
+- Pressure type: Gauge, absolute, sealed gauge
+- Supply voltage: 24 VDC, 12 VDC
+- Output signal: 4-20 mA, 1-5 V, 0-5 V, 0-10 V
+- Compensation temperature: -10 ~ 70 degC
+- Working temperature: -20 ~ 85 degC
+- Storage temperature: -40 ~ 125 degC
+- Zero / sensitivity drift: <= +/-1.5 %FS
+- Overload capacity: 150 %FS
+- Accuracy: 0.1, 0.25, 0.5 %FS optional
+- Load capacity: 750 ohm at 24 VDC, 4-20 mA
+- Long-term stability: +/-0.2 %FS/year
+- Housing material: Die-cast aluminium, low copper
+- Wetted material: 304 SS thread, 316L SS sensor
+- Protection class: IP65
+- Process connection: C1 M20x1.5 / C2 G1/2 / C3 NPT1/2
+- Electrical connection: K5 2088 housing
+- Display: M1 LED / M2 LCD
+- Accuracy code: P1 0.5% / P2 0.25% / P3 0.1%
+- Options: I intrinsically safe Exia IIC T6 / E anti-vibration / G pressure shock / Y other
+
+### SHC20/21 Explosion-proof Pressure Transmitter
+- URL: https://shcsensors.com/product/shc20-21-explosion-proof-pressure-transmitter/
+- Summary: All-welded stainless transmitter certified Exd IIC T6 and Exia IIC T6, -100 kPa to 100 MPa, IP68, for gas and fuel stations.
+- Measuring range: -100 kPa ... 0~20 kPa ... 100 MPa
+- Pressure type: Gauge, absolute, sealed gauge
+- Supply voltage: 24 VDC, 12 VDC
+- Output signal: 4-20 mA, 1-5 V, 0-5 V, 0-10 V
+- Compensation temperature: -10 ~ 70 degC
+- Working temperature: -20 ~ 85 degC
+- Storage temperature: -40 ~ 125 degC
+- Zero / sensitivity drift: <= +/-1.5 %FS
+- Overload capacity: 150 %FS
+- Accuracy: 0.1, 0.25, 0.5 %FS optional
+- Load capacity: 750 ohm at 24 VDC, 4-20 mA
+- Long-term stability: +/-0.2 %FS/year
+- Wetted material: 304 SS thread, 316L SS sensor
+- Protection class: IP68
+- Ex marking: Exd IIC T6, Exia IIC T6
+- Process connection: C1 M20x1.5 / C2 G1/2 / C3 NPT1/2
+- Electrical connection: K1 direct cable
+- Accuracy code: P1 0.5% / P2 0.25% / P3 0.1%
+- Options: I intrinsically safe Exia IIC T6 / D diaphragm seal / E anti-vibration
+
+### SHC16 Flush Diaphragm Pressure Transmitter
+- URL: https://shcsensors.com/product/shc16-flush-diaphragm-pressure-transmitter/
+- Summary: Sanitary flush diaphragm transmitter with 316L diaphragm and clamp connection, designed for viscous, clogging and hygienic media.
+- Measuring range: -100 kPa ... 0~20 kPa ... 20 MPa
+- Pressure type: Gauge, absolute, sealed gauge
+- Supply voltage: 24 VDC, 12 VDC
+- Output signal: 4-20 mA, 1-5 V, 0-5 V, 0-10 V
+- Compensation temperature: -10 ~ 70 degC
+- Working temperature: -20 ~ 85 degC (standard); 0 ~ 150 degC or 0 ~ 300 degC (high temperature)
+- Storage temperature: -40 ~ 125 degC
+- Zero / sensitivity drift: <= +/-2 %FS
+- Overload capacity: 150 %FS
+- Accuracy: 0.1, 0.25, 0.5 %FS optional
+- Load capacity: 750 ohm at 24 VDC, 4-20 mA
+- Long-term stability: +/-0.2 %FS/year
+- Insulation: 100 MOhm / 250 VDC
+- Wetted material: 304 SS thread and clamp, 316L SS diaphragm
+- Protection class: IP65
+- Process connection: C1 M20x1.5 / C2 G1/2 / C3 2 inch clamp / C4 2.5 inch clamp
+- Electrical connection: K1 direct cable / K2 Hirschmann / K3 Hirschmann with display / K4 aviation plug / K5 2088 housing
+- Accuracy code: P1 0.5% / P2 0.25% / P3 0.1%
+- Options: I intrinsically safe Exia IIC T6 / D diaphragm seal / E anti-vibration / G pressure shock / Y other
+
+### SHC10D Miniature Pressure Transmitter
+- URL: https://shcsensors.com/product/shc10d-miniature-pressure-transmitter/
+- Summary: Compact all-welded pressure transmitter for tight spaces, -100 kPa to 100 MPa, IP65/IP67, ratiometric output available.
+- Measuring range: -100 kPa ... 0~100 kPa ... 100 MPa
+- Pressure type: Gauge, absolute, sealed gauge
+- Supply voltage: 24 VDC, 12 VDC
+- Output signal: 4-20 mA, 1-5 V, 0-5 V, 0-10 V, 0.5-4.5 V
+- Compensation temperature: -10 ~ 70 degC
+- Working temperature: -20 ~ 85 degC
+- Storage temperature: -40 ~ 125 degC
+- Zero / sensitivity drift: <= +/-1.5 %FS
+- Overload capacity: 150 %FS
+- Accuracy: 0.1, 0.25, 0.5 %FS optional
+- Load capacity: 750 ohm at 24 VDC, 4-20 mA
+- Long-term stability: +/-0.2 %FS/year
+- Insulation: 100 MOhm / 250 VDC
+- Wetted material: 304 SS thread, 316L SS sensor
+- Protection class: IP65, IP67
+- Process connection: C1 G1/4 / C2 NPT1/4 / C3 PT1/4 / C4 M12x1.5 / C5 7/16-20UNF
+- Electrical connection: K1 direct cable / K2 Hirschmann / K3 Packard / K4 aviation plug
+- Accuracy code: P1 0.5% / P2 0.25% / P3 0.1%
+- Options: I intrinsically safe Exia IIC T6 / E anti-vibration / G pressure shock / Y other
+
+### SHC10 General Purpose Pressure Transmitter
+- URL: https://shcsensors.com/product/shc10-general-purpose-pressure-transmitter/
+- Summary: All-stainless diffused silicon pressure transmitter, -100 kPa to 100 MPa, 4-20 mA or voltage output, IP65.
+- Measuring range: -100 kPa ... 0~1 kPa ... 100 MPa
+- Pressure type: Gauge, absolute, sealed gauge
+- Supply voltage: 24 VDC, 12 VDC
+- Output signal: 4-20 mA, 1-5 V, 0-5 V, 0-10 V
+- Compensation temperature: -10 ~ 70 degC
+- Working temperature: -20 ~ 85 degC
+- Storage temperature: -40 ~ 125 degC
+- Zero / sensitivity drift: <= +/-1.5 %FS
+- Overload capacity: 150 %FS
+- Accuracy: 0.1, 0.25, 0.5 %FS optional
+- Load capacity: 750 ohm at 24 VDC, 4-20 mA
+- Long-term stability: +/-0.2 %FS/year
+- Response time: <= 1 ms
+- Insulation: 100 MOhm / 250 VDC
+- Wetted material: 304 SS thread, 316L SS sensor
+- Protection class: IP65
+- Process connection: C1 M20x1.5 / C2 G1/2 / C3 NPT1/2
+- Electrical connection: K1 direct cable / K2 Hirschmann / K3 Hirschmann with display / K4 aviation plug
+- Accuracy code: P1 0.5% / P2 0.25% / P3 0.1%
+- Options: I intrinsically safe Exia IIC T6 / D diaphragm seal / E anti-vibration / G pressure shock / Y other
+
+## Differential Pressure
+### SHC42 Micro Differential Pressure Transmitter
+- URL: https://shcsensors.com/product/shc42-micro-differential-pressure-transmitter/
+- Summary: Aluminium alloy micro differential pressure transmitter, -100 kPa to 600 kPa, M10 ports, IP65, for building and boiler draught measurement.
+- Measuring range: -100 kPa ... 0~0.5 kPa ... 600 kPa
+- Pressure type: Differential pressure
+- Supply voltage: 24 VDC, 12 VDC
+- Output signal: 4-20 mA, 1-5 V, 0-5 V, 0-10 V
+- Compensation temperature: 0 ~ 50 degC
+- Working temperature: -10 ~ 60 degC
+- Storage temperature: -40 ~ 125 degC
+- Zero / sensitivity drift: <= +/-1.5 %FS
+- Overload capacity: 150 %FS
+- Accuracy: 0.5 %FS
+- Load capacity: 750 ohm at 24 VDC, 4-20 mA
+- Long-term stability: +/-0.2 %FS/year
+- Housing material: Aluminium alloy
+- Media compatibility: Clean, dry non-corrosive gases and liquids compatible with aluminium
+- Protection class: IP65
+- Process connection: C1 M10x1
+- Electrical connection: K1 direct cable
+- Accuracy code: P1 0.5% / P2 1% / P3 3%
+- Options: I intrinsically safe Exia IIC T6 / E anti-vibration / G pressure shock
+
+### SHC40 Differential Pressure Transmitter
+- URL: https://shcsensors.com/product/shc40-differential-pressure-transmitter/
+- Summary: All-stainless differential pressure transmitter, 0-20 kPa to 5 MPa, 20 MPa static pressure, 4-20 mA or voltage output, IP65.
+- Measuring range: 0 ~ 20 kPa ... 5 MPa
+- Static pressure: <= 20 MPa
+- Pressure type: Differential pressure
+- Supply voltage: 24 VDC, 12 VDC
+- Output signal: 4-20 mA, 1-5 V, 0-5 V, 0-10 V
+- Compensation temperature: -10 ~ 70 degC
+- Working temperature: -20 ~ 85 degC
+- Storage temperature: -40 ~ 125 degC
+- Zero / sensitivity drift: <= +/-1.5 %FS
+- Overload capacity: 150 %FS
+- Accuracy: 0.1, 0.25, 0.5 %FS optional
+- Load capacity: 750 ohm at 24 VDC, 4-20 mA
+- Long-term stability: +/-0.2 %FS/year
+- Wetted material: 304 SS thread, 316L SS sensor
+- Protection class: IP65
+- Process connection: C1 M20x1.5 / C2 G1/2 / C3 NPT1/2
+- Electrical connection: K1 direct cable / K2 Hirschmann / K3 Hirschmann with display / K4 aviation plug / K5 2088 housing
+- Accuracy code: P1 0.5% / P2 0.25% / P3 0.1%
+- Options: I intrinsically safe Exia IIC T6 / D diaphragm seal / E anti-vibration / G pressure shock
+
+### SHC1151/3051 Capacitance Smart Transmitter
+- URL: https://shcsensors.com/product/shc1151-3051-capacitance-smart-transmitter/
+- Summary: HART smart differential pressure transmitter, 4-20 mA, up to 14 MPa static pressure, 316L, Hastelloy C or Monel wetted parts.
+- Output signal: 4-20 mA, 1-5 V, 4-20 mA + HART
+- Range codes: A1 0-1.3~7.5 kPa / A2 0-6.2~37.4 kPa / A3 0-31.1~186.8 kPa / A4 0-117~690 kPa / A5 0-345~2068 kPa / A6 0-1170~6890 kPa
+- Max working pressure: E1 4 MPa / E2 10 MPa / E3 14 MPa
+- Wetted materials: J1 316L all / J2 316L + Hastelloy C / J3 316L + Monel / J4 Hastelloy C all / J5 Hastelloy C + Tantalum / J6 Monel all
+- Process connection: NPT1/2 on the manifold
+- Electrical connection: M20x1.5
+- Housing: Low copper die-cast aluminium
+- Weight: Approx. 5 kg without accessories
+- Power influence: Less than 0.005 %/V of output span
+- Range: A1 to A6
+- Output: B1 4-20 mA / B2 1-5 V / B3 4-20 mA + HART
+- Material: J1 to J6
+- Pressure rating: E1 4 MPa / E2 10 MPa / E3 14 MPa
+- Options: M1 digital display / M3 pointer display / D flameproof / I intrinsically safe / S stainless 3-valve manifold
+
+## Liquid Level Transmitters
+### HC-303 Anti-corrosion Level Transmitter
+- URL: https://shcsensors.com/product/hc-303-anticorrosion-level-transmitter/
+- Summary: PTFE probe submersible level transmitter with ceramic capacitive sensor, 0-1 m to 10 m H2O, IP68, for acids, alkalis and brine.
+- Measuring range: 0 ~ 1 m ... 10 m H2O
+- Pressure type: Gauge
+- Supply voltage: 24 VDC, 12 VDC
+- Output signal: 4-20 mA, 1-5 V, 0-5 V, 0-10 V
+- Compensation temperature: 0 ~ 70 degC
+- Medium temperature: 0 ~ 80 degC
+- Storage temperature: -40 ~ 125 degC
+- Zero / sensitivity drift: <= +/-1.5 %FS
+- Overload capacity: 150 %FS
+- Accuracy: 0.5 %FS
+- Load capacity: 750 ohm at 24 VDC, 4-20 mA
+- Long-term stability: +/-0.2 %FS/year
+- Wetted material: PTFE probe, ceramic sensor diaphragm
+- Protection class: IP68
+- Range: 2 m H2O default, up to 10 m H2O on request
+- Supply: V1 24 V / V2 12 V
+- Output: B1 4-20 mA / B2 1-5 V / B3 0-5 V / B4 0-10 V
+- Electrical connection: K1 direct cable
+- Options: P1 0.5% / P2 1% / Y other
+
+### HC-302 Lightning Protected Level Transmitter
+- URL: https://shcsensors.com/product/hc-302-lightning-protected-level-transmitter/
+- Summary: Submersible level transmitter with three-stage lightning protection, 0-0.5 m to 200 m H2O, IP68, for outdoor wells and reservoirs.
+- Measuring range: 0 ~ 0.5 m ... 200 m H2O
+- Pressure type: Gauge, absolute
+- Supply voltage: 24 VDC, 12 VDC
+- Output signal: 4-20 mA, 1-5 V, 0-5 V, 0-10 V
+- Compensation temperature: 0 ~ 70 degC
+- Medium temperature: 0 ~ 100 degC
+- Storage temperature: -40 ~ 125 degC
+- Zero / sensitivity drift: <= +/-1.5 %FS
+- Overload capacity: 150 %FS
+- Accuracy: 0.1, 0.25, 0.5 %FS optional
+- Load capacity: 750 ohm at 24 VDC, 4-20 mA
+- Long-term stability: +/-0.2 %FS/year
+- Surge protection: Three-stage lightning protection
+- Material: Low copper aluminium junction box, all stainless steel probe
+- Protection class: IP68
+- Range: 5 m H2O default, up to 200 m H2O on request
+- Supply: V1 24 V / V2 12 V
+- Output: B1 4-20 mA / B2 1-5 V / B3 0-5 V / B4 0-10 V
+- Electrical connection: K1 direct cable / K5 2088 housing / K6 standard housing
+- Options: P1 0.5% / P2 0.25% / P3 0.1% / M1 LED / M2 LCD / I Exia IIC T6 / Y other
+
+### HC-302G Gas-collecting Cylinder Level Transmitter
+- URL: https://shcsensors.com/product/hc-302g-gas-collecting-level-transmitter/
+- Summary: Bell-jar level transmitter with stainless bell and capillary, isolates the sensor from corrosive or high-temperature liquids, IP68.
+- Measuring range: 0 ~ 1 m ... 20 m H2O
+- Pressure type: Gauge
+- Supply voltage: 24 VDC, 12 VDC
+- Output signal: 4-20 mA, 1-5 V, 0-5 V, 0-10 V
+- Compensation temperature: 0 ~ 70 degC
+- Medium temperature: -20 ~ 150 degC
+- Storage temperature: -40 ~ 125 degC
+- Zero / sensitivity drift: <= +/-2 %FS
+- Overload capacity: 150 %FS
+- Accuracy: 0.1, 0.25, 0.5 %FS optional
+- Load capacity: 750 ohm at 24 VDC, 4-20 mA
+- Long-term stability: +/-0.2 %FS/year
+- Material: Low copper aluminium box, stainless bell and capillary
+- Protection class: IP68
+- Range: 2 m H2O default, up to 20 m H2O on request
+- Supply: V1 24 V / V2 12 V
+- Output: B1 4-20 mA / B2 1-5 V / B3 0-5 V / B4 0-10 V
+- Electrical connection: K5 2088 housing
+- Options: P1 0.5% / P2 0.25% / P3 0.1% / M1 LED / M2 LCD / I Exia IIC T6 / Y other
+
+### HC-301 Submersible Liquid Level Transmitter
+- URL: https://shcsensors.com/product/hc-301-submersible-liquid-level-transmitter/
+- Summary: IP68 submersible level transmitter, 0-0.5 m to 200 m H2O, stainless steel probe, for tanks, wells, rivers and seawater.
+- Measuring range: 0 ~ 0.5 m ... 200 m H2O
+- Pressure type: Gauge, absolute
+- Supply voltage: 24 VDC, 12 VDC
+- Output signal: 4-20 mA, 1-5 V, 0-5 V, 0-10 V
+- Compensation temperature: 0 ~ 70 degC
+- Medium temperature: 0 ~ 100 degC
+- Storage temperature: -40 ~ 125 degC
+- Zero / sensitivity drift: <= +/-1.5 %FS
+- Overload capacity: 150 %FS
+- Accuracy: 0.1, 0.25, 0.5 %FS optional
+- Load capacity: 750 ohm at 24 VDC, 4-20 mA
+- Long-term stability: +/-0.2 %FS/year
+- Response time: <= 1 ms
+- Insulation: 100 MOhm / 250 VDC
+- Material: Low copper aluminium junction box, all stainless steel probe
+- Protection class: IP68
+- Range: 5 m H2O default, up to 200 m H2O on request
+- Supply: V1 24 V / V2 12 V
+- Output: B1 4-20 mA / B2 1-5 V / B3 0-5 V / B4 0-10 V
+- Electrical connection: K1 direct cable / K5 2088 housing / K6 standard housing
+- Options: P1 0.5% / P2 0.25% / P3 0.1% / M1 LED / M2 LCD / I Exia IIC T6 / Y other
+
+## Temperature Transmitters
+### SBW Explosion-proof Temperature Transmitter
+- URL: https://shcsensors.com/product/sbw-explosion-proof-temperature-transmitter/
+- Summary: Exia IIC T6 intrinsically safe temperature transmitter, -50 to 600 degC, Pt100 or Pt1000, IP65 / IP68, M20x1.5 connection.
+- Measuring range: -50 ~ 600 degC
+- Sensing element: Pt100, Pt1000
+- Supply voltage: 24 VDC, 12 VDC
+- Output signal: 4-20 mA, 1-5 V, 0-5 V, 0-10 V
+- Accuracy: Class A, Class B
+- Ex marking: Exia IIC T6
+- Probe diameter: 8 mm
+- Probe material: 316L stainless steel
+- Process connection: M20x1.5
+- Load capacity: 750 ohm at 24 VDC, 4-20 mA
+- Insulation: 100 MOhm / 250 VDC
+- Protection class: IP65 / IP68
+- Range: 0~100 degC default, custom ranges available
+- Element: E1 Pt100 / E2 Pt1000
+- Output: B1 4-20 mA / B2 1-5 V / B3 0-5 V / B4 0-10 V
+- Protection: W1 IP65 / W2 IP68
+- Options: I intrinsically safe Exia IIC T6 / Y other
+
+### SBYW Integrated Temperature Transmitter
+- URL: https://shcsensors.com/product/sbyw-integrated-temperature-transmitter/
+- Summary: Integrated RTD temperature transmitter, -50 to 600 degC, 4-20 mA, 1-5 V, 0-5 V or 0-10 V output, Pt100 or Pt1000 probe.
+- Measuring range: -50 ~ 600 degC
+- Sensing element: Pt100, Pt1000
+- Supply voltage: 24 VDC, 12 VDC
+- Output signal: 4-20 mA, 1-5 V, 0-5 V, 0-10 V
+- Accuracy: Class A, Class B
+- Probe diameter: 8 mm
+- Insertion length: 10 mm minimum, custom lengths available
+- Probe material: 316L stainless steel
+- Process connection: M20x1.5, G1/2, NPT1/2 or flange
+- Load capacity: 750 ohm at 24 VDC, 4-20 mA
+- Insulation: 100 MOhm / 250 VDC
+- Protection class: IP65
+- Range: 0~100 degC default, custom ranges available
+- Element: E1 Pt100 / E2 Pt1000
+- Output: B1 4-20 mA / B2 1-5 V / B3 0-5 V / B4 0-10 V
+- Insertion length: L100 mm default, specified in the model code
+- Options: I intrinsically safe Exia IIC T6 / Y other
+
+## Gauges & Switches
+### HC-BPK-2 Intelligent Pressure Switch
+- URL: https://shcsensors.com/product/hc-bpk-2-intelligent-pressure-switch/
+- Summary: Digital pressure switch with 4-20 mA output and 1 or 2 PNP/NPN switch outputs, -100 kPa to 100 MPa, 4-digit LED, 1.2 A rating.
+- Measuring range: -100 kPa ... 0~10 kPa ... 100 MPa
+- Pressure type: Gauge, absolute
+- Supply voltage: 24 VDC
+- Output signal: 4-20 mA
+- Switch output: 1 or 2 channels, PNP / NPN
+- Switch rating: 1.2 A
+- Display: 4-digit LED
+- Accuracy: 0.5 %FS
+- Compensation temperature: 0 ~ 50 degC
+- Working temperature: -20 ~ 70 degC
+- Storage temperature: -40 ~ 85 degC
+- Overload capacity: 150 %FS
+- Long-term stability: +/-0.2 %FS/year
+- Wetted material: 316L stainless steel diaphragm, 304 SS thread
+- Process connection: M20x1.5, G1/4, G1/2, NPT1/2
+- Protection class: IP65
+- Process connection: C1 M20x1.5 / C2 G1/4 / C3 G1/2 / C4 NPT1/2
+- Switch output: S1 one PNP / S2 two PNP / S3 one NPN / S4 two NPN
+- Options: I intrinsically safe Exia IIC T6 / Y other
+
+### SHC500 Digital Pressure Gauge
+- URL: https://shcsensors.com/product/shc500-digital-pressure-gauge/
+- Summary: Battery-powered digital pressure gauge, -100 kPa to 100 MPa, 5-digit LCD, 3.6 V lithium battery, stainless steel wetted parts.
+- Measuring range: -100 kPa ... 0~10 kPa ... 100 MPa
+- Pressure type: Gauge, absolute
+- Display: 5-digit LCD, backlight
+- Accuracy: 0.1, 0.25, 0.5 %FS optional
+- Power supply: 3.6 V lithium battery
+- Battery life: Approx. 1 year at low sampling rate
+- Compensation temperature: 0 ~ 50 degC
+- Working temperature: -20 ~ 70 degC
+- Storage temperature: -40 ~ 85 degC
+- Overload capacity: 150 %FS
+- Long-term stability: +/-0.2 %FS/year
+- Wetted material: 316L stainless steel diaphragm, 304 SS thread
+- Process connection: M20x1.5, G1/4, G1/2, NPT1/2
+- Protection class: IP65
+- Process connection: C1 M20x1.5 / C2 G1/4 / C3 G1/2 / C4 NPT1/2
+- Accuracy code: P1 0.5% / P2 0.25% / P3 0.1%
+- Options: I intrinsically safe Exia IIC T6 / Y other
+

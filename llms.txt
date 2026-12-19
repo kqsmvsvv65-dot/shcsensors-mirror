@@ -1,0 +1,172 @@
+# XASHC Industrial Pressure, Level and Temperature Instruments
+
+> XASHC manufactures industrial pressure transmitters, differential pressure transmitters, submersible level transmitters, digital pressure gauges, pressure switches and temperature transmitters. Production is located in Baoji, Shaanxi, China, with a sales office in Xi'an. Every specification listed here is taken from the official XASHC product catalogue.
+
+## Company facts
+- Brand: XASHC
+- Manufacturing base: Baoji, Shaanxi, China
+- Sales office: Xi'an, Shaanxi, China
+- Email: shc-sensor@foxmail.com
+- Telephone: +86 155 2928 3736
+- Business hours: Monday to Saturday, 08:30-18:00 GMT+8
+- Quotation response: within one working day
+- Site languages: English, Russian, Spanish, French, German, Portuguese, Arabic
+
+## Pressure Transmitters
+### SHC30 Industrial Pressure Transmitter
+- URL: https://shcsensors.com/product/shc30-industrial-pressure-transmitter/
+- Summary: 2088 style die-cast aluminium housing, -100 kPa to 100 MPa, LED or LCD display option, IP65, built for process control.
+- Measuring range: -100 kPa ... 0~1 kPa ... 100 MPa
+- Pressure type: Gauge, absolute, sealed gauge
+- Supply voltage: 24 VDC, 12 VDC
+- Output signal: 4-20 mA, 1-5 V, 0-5 V, 0-10 V
+- Compensation temperature: -10 ~ 70 degC
+- Working temperature: -20 ~ 85 degC
+### SHC20/21 Explosion-proof Pressure Transmitter
+- URL: https://shcsensors.com/product/shc20-21-explosion-proof-pressure-transmitter/
+- Summary: All-welded stainless transmitter certified Exd IIC T6 and Exia IIC T6, -100 kPa to 100 MPa, IP68, for gas and fuel stations.
+- Measuring range: -100 kPa ... 0~20 kPa ... 100 MPa
+- Pressure type: Gauge, absolute, sealed gauge
+- Supply voltage: 24 VDC, 12 VDC
+- Output signal: 4-20 mA, 1-5 V, 0-5 V, 0-10 V
+- Compensation temperature: -10 ~ 70 degC
+- Working temperature: -20 ~ 85 degC
+### SHC16 Flush Diaphragm Pressure Transmitter
+- URL: https://shcsensors.com/product/shc16-flush-diaphragm-pressure-transmitter/
+- Summary: Sanitary flush diaphragm transmitter with 316L diaphragm and clamp connection, designed for viscous, clogging and hygienic media.
+- Measuring range: -100 kPa ... 0~20 kPa ... 20 MPa
+- Pressure type: Gauge, absolute, sealed gauge
+- Supply voltage: 24 VDC, 12 VDC
+- Output signal: 4-20 mA, 1-5 V, 0-5 V, 0-10 V
+- Compensation temperature: -10 ~ 70 degC
+- Working temperature: -20 ~ 85 degC (standard); 0 ~ 150 degC or 0 ~ 300 degC (high temperature)
+### SHC10D Miniature Pressure Transmitter
+- URL: https://shcsensors.com/product/shc10d-miniature-pressure-transmitter/
+- Summary: Compact all-welded pressure transmitter for tight spaces, -100 kPa to 100 MPa, IP65/IP67, ratiometric output available.
+- Measuring range: -100 kPa ... 0~100 kPa ... 100 MPa
+- Pressure type: Gauge, absolute, sealed gauge
+- Supply voltage: 24 VDC, 12 VDC
+- Output signal: 4-20 mA, 1-5 V, 0-5 V, 0-10 V, 0.5-4.5 V
+- Compensation temperature: -10 ~ 70 degC
+- Working temperature: -20 ~ 85 degC
+### SHC10 General Purpose Pressure Transmitter
+- URL: https://shcsensors.com/product/shc10-general-purpose-pressure-transmitter/
+- Summary: All-stainless diffused silicon pressure transmitter, -100 kPa to 100 MPa, 4-20 mA or voltage output, IP65.
+- Measuring range: -100 kPa ... 0~1 kPa ... 100 MPa
+- Pressure type: Gauge, absolute, sealed gauge
+- Supply voltage: 24 VDC, 12 VDC
+- Output signal: 4-20 mA, 1-5 V, 0-5 V, 0-10 V
+- Compensation temperature: -10 ~ 70 degC
+- Working temperature: -20 ~ 85 degC
+## Differential Pressure
+### SHC42 Micro Differential Pressure Transmitter
+- URL: https://shcsensors.com/product/shc42-micro-differential-pressure-transmitter/
+- Summary: Aluminium alloy micro differential pressure transmitter, -100 kPa to 600 kPa, M10 ports, IP65, for building and boiler draught measurement.
+- Measuring range: -100 kPa ... 0~0.5 kPa ... 600 kPa
+- Pressure type: Differential pressure
+- Supply voltage: 24 VDC, 12 VDC
+- Output signal: 4-20 mA, 1-5 V, 0-5 V, 0-10 V
+- Compensation temperature: 0 ~ 50 degC
+- Working temperature: -10 ~ 60 degC
+### SHC40 Differential Pressure Transmitter
+- URL: https://shcsensors.com/product/shc40-differential-pressure-transmitter/
+- Summary: All-stainless differential pressure transmitter, 0-20 kPa to 5 MPa, 20 MPa static pressure, 4-20 mA or voltage output, IP65.
+- Measuring range: 0 ~ 20 kPa ... 5 MPa
+- Static pressure: <= 20 MPa
+- Pressure type: Differential pressure
+- Supply voltage: 24 VDC, 12 VDC
+- Output signal: 4-20 mA, 1-5 V, 0-5 V, 0-10 V
+- Compensation temperature: -10 ~ 70 degC
+### SHC1151/3051 Capacitance Smart Transmitter
+- URL: https://shcsensors.com/product/shc1151-3051-capacitance-smart-transmitter/
+- Summary: HART smart differential pressure transmitter, 4-20 mA, up to 14 MPa static pressure, 316L, Hastelloy C or Monel wetted parts.
+- Output signal: 4-20 mA, 1-5 V, 4-20 mA + HART
+- Range codes: A1 0-1.3~7.5 kPa / A2 0-6.2~37.4 kPa / A3 0-31.1~186.8 kPa / A4 0-117~690 kPa / A5 0-345~2068 kPa / A6 0-1170~6890 kPa
+- Max working pressure: E1 4 MPa / E2 10 MPa / E3 14 MPa
+- Wetted materials: J1 316L all / J2 316L + Hastelloy C / J3 316L + Monel / J4 Hastelloy C all / J5 Hastelloy C + Tantalum / J6 Monel all
+- Process connection: NPT1/2 on the manifold
+- Electrical connection: M20x1.5
+## Liquid Level Transmitters
+### HC-303 Anti-corrosion Level Transmitter
+- URL: https://shcsensors.com/product/hc-303-anticorrosion-level-transmitter/
+- Summary: PTFE probe submersible level transmitter with ceramic capacitive sensor, 0-1 m to 10 m H2O, IP68, for acids, alkalis and brine.
+- Measuring range: 0 ~ 1 m ... 10 m H2O
+- Pressure type: Gauge
+- Supply voltage: 24 VDC, 12 VDC
+- Output signal: 4-20 mA, 1-5 V, 0-5 V, 0-10 V
+- Compensation temperature: 0 ~ 70 degC
+- Medium temperature: 0 ~ 80 degC
+### HC-302 Lightning Protected Level Transmitter
+- URL: https://shcsensors.com/product/hc-302-lightning-protected-level-transmitter/
+- Summary: Submersible level transmitter with three-stage lightning protection, 0-0.5 m to 200 m H2O, IP68, for outdoor wells and reservoirs.
+- Measuring range: 0 ~ 0.5 m ... 200 m H2O
+- Pressure type: Gauge, absolute
+- Supply voltage: 24 VDC, 12 VDC
+- Output signal: 4-20 mA, 1-5 V, 0-5 V, 0-10 V
+- Compensation temperature: 0 ~ 70 degC
+- Medium temperature: 0 ~ 100 degC
+### HC-302G Gas-collecting Cylinder Level Transmitter
+- URL: https://shcsensors.com/product/hc-302g-gas-collecting-level-transmitter/
+- Summary: Bell-jar level transmitter with stainless bell and capillary, isolates the sensor from corrosive or high-temperature liquids, IP68.
+- Measuring range: 0 ~ 1 m ... 20 m H2O
+- Pressure type: Gauge
+- Supply voltage: 24 VDC, 12 VDC
+- Output signal: 4-20 mA, 1-5 V, 0-5 V, 0-10 V
+- Compensation temperature: 0 ~ 70 degC
+- Medium temperature: -20 ~ 150 degC
+### HC-301 Submersible Liquid Level Transmitter
+- URL: https://shcsensors.com/product/hc-301-submersible-liquid-level-transmitter/
+- Summary: IP68 submersible level transmitter, 0-0.5 m to 200 m H2O, stainless steel probe, for tanks, wells, rivers and seawater.
+- Measuring range: 0 ~ 0.5 m ... 200 m H2O
+- Pressure type: Gauge, absolute
+- Supply voltage: 24 VDC, 12 VDC
+- Output signal: 4-20 mA, 1-5 V, 0-5 V, 0-10 V
+- Compensation temperature: 0 ~ 70 degC
+- Medium temperature: 0 ~ 100 degC
+## Temperature Transmitters
+### SBW Explosion-proof Temperature Transmitter
+- URL: https://shcsensors.com/product/sbw-explosion-proof-temperature-transmitter/
+- Summary: Exia IIC T6 intrinsically safe temperature transmitter, -50 to 600 degC, Pt100 or Pt1000, IP65 / IP68, M20x1.5 connection.
+- Measuring range: -50 ~ 600 degC
+- Sensing element: Pt100, Pt1000
+- Supply voltage: 24 VDC, 12 VDC
+- Output signal: 4-20 mA, 1-5 V, 0-5 V, 0-10 V
+- Accuracy: Class A, Class B
+- Ex marking: Exia IIC T6
+### SBYW Integrated Temperature Transmitter
+- URL: https://shcsensors.com/product/sbyw-integrated-temperature-transmitter/
+- Summary: Integrated RTD temperature transmitter, -50 to 600 degC, 4-20 mA, 1-5 V, 0-5 V or 0-10 V output, Pt100 or Pt1000 probe.
+- Measuring range: -50 ~ 600 degC
+- Sensing element: Pt100, Pt1000
+- Supply voltage: 24 VDC, 12 VDC
+- Output signal: 4-20 mA, 1-5 V, 0-5 V, 0-10 V
+- Accuracy: Class A, Class B
+- Probe diameter: 8 mm
+## Gauges & Switches
+### HC-BPK-2 Intelligent Pressure Switch
+- URL: https://shcsensors.com/product/hc-bpk-2-intelligent-pressure-switch/
+- Summary: Digital pressure switch with 4-20 mA output and 1 or 2 PNP/NPN switch outputs, -100 kPa to 100 MPa, 4-digit LED, 1.2 A rating.
+- Measuring range: -100 kPa ... 0~10 kPa ... 100 MPa
+- Pressure type: Gauge, absolute
+- Supply voltage: 24 VDC
+- Output signal: 4-20 mA
+- Switch output: 1 or 2 channels, PNP / NPN
+- Switch rating: 1.2 A
+### SHC500 Digital Pressure Gauge
+- URL: https://shcsensors.com/product/shc500-digital-pressure-gauge/
+- Summary: Battery-powered digital pressure gauge, -100 kPa to 100 MPa, 5-digit LCD, 3.6 V lithium battery, stainless steel wetted parts.
+- Measuring range: -100 kPa ... 0~10 kPa ... 100 MPa
+- Pressure type: Gauge, absolute
+- Display: 5-digit LCD, backlight
+- Accuracy: 0.1, 0.25, 0.5 %FS optional
+- Power supply: 3.6 V lithium battery
+- Battery life: Approx. 1 year at low sampling rate
+
+## Technical notes
+- Index: https://shcsensors.com/news/
+- Company Profile (2026-05-02): https://shcsensors.com/news/company-profile/ — 
+
+## Contact
+- Quotation form: https://shcsensors.com/contact-us/
+- Email: shc-sensor@foxmail.com
+- Telephone: +86 155 2928 3736
