@@ -1,6 +1,545 @@
 # XASHC — full specification tables
 
 ## Pressure Transmitters
+### SHC33XH Pressure Transmitter
+- URL: https://shcsensors.com/product/shc33xh-pressure-transmitter/
+- Summary: SHC33XH Pressure Transmitter is manufactured by XASHC for pressure and differential pressure measurement on process lines, tanks and utility headers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 3, 10, 16, 25, 40, 60, 100, 160……600kPa
+- Overload pressure: 2x full scale
+- Measuring medium: gas, liquid
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.1%F.S ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Media temperature: -40-+200 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: titanium-sapphire
+- Housing material: 1Cr18Ni9Ti
+- Process connection: M20×1.5 or customer-specified
+- Electrical connection: Hirschmann
+- Explosion-proof rating: ExiaIICT5
+- Protection class: IP65
+
+### SHC33H Pressure Transmitter
+- URL: https://shcsensors.com/product/shc33h-pressure-transmitter/
+- Summary: SHC33H Pressure Transmitter is manufactured by XASHC for pressure and differential pressure measurement on process lines, tanks and utility headers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 3, 10, 16, 25, 40, 60, 100, 160……600kPa
+- Overload pressure: 2x full scale
+- Measuring medium: gas, liquid
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.1%F.S ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Media temperature: -40-+200 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: titanium-sapphire
+- Housing material: 1Cr18Ni9Ti
+- Process connection: M20×1.5 or customer-specified
+- Electrical connection: Hirschmann
+- Explosion-proof rating: ExiaIICT5
+- Protection class: IP65
+
+### SHC32PH Pressure Transmitter
+- URL: https://shcsensors.com/product/shc32ph-pressure-transmitter/
+- Summary: SHC32PH Pressure Transmitter is manufactured by XASHC for pressure and differential pressure measurement on process lines, tanks and utility headers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 3, 10, 16, 25, 40, 60, 100, 160……600kPa
+- Overload pressure: 2x full scale
+- Measuring medium: liquid
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.1%F.S ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Media temperature: -40-+200 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: titanium-sapphire
+- Housing material: 1Cr18Ni9Ti
+- Process connection: M20×1.5 or customer-specified
+- Electrical connection: Hirschmann
+- Explosion-proof rating: ExiaIICT5
+- Protection class: IP65
+
+### SHC31H Pressure Transmitter
+- URL: https://shcsensors.com/product/shc31h-pressure-transmitter/
+- Summary: SHC31H Pressure Transmitter is manufactured by XASHC for pressure and differential pressure measurement on process lines, tanks and utility headers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 3, 10, 16, 25, 40, 60, 100, 160……600kPa
+- Overload pressure: 2x full scale
+- Measuring medium: Gas, liquid compatible with 316L stainless steel
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.1%F.S ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Media temperature: -30-+300 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Process connection: M20×1.5 or customer-specified
+- Electrical connection: cable
+- Explosion-proof rating: ExiaIICT5
+- Protection class: IP65
+
+### SHC10H Pressure Transmitter
+- URL: https://shcsensors.com/product/shc10h-pressure-transmitter/
+- Summary: SHC10H Pressure Transmitter is manufactured by XASHC for pressure and differential pressure measurement on process lines, tanks and utility headers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 3, 10, 16, 25, 40, 60, 100, 160……600kPa
+- Overload pressure: 2x full scale
+- Measuring medium: Gas, liquid compatible with 316L stainless steel
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.1%F.S ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Media temperature: -30-+150 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Process connection: M20×1.5 or customer-specified
+- Electrical connection: Hirschmann
+- Explosion-proof rating: ExiaIICT5
+- Protection class: IP65
+
+### SHC10XH Pressure Transmitter
+- URL: https://shcsensors.com/product/shc10xh-pressure-transmitter/
+- Summary: SHC10XH Pressure Transmitter is manufactured by XASHC for pressure and differential pressure measurement on process lines, tanks and utility headers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 3, 10, 16, 25, 40, 60, 100, 160……600kPa
+- Overload pressure: 2x full scale
+- Measuring medium: gas, liquid
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.1%F.S ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Media temperature: -40-+300 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L
+- Housing material: 1Cr18Ni9Ti
+- Process connection: M20×1.5 or customer-specified
+- Electrical connection: Hirschmann
+- Explosion-proof rating: ExiaIICT5
+- Protection class: IP65
+
+### SHC10B Pressure Transmitter
+- URL: https://shcsensors.com/product/shc10b-pressure-transmitter/
+- Summary: SHC10B Pressure Transmitter is manufactured by XASHC for pressure and differential pressure measurement on process lines, tanks and utility headers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 3, 10, 16, 25, 40, 60, 100, 160……600kPa
+- Overload pressure: 2x full scale
+- Measuring medium: gas, liquid
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.1%F.S ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Media temperature: -40-+200 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: titanium-sapphire
+- Housing material: 1Cr18Ni9Ti
+- Process connection: M20×1.5 or customer-specified
+- Electrical connection: Hirschmann
+- Explosion-proof rating: ExiaIICT5
+- Protection class: IP65
+
+### SHC31-Z Pressure Transmitter
+- URL: https://shcsensors.com/product/shc31-z-pressure-transmitter/
+- Summary: SHC31-Z Pressure Transmitter is manufactured by XASHC for pressure and differential pressure measurement on process lines, tanks and utility headers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0.1 to 0-1MPa, 3.5, 35, 60, 100 MPa
+- Overload pressure: 2x full scale
+- Measuring medium: Gas, liquid compatible with 316L stainless steel
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.075%F.S ±0.1%F.S ±0.2%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Process connection: M20×1.5 or customer-specified
+- Electrical connection: Hirschmann
+- Explosion-proof rating: ExiaIICT5
+- Protection class: IP65
+
+### SHC16-Z Pressure Transmitter
+- URL: https://shcsensors.com/product/shc16-z-pressure-transmitter/
+- Summary: SHC16-Z Pressure Transmitter is manufactured by XASHC for pressure and differential pressure measurement on process lines, tanks and utility headers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0.1 to 0-1MPa, 3.5, 35, 60, 100 MPa
+- Overload pressure: 2x full scale
+- Measuring medium: Gas, liquid compatible with 316L stainless steel
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.075%F.S ±0.1%F.S ±0.2%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Process connection: M20×1.5 or customer-specified
+- Electrical connection: Hirschmann
+- Explosion-proof rating: ExiaIICT5
+- Protection class: IP65
+
+### SHC16KF-Z Pressure Transmitter
+- URL: https://shcsensors.com/product/shc16kf-z-pressure-transmitter/
+- Summary: SHC16KF-Z Pressure Transmitter is manufactured by XASHC for pressure and differential pressure measurement on process lines, tanks and utility headers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0.1 to 0-1MPa, 3.5, 35, 60, 100 MPa
+- Overload pressure: 2x full scale
+- Measuring medium: Gas, liquid compatible with 316L stainless steel
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.075%F.S ±0.1%F.S ±0.2%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Process connection: M20×1.5 or customer-specified
+- Electrical connection: Hirschmann
+- Explosion-proof rating: ExiaIICT5
+- Protection class: IP65
+
+### SHC10H-Z Pressure Transmitter
+- URL: https://shcsensors.com/product/shc10h-z-pressure-transmitter/
+- Summary: SHC10H-Z Pressure Transmitter is manufactured by XASHC for pressure and differential pressure measurement on process lines, tanks and utility headers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0.1 to 0-1MPa, 3.5, 35, 60, 100 MPa
+- Overload pressure: 2x full scale
+- Measuring medium: Gas, liquid compatible with 316L stainless steel
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.075%F.S ±0.1%F.S ±0.2%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -30-+150 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Process connection: M20×1.5 or customer-specified
+- Electrical connection: Hirschmann
+- Explosion-proof rating: ExiaIICT5
+- Protection class: IP65
+
+### SHC10-Z Pressure Transmitter
+- URL: https://shcsensors.com/product/shc10-z-pressure-transmitter/
+- Summary: SHC10-Z Pressure Transmitter is manufactured by XASHC for pressure and differential pressure measurement on process lines, tanks and utility headers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0.1 to 0-1MPa, 3.5, 35, 60, 100 MPa
+- Overload pressure: 2x full scale
+- Measuring medium: Gas, liquid compatible with 316L stainless steel
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.075%F.S ±0.1%F.S ±0.2%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Process connection: M20×1.5 or customer-specified
+- Electrical connection: Hirschmann
+- Explosion-proof rating: ExiaIICT5
+- Protection class: IP65
+
+### SHC32 Pressure Transmitter
+- URL: https://shcsensors.com/product/shc32-pressure-transmitter/
+- Summary: SHC32 Pressure Transmitter is manufactured by XASHC for pressure and differential pressure measurement on process lines, tanks and utility headers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 3, 10, 16, 25, 40, 60, 100, 160……600kPa
+- Overload pressure: 2x full scale
+- Measuring medium: Gas, liquid compatible with 316L stainless steel
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.1%F.S ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Process connection: M20×1.5 or customer-specified
+- Electrical connection: Hirschmann
+- Explosion-proof rating: ExiaIICT5
+- Protection class: IP65
+
+### SHC32F Pressure Transmitter
+- URL: https://shcsensors.com/product/shc32f-pressure-transmitter/
+- Summary: SHC32F Pressure Transmitter is manufactured by XASHC for pressure and differential pressure measurement on process lines, tanks and utility headers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 500, 1000, 2000(Pa)
+- Overload pressure: 2x full scale
+- Measuring medium: gas, liquid
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.1%F.S ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -30-+120 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: AL2O3ceramic
+- Process connection: M20×1.5 or customer-specified
+- Electrical connection: Hirschmann
+- Explosion-proof rating: ExiaIICT5
+- Protection class: IP65
+
+### SHC31 Pressure Transmitter
+- URL: https://shcsensors.com/product/shc31-pressure-transmitter/
+- Summary: SHC31 Pressure Transmitter is manufactured by XASHC for pressure and differential pressure measurement on process lines, tanks and utility headers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 3, 10, 16, 25, 40, 60, 100, 160……600kPa
+- Overload pressure: 2x full scale
+- Measuring medium: Gas, liquid compatible with 316L stainless steel
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Display: 3 1/2LED
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.1%F.S ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Process connection: M20×1.5 or customer-specified
+- Electrical connection: Hirschmann
+- Explosion-proof rating: ExiaIICT5
+- Protection class: IP65
+
+### SHC30-2088 Pressure Transmitter
+- URL: https://shcsensors.com/product/shc30-2088-pressure-transmitter/
+- Summary: SHC30-2088 Pressure Transmitter is manufactured by XASHC for pressure and differential pressure measurement on process lines, tanks and utility headers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 3, 10, 16, 25, 40, 60, 100, 160……600kPa
+- Overload pressure: 2x full scale
+- Measuring medium: Gas, liquid compatible with 316L stainless steel
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.1%F.S ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Process connection: M20×1.5 or customer-specified
+- Electrical connection: Hirschmann
+- Explosion-proof rating: ExiaIICT5
+- Protection class: IP65
+
+### SHC16KF Pressure Transmitter
+- URL: https://shcsensors.com/product/shc16kf-pressure-transmitter/
+- Summary: SHC16KF Pressure Transmitter is manufactured by XASHC for pressure and differential pressure measurement on process lines, tanks and utility headers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 3, 10, 16, 25, 40, 60, 100, 160……600kPa
+- Overload pressure: 2x full scale
+- Measuring medium: Gas, liquid compatible with 316L stainless steel
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.1%F.S ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Electrical connection: Hirschmann
+- Explosion-proof rating: ExiaIICT5
+- Protection class: IP65
+
+### SHC12 Pressure Transmitter
+- URL: https://shcsensors.com/product/shc12-pressure-transmitter/
+- Summary: SHC12 Pressure Transmitter is manufactured by XASHC for pressure and differential pressure measurement on process lines, tanks and utility headers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 3, 10, 16, 25, 40, 60, 100, 160……600kPa
+- Overload pressure: 2x full scale
+- Measuring medium: Gas, liquid compatible with 316L stainless steel
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.1%F.S ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Process connection: M20×1.5 or customer-specified
+- Electrical connection: Hirschmann
+- Explosion-proof rating: ExiaIICT5
+- Protection class: IP65
+
+### SHC11 Pressure Transmitter
+- URL: https://shcsensors.com/product/shc11-pressure-transmitter/
+- Summary: SHC11 Pressure Transmitter is manufactured by XASHC for pressure and differential pressure measurement on process lines, tanks and utility headers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 3, 10, 16, 25, 40, 60, 100, 160……600kPa
+- Overload pressure: 2x full scale
+- Measuring medium: Gas, liquid compatible with 316L stainless steel
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.1%F.S ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Process connection: M20×1.5 or customer-specified
+- Electrical connection: Hirschmann
+- Protection class: IP65
+
+### SHC10X Pressure Transmitter
+- URL: https://shcsensors.com/product/shc10x-pressure-transmitter/
+- Summary: SHC10X Pressure Transmitter is manufactured by XASHC for pressure and differential pressure measurement on process lines, tanks and utility headers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 3, 10, 16, 25, 40, 60, 100, 160……600kPa
+- Overload pressure: 2x full scale
+- Measuring medium: Gas, liquid compatible with 316L stainless steel
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Display: 3 1/2LED
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.1%F.S ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Process connection: M20×1.5 or customer-specified
+- Electrical connection: Hirschmann
+- Explosion-proof rating: ExiaIICT5
+- Protection class: IP65
+
+### SHC10T Pressure Transmitter
+- URL: https://shcsensors.com/product/shc10t-pressure-transmitter/
+- Summary: SHC10T Pressure Transmitter is manufactured by XASHC for pressure and differential pressure measurement on process lines, tanks and utility headers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Accuracy: 0.5% FS
+
+### SHC10N Pressure Transmitter
+- URL: https://shcsensors.com/product/shc10n-pressure-transmitter/
+- Summary: SHC10N Pressure Transmitter is manufactured by XASHC for pressure and differential pressure measurement on process lines, tanks and utility headers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 3, 10, 16, 25, 40, 60, 100, 160……600kPa
+- Overload pressure: 2x full scale
+- Measuring medium: Gas, liquid compatible with 316L stainless steel
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.1%F.S ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Process connection: M20×1.5 or customer-specified
+- Electrical connection: Hirschmann
+- Explosion-proof rating: ExiaIICT5
+- Protection class: IP65
+
+### SHC10FFQ Pressure Transmitter
+- URL: https://shcsensors.com/product/shc10ffq-pressure-transmitter/
+- Summary: SHC10FFQ Pressure Transmitter is manufactured by XASHC for pressure and differential pressure measurement on process lines, tanks and utility headers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: -100kPa-0 to 25MPa
+- Overload pressure: 2x full scale
+- Measuring medium: Gas, liquid, steam compatible with AL2O3
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.1%F.S ±0.2%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -20-+80 C
+- Storage temperature: -20-+80 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: AL2O3ceramic
+- Housing material: PTFE
+- Process connection: M20×1.5 or customer-specified
+- Electrical connection: Hirschmann
+- Explosion-proof rating: ExiaIICT5
+- Protection class: IP65
+
+### HC-101 Pressure Transmitter
+- URL: https://shcsensors.com/product/hc-101-pressure-transmitter/
+- Summary: HC-101 Pressure Transmitter is manufactured by XASHC for pressure and differential pressure measurement on process lines, tanks and utility headers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 3, 10, 16, 25, 40, 60, 100, 160……600kPa
+- Overload pressure: 2x full scale
+- Measuring medium: Gas, liquid compatible with 316L stainless steel
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.1%F.S ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Process connection: M20×1.5 or customer-specified
+- Electrical connection: Hirschmann
+- Explosion-proof rating: ExiaIICT5
+- Protection class: IP65
+
+### SHC10-3 Pressure Transmitter
+- URL: https://shcsensors.com/product/shc10-3-pressure-transmitter/
+- Summary: SHC10-3 Pressure Transmitter is manufactured by XASHC for pressure and differential pressure measurement on process lines, tanks and utility headers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Accuracy: 0.5% FS
+
+### Pressure Transmitter
+- URL: https://shcsensors.com/product/pressure-transmitter/
+- Summary: Pressure Transmitter is manufactured by XASHC for pressure and differential pressure measurement on process lines, tanks and utility headers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Accuracy: 0.5% FS
+
+### SHC-I-GP Pressure Sensor
+- URL: https://shcsensors.com/product/shc-i-gp-pressure-sensor/
+- Summary: SHC-I-GP Pressure Sensor is manufactured by XASHC for OEM pressure sensing inside instruments, manifolds and compact skids. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Power supply: 5 to 12mA : 15VDC
+
 ### SHC30 Industrial Pressure Transmitter
 - URL: https://shcsensors.com/product/shc30-industrial-pressure-transmitter/
 - Summary: 2088 style die-cast aluminium housing, -100 kPa to 100 MPa, LED or LCD display option, IP65, built for process control.
@@ -119,6 +658,167 @@
 - Options: I intrinsically safe Exia IIC T6 / D diaphragm seal / E anti-vibration / G pressure shock / Y other
 
 ## Differential Pressure
+### SHC3351 Differential Pressure Transmitter
+- URL: https://shcsensors.com/product/shc3351-differential-pressure-transmitter/
+- Summary: SHC3351 Differential Pressure Transmitter is manufactured by XASHC for differential pressure, flow and filter-blocking monitoring across orifice plates and strainers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### SHC40D Differential Pressure Transmitter
+- URL: https://shcsensors.com/product/shc40d-differential-pressure-transmitter/
+- Summary: SHC40D Differential Pressure Transmitter is manufactured by XASHC for differential pressure, flow and filter-blocking monitoring across orifice plates and strainers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: -100kPa…0 to 2kPa…3MPa
+- Accuracy: ±0.1%FS , 0.075%FS
+- Ambient temperature: -30 C-70 C
+- Media temperature: -40 C-100 C
+- Protection class: IP65
+- Long-term stability: ±0.1%FS/ year
+
+### SHC-6D Differential Pressure Transmitter
+- URL: https://shcsensors.com/product/shc-6d-differential-pressure-transmitter/
+- Summary: SHC-6D Differential Pressure Transmitter is manufactured by XASHC for differential pressure, flow and filter-blocking monitoring across orifice plates and strainers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 6kPa-7MPa
+- Overload pressure: ≤ 10
+- Measuring medium: Gas, liquid compatible with 316L stainless steel
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.1%F.S ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Housing material: 1Cr18Ni9Ti
+- Process connection: G1/4 thread; 1/4NPT
+- Electrical connection: Hirschmann
+- Protection class: IP65
+
+### SHC-6C Differential Pressure Transmitter
+- URL: https://shcsensors.com/product/shc-6c-differential-pressure-transmitter/
+- Summary: SHC-6C Differential Pressure Transmitter is manufactured by XASHC for differential pressure, flow and filter-blocking monitoring across orifice plates and strainers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 6kPa-7MPa
+- Overload pressure: ≤ 10
+- Measuring medium: Gas, liquid compatible with 316L stainless steel
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.1%F.S ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Housing material: 1Cr18Ni9Ti
+- Process connection: G1/4 thread; 1/4NPT
+- Electrical connection: Hirschmann
+- Protection class: IP65
+
+### SHC-6B Differential Pressure Transmitter
+- URL: https://shcsensors.com/product/shc-6b-differential-pressure-transmitter/
+- Summary: SHC-6B Differential Pressure Transmitter is manufactured by XASHC for differential pressure, flow and filter-blocking monitoring across orifice plates and strainers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 6kPa-7MPa
+- Overload pressure: ≤ 10
+- Measuring medium: Gas, liquid compatible with 316L stainless steel
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.1%F.S ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Housing material: 1Cr18Ni9Ti
+- Process connection: G1/4 thread; 1/4NPT
+- Electrical connection: Hirschmann
+- Protection class: IP65
+
+### SHC-6A Differential Pressure Transmitter
+- URL: https://shcsensors.com/product/shc-6a-differential-pressure-transmitter/
+- Summary: SHC-6A Differential Pressure Transmitter is manufactured by XASHC for differential pressure, flow and filter-blocking monitoring across orifice plates and strainers. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 1kPa-100kPa
+- Overload pressure: ≤ 10
+- Measuring medium: none gas
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.1%F.S ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Housing material: stainless steel aluminium alloy
+- Process connection: Ø7
+- Electrical connection: cable
+- Protection class: IP65
+
+### CYDK-6D Differential Pressure Switch
+- URL: https://shcsensors.com/product/cydk-6d-differential-pressure-switch/
+- Summary: CYDK-6D Differential Pressure Switch is manufactured by XASHC for process measurement and control on industrial equipment. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0-±100, 500 …1000kPa
+- Overload pressure: 2x full scale
+- Measuring medium: Gasliquid compatible with 316L stainless steel
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.5%F.S
+- Long-term stability: ≤±0.5%F.S/ year
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Process connection: M20×1.5 or customer-specified
+- Electrical connection: Hirschmann
+- Explosion-proof rating: ExiaIICT6
+- Protection class: IP65
+
+### CYDK-6C Differential Pressure Switch
+- URL: https://shcsensors.com/product/cydk-6c-differential-pressure-switch/
+- Summary: CYDK-6C Differential Pressure Switch is manufactured by XASHC for process measurement and control on industrial equipment. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0-±100, 500 …1000kPa
+- Overload pressure: 2x full scale
+- Measuring medium: Gasliquid compatible with 316L stainless steel
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.5%F.S
+- Long-term stability: ≤±0.5%F.S/ year
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Process connection: M20×1.5 or customer-specified
+- Electrical connection: Hirschmann
+- Explosion-proof rating: ExiaIICT6
+- Protection class: IP65
+
+### CYDK-6B Differential Pressure Switch
+- URL: https://shcsensors.com/product/cydk-6b-differential-pressure-switch/
+- Summary: CYDK-6B Differential Pressure Switch is manufactured by XASHC for process measurement and control on industrial equipment. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0-±100, 500 …1000kPa
+- Overload pressure: 2x full scale
+- Measuring medium: Gasliquid compatible with 316L stainless steel
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.5%F.S
+- Long-term stability: ≤±0.5%F.S/ year
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Process connection: M20×1.5 or customer-specified
+- Electrical connection: Hirschmann
+- Explosion-proof rating: ExiaIICT6
+- Protection class: IP65
+
 ### SHC42 Micro Differential Pressure Transmitter
 - URL: https://shcsensors.com/product/shc42-micro-differential-pressure-transmitter/
 - Summary: Aluminium alloy micro differential pressure transmitter, -100 kPa to 600 kPa, M10 ports, IP65, for building and boiler draught measurement.
@@ -183,7 +883,274 @@
 - Pressure rating: E1 4 MPa / E2 10 MPa / E3 14 MPa
 - Options: M1 digital display / M3 pointer display / D flameproof / I intrinsically safe / S stainless 3-valve manifold
 
-## Liquid Level Transmitters
+## Level Transmitters
+### SHC-4 Level Transmitter
+- URL: https://shcsensors.com/product/shc-4-level-transmitter/
+- Summary: SHC-4 Level Transmitter is manufactured by XASHC for continuous level measurement in tanks, sumps and reservoirs. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 1, 2, 5, 10, 30……200m
+- Overload pressure: 2x full scale
+- Measuring medium: Liquid compatible with 316L stainless steel
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Electrical connection: cable
+- Explosion-proof rating: ExiaIICT6
+- Protection class: IP67
+
+### SHC-4T Industrial Instrument
+- URL: https://shcsensors.com/product/shc-4t-industrial-instrument/
+- Summary: SHC-4T Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 1, 2, 5, 10, 30……200m
+- Overload pressure: 2x full scale
+- Measuring medium: Liquid compatible with 316L stainless steel
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Electrical connection: cable
+- Explosion-proof rating: ExiaIICT6
+- Protection class: IP67
+
+### SHC-4M Level Transmitter
+- URL: https://shcsensors.com/product/shc-4m-level-transmitter/
+- Summary: SHC-4M Level Transmitter is manufactured by XASHC for continuous level measurement in tanks, sumps and reservoirs. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 1, 2, 5, 10, 30……200m
+- Overload pressure: 2x full scale
+- Measuring medium: Liquid compatible with PTFE
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -30-+120 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: AL2O3ceramic
+- Housing material: PTFE
+- Process connection: flange
+- Electrical connection: cable
+
+### SHC-4L Level Transmitter
+- URL: https://shcsensors.com/product/shc-4l-level-transmitter/
+- Summary: SHC-4L Level Transmitter is manufactured by XASHC for continuous level measurement in tanks, sumps and reservoirs. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 1, 2, 5, 10, 30……200m
+- Overload pressure: 2x full scale
+- Measuring medium: liquid
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -30-+120 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: titanium
+- Housing material: 1Cr18Ni9Ti
+- Electrical connection: cable
+- Explosion-proof rating: ExiaIICT6
+- Protection class: IP67
+
+### SHC-4I Level Transmitter
+- URL: https://shcsensors.com/product/shc-4i-level-transmitter/
+- Summary: SHC-4I Level Transmitter is manufactured by XASHC for continuous level measurement in tanks, sumps and reservoirs. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 1, 2, 5, 10, 30……200m
+- Overload pressure: 2x full scale
+- Measuring medium: Liquid compatible with 316L stainless steel
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Electrical connection: cable
+- Explosion-proof rating: ExiaIICT6
+- Protection class: IP67
+
+### SHC-4II Level Transmitter
+- URL: https://shcsensors.com/product/shc-4ii-level-transmitter/
+- Summary: SHC-4II Level Transmitter is manufactured by XASHC for continuous level measurement in tanks, sumps and reservoirs. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 1, 2, 5, 10, 30……200m
+- Overload pressure: 2x full scale
+- Measuring medium: Liquid compatible with 316L stainless steel
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Electrical connection: cable
+- Explosion-proof rating: ExiaIICT6
+- Protection class: IP67
+
+### SHC-4G Level Transmitter
+- URL: https://shcsensors.com/product/shc-4g-level-transmitter/
+- Summary: SHC-4G Level Transmitter is manufactured by XASHC for continuous level measurement in tanks, sumps and reservoirs. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 1, 2, 5, 10, 30……200m
+- Overload pressure: 2x full scale
+- Measuring medium: liquid
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -30-+300 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Electrical connection: cable
+- Explosion-proof rating: ExiaIICT6
+
+### SHC-4III Level Transmitter
+- URL: https://shcsensors.com/product/shc-4iii-level-transmitter/
+- Summary: SHC-4III Level Transmitter is manufactured by XASHC for continuous level measurement in tanks, sumps and reservoirs. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 1, 2, 3m
+- Overload pressure: 2x full scale
+- Measuring medium: Liquid compatible with 316L stainless steel
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Electrical connection: cable
+- Explosion-proof rating: ExiaIICT6
+- Protection class: IP67
+
+### SHC-4II-Z Level Transmitter
+- URL: https://shcsensors.com/product/shc-4ii-z-level-transmitter/
+- Summary: SHC-4II-Z Level Transmitter is manufactured by XASHC for continuous level measurement in tanks, sumps and reservoirs. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 1, 2, 5, 10, 30……200m
+- Overload pressure: 2x full scale
+- Measuring medium: Liquid compatible with 316L stainless steel
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.075%F.S ±0.1%F.S ±0.2%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Electrical connection: cable
+- Explosion-proof rating: ExiaIICT6
+- Protection class: IP67
+
+### SHC-4III-Z Level Transmitter
+- URL: https://shcsensors.com/product/shc-4iii-z-level-transmitter/
+- Summary: SHC-4III-Z Level Transmitter is manufactured by XASHC for continuous level measurement in tanks, sumps and reservoirs. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 1, 2, 3m
+- Overload pressure: 2x full scale
+- Measuring medium: Liquid compatible with 316L stainless steel
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.075%F.S ±0.1%F.S ±0.2%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Electrical connection: cable
+- Explosion-proof rating: ExiaIICT6
+- Protection class: IP67
+
+### SHC-4-Z Level Transmitter
+- URL: https://shcsensors.com/product/shc-4-z-level-transmitter/
+- Summary: SHC-4-Z Level Transmitter is manufactured by XASHC for continuous level measurement in tanks, sumps and reservoirs. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 1, 2, 5, 10, 30……200m
+- Overload pressure: 2x full scale
+- Measuring medium: Liquid compatible with 316L stainless steel
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.075%F.S ±0.1%F.S ±0.2%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Electrical connection: cable
+- Explosion-proof rating: ExiaIICT6
+- Protection class: IP67
+
+### SHCT1-C Magnetostrictive Level Sensor
+- URL: https://shcsensors.com/product/shct1-c-magnetostrictive-level-sensor/
+- Summary: SHCT1-C Magnetostrictive Level Sensor is manufactured by XASHC for process measurement and control on industrial equipment. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Linearity: ≤0.05%FS
+- Repeatability: ≤0.0005%FS
+- Resolution: ≤0.001%FS
+- Operating voltage: +15VDC-24VDC
+- Output: 0 to 5V; 0 to 10V; 0 to 20mA; 4 to 20mA; RS485
+
+### SHCT-C Magnetostrictive Level Sensor
+- URL: https://shcsensors.com/product/shct-c-magnetostrictive-level-sensor/
+- Summary: SHCT-C Magnetostrictive Level Sensor is manufactured by XASHC for process measurement and control on industrial equipment. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Linearity: ≤0.05%FS
+- Repeatability: ≤0.0005%FS
+- Resolution: ≤0.001%FS
+- Operating voltage: +15VDC-24VDC
+- Output: 0 to 5V; 0 to 10V; 0 to 20mA; 4 to 20mA; RS485
+
+### MTS Magnetostrictive Level Sensor
+- URL: https://shcsensors.com/product/mts-magnetostrictive-level-sensor/
+- Summary: MTS Magnetostrictive Level Sensor is manufactured by XASHC for process measurement and control on industrial equipment. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Linearity: ≤0.05%FS
+- Repeatability: ≤0.0005%FS
+- Resolution: ≤0.001%FS
+- Operating voltage: +15VDC-24VDC
+- Output: 0 to 5V; 0 to 10V; 0 to 20mA; 4 to 20mA; RS485
+
 ### HC-303 Anti-corrosion Level Transmitter
 - URL: https://shcsensors.com/product/hc-303-anticorrosion-level-transmitter/
 - Summary: PTFE probe submersible level transmitter with ceramic capacitive sensor, 0-1 m to 10 m H2O, IP68, for acids, alkalis and brine.
@@ -280,6 +1247,38 @@
 - Options: P1 0.5% / P2 0.25% / P3 0.1% / M1 LED / M2 LCD / I Exia IIC T6 / Y other
 
 ## Temperature Transmitters
+### SHW-SBYW Temperature Transmitter
+- URL: https://shcsensors.com/product/shw-sbyw-temperature-transmitter/
+- Summary: SHW-SBYW Temperature Transmitter is manufactured by XASHC for temperature measurement with a linear 4-20 mA or HART output to the control system. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Accuracy class: 0.2%FS 0.5%FS
+- Output signal: 4 to 20mA 1 to 5VDC
+- Supply voltage: 24VDC ±10%
+- Load resistance: 0 to 500Ω
+- Ambient temperature: -20 to 85 C
+- Explosion-proof rating: Exib II CT6
+
+### SBXW Temperature Transmitter
+- URL: https://shcsensors.com/product/sbxw-temperature-transmitter/
+- Summary: SBXW Temperature Transmitter is manufactured by XASHC for temperature measurement with a linear 4-20 mA or HART output to the control system. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Accuracy class: 0.2%FS 0.5%FS
+- Output signal: 4 to 20mA 1 to 5VDC
+- Supply voltage: 24VDC ±10%
+- Load resistance: 0 to 500Ω
+- Ambient temperature: -20 to 85 C
+- Explosion-proof rating: Exib II CT6
+
+### SBWZP231D Temperature Transmitter
+- URL: https://shcsensors.com/product/sbwzp231d-temperature-transmitter/
+- Summary: SBWZP231D Temperature Transmitter is manufactured by XASHC for temperature measurement with a linear 4-20 mA or HART output to the control system. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### SBMW Temperature Transmitter
+- URL: https://shcsensors.com/product/sbmw-temperature-transmitter/
+- Summary: SBMW Temperature Transmitter is manufactured by XASHC for temperature measurement with a linear 4-20 mA or HART output to the control system. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### SBTW Temperature Transmitter
+- URL: https://shcsensors.com/product/sbtw-temperature-transmitter/
+- Summary: SBTW Temperature Transmitter is manufactured by XASHC for temperature measurement with a linear 4-20 mA or HART output to the control system. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
 ### SBW Explosion-proof Temperature Transmitter
 - URL: https://shcsensors.com/product/sbw-explosion-proof-temperature-transmitter/
 - Summary: Exia IIC T6 intrinsically safe temperature transmitter, -50 to 600 degC, Pt100 or Pt1000, IP65 / IP68, M20x1.5 connection.
@@ -322,7 +1321,29 @@
 - Insertion length: L100 mm default, specified in the model code
 - Options: I intrinsically safe Exia IIC T6 / Y other
 
-## Gauges & Switches
+## Gauges and Digital Meters
+### HC-BPZ-II Industrial Instrument
+- URL: https://shcsensors.com/product/hc-bpz-ii-industrial-instrument/
+- Summary: HC-BPZ-II Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 5 15 30 100 300 500 1000 psi
+- Overload pressure: 2x full scale
+- Measuring medium: Gas, liquid compatible with 316L stainless steel
+- Accuracy: ±0.25%F.S
+- Media temperature: -1-+49 C
+- Diaphragm material: 316Lss
+- Housing material: ABS
+
+### HC-BPZ-I Digital Pressure Gauge
+- URL: https://shcsensors.com/product/hc-bpz-i-digital-pressure-gauge/
+- Summary: HC-BPZ-I Digital Pressure Gauge is manufactured by XASHC for local indication with alarm or relay output where a mechanical gauge would be read manually. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: -15 5 15 30 100 300 500 1000 3000……10000 psi
+- Overload pressure: 2x full scale
+- Measuring medium: Gas, liquid compatible with 316L stainless steel
+- Accuracy: ±0.25%F.S
+- Media temperature: -1-+49 C
+- Diaphragm material: 316Lss
+- Housing material: ABS
+
 ### HC-BPK-2 Intelligent Pressure Switch
 - URL: https://shcsensors.com/product/hc-bpk-2-intelligent-pressure-switch/
 - Summary: Digital pressure switch with 4-20 mA output and 1 or 2 PNP/NPN switch outputs, -100 kPa to 100 MPa, 4-digit LED, 1.2 A rating.
@@ -366,4 +1387,1480 @@
 - Process connection: C1 M20x1.5 / C2 G1/4 / C3 G1/2 / C4 NPT1/2
 - Accuracy code: P1 0.5% / P2 0.25% / P3 0.1%
 - Options: I intrinsically safe Exia IIC T6 / Y other
+
+## Pressure Switches and Controllers
+### HC-BPK-4 Industrial Instrument
+- URL: https://shcsensors.com/product/hc-bpk-4-industrial-instrument/
+- Summary: HC-BPK-4 Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: -100kPa-0 to 10, 35 to 1000kPa
+- Overload pressure: 2x full scale
+- Measuring medium: Gas, liquid compatible with 316L stainless steel
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 24VDC
+- Accuracy: ±0.25%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+60 C
+- Media temperature: -10-+80 C
+- Storage temperature: -40-+125 C
+- Relative humidity: 0 to 80%RH
+- Response time: ≤1 ms
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Process connection: M20×1.5 or customer-specified
+- Explosion-proof rating: ExiaIICT6
+- Protection class: IP65
+
+### HC-BPK-485 Industrial Instrument
+- URL: https://shcsensors.com/product/hc-bpk-485-industrial-instrument/
+- Summary: HC-BPK-485 Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: -100kPa-0 to 10, 35 to 1000kPa
+- Overload pressure: 2x full scale
+- Measuring medium: Gas, liquid compatible with 316L stainless steel
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 24VDC
+- Accuracy: ±0.25%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+60 C
+- Media temperature: -10-+80 C
+- Storage temperature: -40-+125 C
+- Relative humidity: 0 to 80%RH
+- Response time: ≤1 ms
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Process connection: M20×1.5 or customer-specified
+- Explosion-proof rating: ExiaIICT6
+- Protection class: IP65
+
+### HC-BPK-3 Industrial Instrument
+- URL: https://shcsensors.com/product/hc-bpk-3-industrial-instrument/
+- Summary: HC-BPK-3 Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: -100kPa-0 to 10, 35 to 1000kPa
+- Overload pressure: 2x full scale
+- Measuring medium: Gas, liquid compatible with 316L stainless steel
+- Output signal: 4 to 20mA 0 to 10mA 2-wire
+- Supply voltage: 24VDC
+- Accuracy: ±0.25%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+60 C
+- Media temperature: -10-+80 C
+- Storage temperature: -40-+125 C
+- Relative humidity: 0 to 80%RH
+- Response time: ≤1 ms
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Process connection: M20×1.5 or customer-specified
+- Explosion-proof rating: ExiaIICT6
+- Protection class: IP65
+
+### CYDK-I Pressure Switch
+- URL: https://shcsensors.com/product/cydk-i-pressure-switch/
+- Summary: CYDK-I Pressure Switch is manufactured by XASHC for alarm and interlock duty where a setpoint contact output is needed instead of a continuous signal. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: -100kPa-0 to 10, 35 to 1000kPa
+- Overload pressure: 2x full scale
+- Measuring medium: Gasliquid compatible with 316L stainless steel
+- Output signal: optional 4 to 20mA
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.5%F.S
+- Long-term stability: ≤±0.5%F.S/ year
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Process connection: M20×1.5 or customer-specified
+- Electrical connection: Hirschmann
+- Explosion-proof rating: ExiaIICT6
+- Protection class: IP65
+
+### CYDK-II Pressure Switch
+- URL: https://shcsensors.com/product/cydk-ii-pressure-switch/
+- Summary: CYDK-II Pressure Switch is manufactured by XASHC for alarm and interlock duty where a setpoint contact output is needed instead of a continuous signal. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: -100kPa-0 to 10, 35 to 1000kPa
+- Overload pressure: 2x full scale
+- Measuring medium: Gasliquid compatible with 316L stainless steel
+- Output signal: optional 4 to 20mA
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.5%F.S
+- Long-term stability: ≤±0.5%F.S/ year
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Process connection: M20×1.5 or customer-specified
+- Electrical connection: Hirschmann
+- Explosion-proof rating: ExiaIICT6
+- Protection class: IP65
+
+### CYDK-III Pressure Switch
+- URL: https://shcsensors.com/product/cydk-iii-pressure-switch/
+- Summary: CYDK-III Pressure Switch is manufactured by XASHC for alarm and interlock duty where a setpoint contact output is needed instead of a continuous signal. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: -100kPa-0 to 10, 35 to 1000kPa
+- Overload pressure: 2x full scale
+- Measuring medium: Gasliquid compatible with 316L stainless steel
+- Output signal: optional 4 to 20mA
+- Supply voltage: 12 to 36VDC ( 24VDC)
+- Accuracy: ±0.5%F.S
+- Long-term stability: ≤±0.5%F.S/ year
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Load resistance: R= (U-12.5)/0.02-RD : U , RD cable
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Process connection: M20×1.5 or customer-specified
+- Electrical connection: Hirschmann
+- Explosion-proof rating: ExiaIICT6
+- Protection class: IP65
+
+## Pressure Sensors and Cores
+### SHC-9 Pressure Sensor
+- URL: https://shcsensors.com/product/shc-9-pressure-sensor/
+- Summary: SHC-9 Pressure Sensor is manufactured by XASHC for OEM pressure sensing inside instruments, manifolds and compact skids. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (t): 0.1 to 10t
+- Combined accuracy (%FS): 0.05 ( + )
+- Sensitivity (mV/V): 1.5 to 2.0
+- Creep (%FS/30 min): ±0.05-±0.1
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.05-±0.1
+- Output temperature effect (%FS/10 C): ±0.05-±0.1
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 710±30
+- Output impedance (ohm): 650±10
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC
+- Material: stainless steel
+- Wiring: (+) (-)
+
+### SHC-4 Pressure Sensor
+- URL: https://shcsensors.com/product/shc-4-pressure-sensor/
+- Summary: SHC-4 Pressure Sensor is manufactured by XASHC for OEM pressure sensing inside instruments, manifolds and compact skids. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (kg): 100kg-20t
+- Combined accuracy (%FS): 0.05 ( + )
+- Sensitivity (mV/V): 2.0±0.1
+- Creep (%FS/30 min): ±0.05
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.05
+- Output temperature effect (%FS/10 C): ±0.05
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 700±15
+- Output impedance (ohm): 650±5
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC
+- Material: stainless steel
+- Wiring: (+) (-)
+
+### SHC-1C Pressure Sensor
+- URL: https://shcsensors.com/product/shc-1c-pressure-sensor/
+- Summary: SHC-1C Pressure Sensor is manufactured by XASHC for OEM pressure sensing inside instruments, manifolds and compact skids. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (kg): 20kg-5000kg
+- Combined accuracy (%FS): 0.02 ( + )
+- Sensitivity (mV/V): 2.0±0.1
+- Creep (%FS/30 min): ±0.02-±0.03
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.02-±0.03
+- Output temperature effect (%FS/10 C): ±0.02-±0.03
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 380±10
+- Output impedance (ohm): 350±3
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC
+- Material: stainless steel
+- Wiring: (+) (-)
+
+### SHC-1B Pressure Sensor
+- URL: https://shcsensors.com/product/shc-1b-pressure-sensor/
+- Summary: SHC-1B Pressure Sensor is manufactured by XASHC for OEM pressure sensing inside instruments, manifolds and compact skids. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (kg): 100kg-20t
+- Combined accuracy (%FS): 0.02 to 0.03 ( + )
+- Sensitivity (mV/V): 2.0±0.1
+- Creep (%FS/30 min): ±0.02-±0.03
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.02-±0.03
+- Output temperature effect (%FS/10 C): ±0.02-±0.03
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 380±10
+- Output impedance (ohm): 350±3
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC
+- Material: stainless steel
+- Wiring: (+) (-)
+
+### SHC-1 Pressure Sensor
+- URL: https://shcsensors.com/product/shc-1-pressure-sensor/
+- Summary: SHC-1 Pressure Sensor is manufactured by XASHC for OEM pressure sensing inside instruments, manifolds and compact skids. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (kg): 5kg-20t
+- Combined accuracy (%FS): 0.02 to 0.03 ( + )
+- Sensitivity (mV/V): 2.0±0.1
+- Creep (%FS/30 min): ±0.02-±0.03
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.02-±0.03
+- Output temperature effect (%FS/10 C): ±0.02-±0.03
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 380±10
+- Output impedance (ohm): 350±3
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC
+- Material: stainless steel
+- Wiring: (+) (-)
+
+### SHC-5A Pressure Sensor
+- URL: https://shcsensors.com/product/shc-5a-pressure-sensor/
+- Summary: SHC-5A Pressure Sensor is manufactured by XASHC for OEM pressure sensing inside instruments, manifolds and compact skids. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 6kPa-60MPa
+- Overload pressure: 2x full scale
+- Measuring medium: Gas, liquid compatible with 316L stainless steel
+- Output signal: 100mV±20mV
+- Accuracy: ±0.1%F.S ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Process connection: M12×1 Ø8 or customer-specified
+- Explosion-proof rating: ExiaIICT5
+- Protection class: IP65
+
+### SHC-5C Industrial Instrument
+- URL: https://shcsensors.com/product/shc-5c-industrial-instrument/
+- Summary: SHC-5C Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 0.6M-200M
+- Overload pressure: 2x full scale
+- Measuring medium: Gas, liquid compatible with 316L stainless steel
+- Output signal: 100mV±20mV
+- Accuracy: ±0.1%F.S ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Explosion-proof rating: ExiaIICT5
+- Protection class: IP65
+
+### SHC-5B Industrial Instrument
+- URL: https://shcsensors.com/product/shc-5b-industrial-instrument/
+- Summary: SHC-5B Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 6kPa-2MPa
+- Overload pressure: 2x full scale
+- Measuring medium: Gas, liquid compatible with 316L stainless steel
+- Output signal: 100mV±20mV
+- Accuracy: ±0.1%F.S ±0.2%F.S ±0.3%F.S ±0.5%F.S
+- Long-term stability: ≤±0.2%F.S/ year
+- Compensated temperature: -10-+70 C
+- Media temperature: -20-+85 C
+- Storage temperature: -40-+125 C
+- Response time: ≤1 ms
+- Service life: >1x10^8 pressure cycles (25 C)
+- Diaphragm material: 316L stainless steel
+- Housing material: 1Cr18Ni9Ti
+- Process connection: M12×1 Ø8 or customer-specified
+- Explosion-proof rating: ExiaIICT5
+- Protection class: IP65
+
+## Ultrasonic Level Meters
+### SHCS-1 Ultrasonic Level Meter
+- URL: https://shcsensors.com/product/shcs-1-ultrasonic-level-meter/
+- Summary: SHCS-1 Ultrasonic Level Meter is manufactured by XASHC for non-contact level measurement in open channels, tanks and sumps. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 30m
+- Accuracy: ±0.25%F.S, ±0.5F.S
+- Resolution: ≥10m,5mm <10m,1mm
+- Operating voltage: 24VDC \ 220VAC
+- Ambient temperature: -20-+60 C
+- Protection class: IP66
+
+### SHCCS-4 Ultrasonic Level Difference Meter
+- URL: https://shcsensors.com/product/shccs-4-ultrasonic-level-difference-meter/
+- Summary: SHCCS-4 Ultrasonic Level Difference Meter is manufactured by XASHC for process measurement and control on industrial equipment. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 30m
+- Accuracy: ±0.25%F.S, ±0.5F.S
+- Resolution: ≥10m,5mm <10m,1mm
+- Operating voltage: 24VDC \ 220VAC
+- Ambient temperature: -20-+60 C
+- Protection class: IP66
+
+### SHCCS-2 Ultrasonic Level Meter
+- URL: https://shcsensors.com/product/shccs-2-ultrasonic-level-meter/
+- Summary: SHCCS-2 Ultrasonic Level Meter is manufactured by XASHC for non-contact level measurement in open channels, tanks and sumps. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 30m
+- Accuracy: ±0.25%F.S, ±0.5F.S
+- Resolution: ≥10m,5mm <10m,1mm
+- Operating voltage: 24VDC \ 220VAC
+- Ambient temperature: -20-+60 C
+- Protection class: IP66
+
+### TUF-P Ultrasonic Level Meter
+- URL: https://shcsensors.com/product/tuf-p-ultrasonic-level-meter/
+- Summary: TUF-P Ultrasonic Level Meter is manufactured by XASHC for non-contact level measurement in open channels, tanks and sumps. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Linearity: 0.5%
+- Repeatability: 0.2%
+- Response time: 0 to 999
+
+### TUF-S Ultrasonic Level Meter
+- URL: https://shcsensors.com/product/tuf-s-ultrasonic-level-meter/
+- Summary: TUF-S Ultrasonic Level Meter is manufactured by XASHC for non-contact level measurement in open channels, tanks and sumps. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### TUF-H Ultrasonic Level Meter
+- URL: https://shcsensors.com/product/tuf-h-ultrasonic-level-meter/
+- Summary: TUF-H Ultrasonic Level Meter is manufactured by XASHC for non-contact level measurement in open channels, tanks and sumps. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Linearity: 0.5%
+- Repeatability: 0.2%
+- Response time: 0 to 999
+
+### TUF-F Ultrasonic Level Meter
+- URL: https://shcsensors.com/product/tuf-f-ultrasonic-level-meter/
+- Summary: TUF-F Ultrasonic Level Meter is manufactured by XASHC for non-contact level measurement in open channels, tanks and sumps. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### TUF-B Ultrasonic Level Meter
+- URL: https://shcsensors.com/product/tuf-b-ultrasonic-level-meter/
+- Summary: TUF-B Ultrasonic Level Meter is manufactured by XASHC for non-contact level measurement in open channels, tanks and sumps. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+## Level Controllers
+### SHCSK Industrial Instrument
+- URL: https://shcsensors.com/product/shcsk-industrial-instrument/
+- Summary: SHCSK Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+## Flow Meters
+### SHCCS-3 Ultrasonic Open Channel Flow Meter
+- URL: https://shcsensors.com/product/shccs-3-ultrasonic-open-channel-flow-meter/
+- Summary: SHCCS-3 Ultrasonic Open Channel Flow Meter is manufactured by XASHC for process measurement and control on industrial equipment. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0 to 30m
+- Accuracy: ±0.25%F.S, ±0.5F.S
+- Resolution: ≥10m,5mm <10m,1mm
+- Operating voltage: 24VDC \ 220VAC
+- Ambient temperature: -20-+60 C
+- Protection class: IP66
+
+### Flow Meter
+- URL: https://shcsensors.com/product/flow-meter/
+- Summary: Flow Meter is manufactured by XASHC for flow measurement of liquids, gases and steam in closed pipes. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Ambient temperature: -20 to 60 C
+- Media temperature: -20 to 80 C
+- Output signal: 4 to 20mA : 0 to 5kHz
+- Power supply: 220V AC 50HZ, 24V DC
+
+### LZ Flow Meter
+- URL: https://shcsensors.com/product/lz-flow-meter/
+- Summary: LZ Flow Meter is manufactured by XASHC for flow measurement of liquids, gases and steam in closed pipes. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Turndown ratio: 10: 1 (DN≤100mm)
+- Accuracy: standard 1.5 , 1.0
+- Media temperature: -40 C—100 C
+- Ambient temperature: analogue : -40 C—+65 C
+- Protection class: IP65
+
+### LWQ Flow Meter
+- URL: https://shcsensors.com/product/lwq-flow-meter/
+- Summary: LWQ Flow Meter is manufactured by XASHC for flow measurement of liquids, gases and steam in closed pipes. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Display: standard
+- Power supply: 24VDC , 24VDC , 3 year
+- Explosion-proof rating: ExdIIBT6
+- Accuracy class: ±1.5%R, ±1%R, ±0.75%R ( )
+- Turndown ratio: 1:10:1:20:1:30
+- Output signal: ≤0.8V ≥8V : 2-wire -20mADC
+- Protection class: IP65
+
+### LWS Flow Meter
+- URL: https://shcsensors.com/product/lws-flow-meter/
+- Summary: LWS Flow Meter is manufactured by XASHC for flow measurement of liquids, gases and steam in closed pipes. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Accuracy class: ±1%R, ±0.5%R, ±0.2%R ( )
+- Turndown ratio: 1:10; 1:15; 1:20
+- Output signal: ≤0.8V ≥8V : 2-wire 4-20mADC
+- Power supply: +12VDC , +24VDC (optional) : +24VDC : 3.2V
+- Explosion-proof rating: explosion-proof ; explosion-proof : ExdIIBT6
+- Protection class: IP65
+
+### LWCBQ Flow Meter
+- URL: https://shcsensors.com/product/lwcbq-flow-meter/
+- Summary: LWCBQ Flow Meter is manufactured by XASHC for flow measurement of liquids, gases and steam in closed pipes. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### LWGY Flow Meter
+- URL: https://shcsensors.com/product/lwgy-flow-meter/
+- Summary: LWGY Flow Meter is manufactured by XASHC for flow measurement of liquids, gases and steam in closed pipes. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Accuracy class: ±1%R, ±0.5%R, ±0.2%R ( )
+- Turndown ratio: 1:10:1:15:1:20
+- Output signal: ≤0.8V ≥8V : 2-wire 4-20mADC
+- Power supply: +12VDC , +24VDC (optional) : +24VDC : 3.2V +24VDC
+- Explosion-proof rating: explosion-proof ; explosion-proof : ExdIIBT6
+- Protection class: IP65
+
+### LUGB Flow Meter
+- URL: https://shcsensors.com/product/lugb-flow-meter/
+- Summary: LUGB Flow Meter is manufactured by XASHC for flow measurement of liquids, gases and steam in closed pipes. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Accuracy class: liquid: ±0.5 gas steam: ±1.0, ±1.5
+- Turndown ratio: 1:10; 1:15
+- Output signal: 0.1-3000Hz ≤1V ≥6V : 2-wire 4-20mADC
+- Power supply: +12VDC , +24VDC (optional) : +24VDC : 3.2V
+- Explosion-proof rating: ExdIIBT6
+- Protection class: IP650
+
+### LC Flow Meter
+- URL: https://shcsensors.com/product/lc-flow-meter/
+- Summary: LC Flow Meter is manufactured by XASHC for flow measurement of liquids, gases and steam in closed pipes. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### LUCB Flow Meter
+- URL: https://shcsensors.com/product/lucb-flow-meter/
+- Summary: LUCB Flow Meter is manufactured by XASHC for flow measurement of liquids, gases and steam in closed pipes. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Accuracy class: ±2.5%
+- Turndown ratio: 1:10; 1:15
+- Output signal: 0.1-3000Hz ≤1V ≥6V : 2-wire 4-20mADC
+- Power supply: +12VDC , +24VDC (optional) : +24VDC : 3.2V
+- Explosion-proof rating: ExdIIBT6
+- Protection class: IP65
+
+### HCLDG Flow Meter
+- URL: https://shcsensors.com/product/hcldg-flow-meter/
+- Summary: HCLDG Flow Meter is manufactured by XASHC for flow measurement of liquids, gases and steam in closed pipes. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Turndown ratio: 150: 1
+- Accuracy class: 0.5 , 1.0
+- Power supply: AC220V DC24V
+- Explosion-proof rating: ExdeiallBT4-T6
+- Protection class: IP65, IP68
+- Ambient temperature: -25-+60 C
+
+## RTD and Thermocouple Sensors
+### WZPM Industrial Instrument
+- URL: https://shcsensors.com/product/wzpm-industrial-instrument/
+- Summary: WZPM Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### WZP028 Industrial Instrument
+- URL: https://shcsensors.com/product/wzp028-industrial-instrument/
+- Summary: WZP028 Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### WZP027 Industrial Instrument
+- URL: https://shcsensors.com/product/wzp027-industrial-instrument/
+- Summary: WZP027 Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Wiring: two-wire, loop powered
+
+### WZP021 RTD Temperature Sensor
+- URL: https://shcsensors.com/product/wzp021-rtd-temperature-sensor/
+- Summary: WZP021 RTD Temperature Sensor is manufactured by XASHC for process measurement and control on industrial equipment. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Wiring: two-wire, loop powered
+
+### WZP020 RTD Temperature Sensor
+- URL: https://shcsensors.com/product/wzp020-rtd-temperature-sensor/
+- Summary: WZP020 RTD Temperature Sensor is manufactured by XASHC for process measurement and control on industrial equipment. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### WZP004 RTD Temperature Sensor
+- URL: https://shcsensors.com/product/wzp004-rtd-temperature-sensor/
+- Summary: WZP004 RTD Temperature Sensor is manufactured by XASHC for process measurement and control on industrial equipment. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### WZP003 RTD Temperature Sensor
+- URL: https://shcsensors.com/product/wzp003-rtd-temperature-sensor/
+- Summary: WZP003 RTD Temperature Sensor is manufactured by XASHC for process measurement and control on industrial equipment. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### WZP002 RTD Temperature Sensor
+- URL: https://shcsensors.com/product/wzp002-rtd-temperature-sensor/
+- Summary: WZP002 RTD Temperature Sensor is manufactured by XASHC for process measurement and control on industrial equipment. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Wiring: two-wire, loop powered
+
+### WZP001 RTD Temperature Sensor
+- URL: https://shcsensors.com/product/wzp001-rtd-temperature-sensor/
+- Summary: WZP001 RTD Temperature Sensor is manufactured by XASHC for process measurement and control on industrial equipment. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Wiring: two-wire, loop powered
+
+### WZP RTD Temperature Sensor
+- URL: https://shcsensors.com/product/wzp-rtd-temperature-sensor/
+- Summary: WZP RTD Temperature Sensor is manufactured by XASHC for process measurement and control on industrial equipment. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### WZPK RTD Temperature Sensor
+- URL: https://shcsensors.com/product/wzpk-rtd-temperature-sensor/
+- Summary: WZPK RTD Temperature Sensor is manufactured by XASHC for process measurement and control on industrial equipment. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### WZP241 RTD Temperature Sensor
+- URL: https://shcsensors.com/product/wzp241-rtd-temperature-sensor/
+- Summary: WZP241 RTD Temperature Sensor is manufactured by XASHC for process measurement and control on industrial equipment. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### Thermocouple
+- URL: https://shcsensors.com/product/thermocouple/
+- Summary: Thermocouple is manufactured by XASHC for temperature sensing in high-temperature or fast-response service. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### WZP230F Industrial Instrument
+- URL: https://shcsensors.com/product/wzp230f-industrial-instrument/
+- Summary: WZP230F Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### WR Thermocouple
+- URL: https://shcsensors.com/product/wr-thermocouple/
+- Summary: WR Thermocouple is manufactured by XASHC for temperature sensing in high-temperature or fast-response service. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### WRSG Thermocouple
+- URL: https://shcsensors.com/product/wrsg-thermocouple/
+- Summary: WRSG Thermocouple is manufactured by XASHC for temperature sensing in high-temperature or fast-response service. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### WRN631 Industrial Instrument
+- URL: https://shcsensors.com/product/wrn631-industrial-instrument/
+- Summary: WRN631 Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Wiring: two-wire, loop powered
+
+### WRK Thermocouple
+- URL: https://shcsensors.com/product/wrk-thermocouple/
+- Summary: WRK Thermocouple is manufactured by XASHC for temperature sensing in high-temperature or fast-response service. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### WR-WZ Thermocouple
+- URL: https://shcsensors.com/product/wr-wz-thermocouple/
+- Summary: WR-WZ Thermocouple is manufactured by XASHC for temperature sensing in high-temperature or fast-response service. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+## Humidity Transmitters
+### SHCS-G Humidity and Temperature Transmitter
+- URL: https://shcsensors.com/product/shcs-g-humidity-and-temperature-transmitter/
+- Summary: SHCS-G Humidity and Temperature Transmitter is manufactured by XASHC for process measurement and control on industrial equipment. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Power supply: 24V DC
+- Relative humidity: 0 to 100%RH
+- Accuracy: ±2%RH (25 C) <±5%RH (-20 to 80 C)
+
+### SHCS-D Humidity and Temperature Transmitter
+- URL: https://shcsensors.com/product/shcs-d-humidity-and-temperature-transmitter/
+- Summary: SHCS-D Humidity and Temperature Transmitter is manufactured by XASHC for process measurement and control on industrial equipment. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Display: 1.2 LED digital
+- Accuracy: ±0.5 C : ±2%RH
+- Resolution: 0.1 C : 0.1%RH
+
+### SHCS-S Humidity and Temperature Transmitter
+- URL: https://shcsensors.com/product/shcs-s-humidity-and-temperature-transmitter/
+- Summary: SHCS-S Humidity and Temperature Transmitter is manufactured by XASHC for process measurement and control on industrial equipment. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Display: LCD
+- Accuracy: ±0.2 C : ±2%RH
+- Resolution: 0.1 C : 0.1%RH
+- Long-term stability: <+-0.2 C/ year : <+-0.5%RH
+
+### Humidity and Temperature Transmitter
+- URL: https://shcsensors.com/product/humidity-and-temperature-transmitter/
+- Summary: Humidity and Temperature Transmitter is manufactured by XASHC for process measurement and control on industrial equipment. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Display: LCD
+- Accuracy: ±0.2 C : ±2%RH
+- Resolution: 0.1 C : 0.1%RH
+- Long-term stability: <+-0.2 C/ year : <+-0.5%RH
+
+### SHCS-H Humidity and Temperature Transmitter
+- URL: https://shcsensors.com/product/shcs-h-humidity-and-temperature-transmitter/
+- Summary: SHCS-H Humidity and Temperature Transmitter is manufactured by XASHC for process measurement and control on industrial equipment. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Power supply: 24V DC
+- Relative humidity: 0 to 100%RH
+- Accuracy: ±2%RH (25 C) <±5%RH (-20 to 80 C)
+
+### SHCS-B Humidity and Temperature Transmitter
+- URL: https://shcsensors.com/product/shcs-b-humidity-and-temperature-transmitter/
+- Summary: SHCS-B Humidity and Temperature Transmitter is manufactured by XASHC for process measurement and control on industrial equipment. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Power supply: 24V DC
+- Relative humidity: 0 to 100%RH
+- Accuracy: ±2%RH (25 C) <±5%RH (-20 to 80 C)
+
+## Displacement Sensors
+### SHCL-C Magnetostrictive Position Sensor
+- URL: https://shcsensors.com/product/shcl-c-magnetostrictive-position-sensor/
+- Summary: SHCL-C Magnetostrictive Position Sensor is manufactured by XASHC for process measurement and control on industrial equipment. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Linearity: ≤0.02%FS
+- Repeatability: ≤0.002%FS
+- Resolution: ≤0.002%FS
+- Operating voltage: +15VDC-24VDC
+- Output: 0 to 5V; 0 to 10V; 0 to 20mA; 4 to 20mA; RS485
+
+### SHCM-C Magnetostrictive Position Sensor
+- URL: https://shcsensors.com/product/shcm-c-magnetostrictive-position-sensor/
+- Summary: SHCM-C Magnetostrictive Position Sensor is manufactured by XASHC for process measurement and control on industrial equipment. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Linearity: ≤0.05%FS
+- Repeatability: ≤0.0005%FS
+- Resolution: ≤0.001%FS
+- Operating voltage: +15VDC-24VDC
+- Output: 0 to 5V; 0 to 10V; 0 to 20mA; 4 to 20mA; RS485
+
+### SHCR Displacement Sensor
+- URL: https://shcsensors.com/product/shcr-displacement-sensor/
+- Summary: SHCR Displacement Sensor is manufactured by XASHC for linear position and stroke feedback on valves, presses and actuators. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### SHCL Displacement Sensor
+- URL: https://shcsensors.com/product/shcl-displacement-sensor/
+- Summary: SHCL Displacement Sensor is manufactured by XASHC for linear position and stroke feedback on valves, presses and actuators. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### SHCL-M Displacement Sensor
+- URL: https://shcsensors.com/product/shcl-m-displacement-sensor/
+- Summary: SHCL-M Displacement Sensor is manufactured by XASHC for linear position and stroke feedback on valves, presses and actuators. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### SHCF Displacement Sensor
+- URL: https://shcsensors.com/product/shcf-displacement-sensor/
+- Summary: SHCF Displacement Sensor is manufactured by XASHC for linear position and stroke feedback on valves, presses and actuators. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### Industrial Instrument
+- URL: https://shcsensors.com/product/industrial-instrument/
+- Summary: Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### SHCPS Displacement Sensor
+- URL: https://shcsensors.com/product/shcps-displacement-sensor/
+- Summary: SHCPS Displacement Sensor is manufactured by XASHC for linear position and stroke feedback on valves, presses and actuators. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Linearity: ±0.3%FS-0.01%FS
+- Repeatability: ±0.02%FS
+- Operating voltage: 12 to 24 VDC
+- Storage temperature: -20 C-+80 C
+
+### WYDC Displacement Sensor
+- URL: https://shcsensors.com/product/wydc-displacement-sensor/
+- Summary: WYDC Displacement Sensor is manufactured by XASHC for linear position and stroke feedback on valves, presses and actuators. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Output signal: 4 to 20mA, 0 to 5V 0-±5V, 0-±10V
+
+## Load Cells and Weighing
+### TR700 Industrial Instrument
+- URL: https://shcsensors.com/product/tr700-industrial-instrument/
+- Summary: TR700 Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### SHC-W Load Cell
+- URL: https://shcsensors.com/product/shc-w-load-cell/
+- Summary: SHC-W Load Cell is manufactured by XASHC for weighing and force measurement in scales, hoppers and testing rigs. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (kg): 1, 3, 5, 10, 20, 30, 50kg
+- Combined accuracy (%FS): 0.05 to 0.1 ( + )
+- Sensitivity (mV/V): 2.0±0.1
+- Creep (%FS/30 min): ±0.05-±0.1
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.05-±0.1
+- Output temperature effect (%FS/10 C): ±0.05-±0.1
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 400±10
+- Output impedance (ohm): 350±2
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC
+- Material: aluminium alloy
+- Wiring: (+) (-)
+
+### SHC-9 Load Cell
+- URL: https://shcsensors.com/product/shc-9-load-cell/
+- Summary: SHC-9 Load Cell is manufactured by XASHC for weighing and force measurement in scales, hoppers and testing rigs. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (kg): 5 to 20t
+- Combined accuracy (%FS): 0.5 ( + )
+- Sensitivity (mV/V): 1.5±0.1
+- Creep (%FS/30 min): ±0.5
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.5
+- Output temperature effect (%FS/10 C): ±0.5
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 750±30
+- Output impedance (ohm): 700±10
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC
+- Material: stainless steel
+- Wiring: (+) (-)
+
+### SHC-M Weighing Module
+- URL: https://shcsensors.com/product/shc-m-weighing-module/
+- Summary: SHC-M Weighing Module is manufactured by XASHC for process measurement and control on industrial equipment. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### SHC-8-M Weighing Module
+- URL: https://shcsensors.com/product/shc-8-m-weighing-module/
+- Summary: SHC-8-M Weighing Module is manufactured by XASHC for process measurement and control on industrial equipment. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### SHC-8 Industrial Instrument
+- URL: https://shcsensors.com/product/shc-8-industrial-instrument/
+- Summary: SHC-8 Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (t): 10 to 200t
+- Combined accuracy (%FS): 0.05 ( + )
+- Sensitivity (mV/V): 2.0±0.1
+- Creep (%FS/30 min): ±0.05-±0.1
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.05-±0.1
+- Output temperature effect (%FS/10 C): ±0.05-±0.1
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 710±30
+- Output impedance (ohm): 650±10
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC
+- Wiring: (+) (-)
+
+### SHC-7 Industrial Instrument
+- URL: https://shcsensors.com/product/shc-7-industrial-instrument/
+- Summary: SHC-7 Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (t): 2 to 50t
+- Combined accuracy (%FS): 0.05 to 0.1 ( + )
+- Sensitivity (mV/V): 2.0±0.1
+- Creep (%FS/30 min): ±0.05-±0.1
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.05-±0.1
+- Output temperature effect (%FS/10 C): ±0.05-±0.1
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 370±5
+- Output impedance (ohm): 350±3
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC
+- Wiring: (+) (-)
+
+### SHC-6C Load Cell
+- URL: https://shcsensors.com/product/shc-6c-load-cell/
+- Summary: SHC-6C Load Cell is manufactured by XASHC for weighing and force measurement in scales, hoppers and testing rigs. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (kg): 1 to 30t
+- Combined accuracy (%FS): 0.03 to 0.05 ( + )
+- Sensitivity (mV/V): 2.0±0.1
+- Creep (%FS/30 min): ±0.03±0.05
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.03±0.05
+- Output temperature effect (%FS/10 C): ±0.03±0.05
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 750±30
+- Output impedance (ohm): 700±10
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC
+- Material: stainless steel
+- Wiring: (+) (-)
+
+### SHC-6D Load Cell
+- URL: https://shcsensors.com/product/shc-6d-load-cell/
+- Summary: SHC-6D Load Cell is manufactured by XASHC for weighing and force measurement in scales, hoppers and testing rigs. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (kg): 5 to 20t
+- Combined accuracy (%FS): 0.03 to 0.05 ( + )
+- Sensitivity (mV/V): 2.0±0.1
+- Creep (%FS/30 min): ±0.03±0.05
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.03±0.05
+- Output temperature effect (%FS/10 C): ±0.03±0.05
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 750±30
+- Output impedance (ohm): 700±10
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC
+- Material: stainless steel
+- Wiring: (+) (-)
+
+### SHC-6B Load Cell
+- URL: https://shcsensors.com/product/shc-6b-load-cell/
+- Summary: SHC-6B Load Cell is manufactured by XASHC for weighing and force measurement in scales, hoppers and testing rigs. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (kg): 5 to 50t
+- Combined accuracy (%FS): 0.03 to 0.05 ( + )
+- Sensitivity (mV/V): 2.0±0.1
+- Creep (%FS/30 min): ±0.03±0.05
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.03±0.05
+- Output temperature effect (%FS/10 C): ±0.03±0.05
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 750±30
+- Output impedance (ohm): 700±10
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC
+- Material: stainless steel
+- Wiring: (+) (-)
+
+### SHC-4B Load Cell
+- URL: https://shcsensors.com/product/shc-4b-load-cell/
+- Summary: SHC-4B Load Cell is manufactured by XASHC for weighing and force measurement in scales, hoppers and testing rigs. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (kg): 0.5 to 50t
+- Combined accuracy (%FS): 0.03 to 0.05 ( + )
+- Sensitivity (mV/V): 2.0±0.1
+- Creep (%FS/30 min): ±0.03±0.05
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.03±0.05
+- Output temperature effect (%FS/10 C): ±0.03±0.05
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 385±15
+- Output impedance (ohm): 350±3
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC
+- Material: stainless steel
+- Wiring: (+) (-)
+
+### SHC-5A Industrial Instrument
+- URL: https://shcsensors.com/product/shc-5a-industrial-instrument/
+- Summary: SHC-5A Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (kg): 50kg-20t
+- Combined accuracy (%FS): 0.03 0.05 ( + )
+- Sensitivity (mV/V): 2.0±0.1
+- Creep (%FS/30 min): ±0.03±0.05
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.03±0.05
+- Output temperature effect (%FS/10 C): ±0.03±0.05
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 385±15
+- Output impedance (ohm): 350±5
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC
+- Wiring: (+) (-)
+
+### SHC-5 Industrial Instrument
+- URL: https://shcsensors.com/product/shc-5-industrial-instrument/
+- Summary: SHC-5 Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (kg): 100kg
+- Combined accuracy (%FS): 0.1 ( + )
+- Sensitivity (mV/V): 2.0±0.1
+- Creep (%FS/30 min): ±0.1
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.1
+- Output temperature effect (%FS/10 C): ±0.1
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 710±15
+- Output impedance (ohm): 650±5
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC
+- Material: stainless steel
+- Wiring: (+) (-)
+
+### SHC-6A Load Cell
+- URL: https://shcsensors.com/product/shc-6a-load-cell/
+- Summary: SHC-6A Load Cell is manufactured by XASHC for weighing and force measurement in scales, hoppers and testing rigs. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (kg): 10 to 50t
+- Combined accuracy (%FS): 0.02 ( + )
+- Sensitivity (mV/V): 2.0±0.1
+- Creep (%FS/30 min): ±0.02
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.02
+- Output temperature effect (%FS/10 C): ±0.02
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 770±30
+- Output impedance (ohm): 700±5
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC
+- Wiring: (+) (-)
+
+### SHC-4B-M Weighing Module
+- URL: https://shcsensors.com/product/shc-4b-m-weighing-module/
+- Summary: SHC-4B-M Weighing Module is manufactured by XASHC for process measurement and control on industrial equipment. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### SHC-3 Industrial Instrument
+- URL: https://shcsensors.com/product/shc-3-industrial-instrument/
+- Summary: SHC-3 Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (kg): 200kg-100t
+- Combined accuracy (%FS): 0.05 ( + )
+- Sensitivity (mV/V): 2.0±0.1
+- Creep (%FS/30 min): ±0.05-±0.1
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.05-±0.1
+- Output temperature effect (%FS/10 C): ±0.05-±0.1
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 400±10
+- Output impedance (ohm): 350±2
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC
+- Wiring: (+) (-)
+
+### SHC-4A Load Cell
+- URL: https://shcsensors.com/product/shc-4a-load-cell/
+- Summary: SHC-4A Load Cell is manufactured by XASHC for weighing and force measurement in scales, hoppers and testing rigs. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (kg): 0.3 to 50t
+- Combined accuracy (%FS): 0.03 to 0.05 ( + )
+- Sensitivity (mV/V): 2.0±0.1
+- Creep (%FS/30 min): ±0.03±0.05
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.03±0.05
+- Output temperature effect (%FS/10 C): ±0.03±0.05
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 385±15
+- Output impedance (ohm): 350±3
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC
+- Wiring: (+) (-)
+
+### SHC-3B Industrial Instrument
+- URL: https://shcsensors.com/product/shc-3b-industrial-instrument/
+- Summary: SHC-3B Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (kg): 50, 100, 150kg
+- Combined accuracy (%FS): 0.02 to 0.03 ( + )
+- Sensitivity (mV/V): 2.0
+- Creep (%FS/30 min): ±0.02-±0.03
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.02-±0.03
+- Output temperature effect (%FS/10 C): ±0.02-±0.03
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 380±10
+- Output impedance (ohm): 350±3
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC
+- Material: stainless steel
+- Wiring: (+) (-)
+
+### SHC-3A Industrial Instrument
+- URL: https://shcsensors.com/product/shc-3a-industrial-instrument/
+- Summary: SHC-3A Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (kg): 50 to 150kg
+- Combined accuracy (%FS): 0.02 to 0.03 ( + )
+- Sensitivity (mV/V): 2.0
+- Creep (%FS/30 min): ±0.02-±0.03
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.02-±0.03
+- Output temperature effect (%FS/10 C): ±0.02-±0.03
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 380±10
+- Output impedance (ohm): 350±3
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC
+- Material: stainless steel
+- Wiring: (+) (-)
+
+### SHC-2 Industrial Instrument
+- URL: https://shcsensors.com/product/shc-2-industrial-instrument/
+- Summary: SHC-2 Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (kg): 150 to 1000kg
+- Combined accuracy (%FS): 0.05 ( + )
+- Sensitivity (mV/V): 2.0±0.1
+- Creep (%FS/30 min): ±0.05
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.05
+- Output temperature effect (%FS/10 C): ±0.05
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 710±15
+- Output impedance (ohm): 650±5
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC
+- Wiring: (+) (-)
+
+### SHC-2C Load Cell
+- URL: https://shcsensors.com/product/shc-2c-load-cell/
+- Summary: SHC-2C Load Cell is manufactured by XASHC for weighing and force measurement in scales, hoppers and testing rigs. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (kg): 50 to 1000kg
+- Combined accuracy (%FS): 0.05 ( + )
+- Sensitivity (mV/V): 2.0±0.1
+- Creep (%FS/30 min): ±0.05-±0.1
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.05-±0.1
+- Output temperature effect (%FS/10 C): ±0.05-±0.1
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 385±10
+- Output impedance (ohm): 350±5
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC
+- Wiring: (+) (-)
+
+### SHC-2D Load Cell
+- URL: https://shcsensors.com/product/shc-2d-load-cell/
+- Summary: SHC-2D Load Cell is manufactured by XASHC for weighing and force measurement in scales, hoppers and testing rigs. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (kg): 50 to 2000kg
+- Combined accuracy (%FS): 0.05 ( + )
+- Sensitivity (mV/V): 2.0±0.1
+- Creep (%FS/30 min): ±0.05-±0.1
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.05-±0.1
+- Output temperature effect (%FS/10 C): ±0.05-±0.1
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 385±10
+- Output impedance (ohm): 350±3
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC
+- Wiring: (+) (-)
+
+### SHC-2B Load Cell
+- URL: https://shcsensors.com/product/shc-2b-load-cell/
+- Summary: SHC-2B Load Cell is manufactured by XASHC for weighing and force measurement in scales, hoppers and testing rigs. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (kg): 200 to 700kg
+- Combined accuracy (%FS): 0.05 ( + )
+- Sensitivity (mV/V): 2.0±0.1
+- Creep (%FS/30 min): ±0.05-±0.1
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.05-±0.1
+- Output temperature effect (%FS/10 C): ±0.05-±0.1
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 380±20
+- Output impedance (ohm): 350±10
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC
+- Wiring: (+) (-)
+
+### SHC-2A Load Cell
+- URL: https://shcsensors.com/product/shc-2a-load-cell/
+- Summary: SHC-2A Load Cell is manufactured by XASHC for weighing and force measurement in scales, hoppers and testing rigs. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (kg): 100 to 700kg
+- Combined accuracy (%FS): 0.05 ( + )
+- Sensitivity (mV/V): 2.0±0.1
+- Creep (%FS/30 min): ±0.05-±0.1
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.05-±0.1
+- Output temperature effect (%FS/10 C): ±0.05-±0.1
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 380±20
+- Output impedance (ohm): 350±10
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC
+- Wiring: (+) (-)
+
+### SHC-220A Control Instrument
+- URL: https://shcsensors.com/product/shc-220a-control-instrument/
+- Summary: SHC-220A Control Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Display: LED . : -9999 to 29500
+- Relay output: available
+
+### SHC-1 Load Cell
+- URL: https://shcsensors.com/product/shc-1-load-cell/
+- Summary: SHC-1 Load Cell is manufactured by XASHC for weighing and force measurement in scales, hoppers and testing rigs. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (kg): 3 to 150kg
+- Combined accuracy (%FS): 0.05 ( + )
+- Sensitivity (mV/V): 2.0±0.1
+- Creep (%FS/30 min): ±0.05-±0.1
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.05-±0.1
+- Output temperature effect (%FS/10 C): ±0.05-±0.1
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 385±10
+- Output impedance (ohm): 350±5
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC
+- Wiring: (+) (-)
+
+### SHC-1B Load Cell
+- URL: https://shcsensors.com/product/shc-1b-load-cell/
+- Summary: SHC-1B Load Cell is manufactured by XASHC for weighing and force measurement in scales, hoppers and testing rigs. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (kg): 150kg
+- Combined accuracy (%FS): 0.1 ( + )
+- Sensitivity (mV/V): 2.0
+- Creep (%FS/30 min): ±0.1
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.1
+- Output temperature effect (%FS/10 C): ±0.1
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 700±15
+- Output impedance (ohm): 650±5
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC
+- Wiring: (+) (-)
+
+### SHC-1A Industrial Instrument
+- URL: https://shcsensors.com/product/shc-1a-industrial-instrument/
+- Summary: SHC-1A Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (kg): 3 to 150kg
+- Combined accuracy (%FS): 0.3 ( + )
+- Sensitivity (mV/V): 40.0±0.1
+- Creep (%FS/30 min): ±0.3
+- Zero output (%FS): ±4
+- Zero temperature effect (%FS/10 C): ±0.3-±0.1
+- Output temperature effect (%FS/10 C): ±0.3-±0.1
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 350±30 Ω 120±30 Ω
+- Output impedance (ohm): 350±10 Ω 120±10 Ω
+- Insulation resistance (Mohm): ≥3000
+- Safe overload (%FS): 150
+- Bridge excitation: 6VDC
+- Wiring: (+) (-)
+
+### SHC-14 Load Cell
+- URL: https://shcsensors.com/product/shc-14-load-cell/
+- Summary: SHC-14 Load Cell is manufactured by XASHC for weighing and force measurement in scales, hoppers and testing rigs. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (kg): 0.2 to 25t
+- Combined accuracy (%FS): 0.05 ( + )
+- Sensitivity (mV/V): 2.00
+- Creep (%FS/30 min): ±0.03-±0.05
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.03-±0.05
+- Output temperature effect (%FS/10 C): ±0.03-±0.05
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 385±30 750±30
+- Output impedance (ohm): 350±4700±4
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC
+- Material: stainless steel
+- Wiring: (+) (-)
+
+### SHC-14 Industrial Instrument
+- URL: https://shcsensors.com/product/shc-14-industrial-instrument/
+- Summary: SHC-14 Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (t): 0 to 10t
+- Combined accuracy (%FS): 0.05 ( + )
+- Sensitivity (mV/V): 2.0
+- Creep (%FS/30 min): ±0.02-±0.03
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.02-±0.03
+- Output temperature effect (%FS/10 C): ±0.02-±0.03
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 750±15
+- Output impedance (ohm): 700±5
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC, 20VDC
+- Material: stainless steel
+- Wiring: (+) (-)
+
+### SHC-13 Industrial Instrument
+- URL: https://shcsensors.com/product/shc-13-industrial-instrument/
+- Summary: SHC-13 Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (t): 10 to 42t
+- Combined accuracy (%FS): 0.3 ( + )
+- Sensitivity (mV/V): 1.5
+- Creep (%FS/30 min): ±0.02-±0.03
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.02-±0.03
+- Output temperature effect (%FS/10 C): ±0.02-±0.03
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 780±30
+- Output impedance (ohm): 700±4
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 120
+- Bridge excitation: 10VDC, 20VDC
+- Material: stainless steel
+- Wiring: (+) (-)
+
+### SHC-12 Industrial Instrument
+- URL: https://shcsensors.com/product/shc-12-industrial-instrument/
+- Summary: SHC-12 Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (t): 1 to 10t
+- Combined accuracy (%FS): 0.5 ( + )
+- Sensitivity (mV/V): 1.5
+- Creep (%FS/30 min): ±0.02-±0.03
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.02-±0.03
+- Output temperature effect (%FS/10 C): ±0.02-±0.03
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 780±30
+- Output impedance (ohm): 700±4
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC, 20VDC
+- Material: stainless steel
+- Wiring: (+) (-)
+
+### SHC-11 Industrial Instrument
+- URL: https://shcsensors.com/product/shc-11-industrial-instrument/
+- Summary: SHC-11 Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Capacity (t): 3 to 10t
+- Combined accuracy (%FS): 0.02 ( + )
+- Sensitivity (mV/V): 1.5
+- Creep (%FS/30 min): ±0.02
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.02
+- Output temperature effect (%FS/10 C): ±0.02
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 380±10
+- Output impedance (ohm): 350±3
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC
+- Material: stainless steel
+- Wiring: (+) (-)
+
+### LC8200M Weighing Module
+- URL: https://shcsensors.com/product/lc8200m-weighing-module/
+- Summary: LC8200M Weighing Module is manufactured by XASHC for process measurement and control on industrial equipment. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### BSQ Industrial Instrument
+- URL: https://shcsensors.com/product/bsq-industrial-instrument/
+- Summary: BSQ Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### BSQ-4 Industrial Instrument
+- URL: https://shcsensors.com/product/bsq-4-industrial-instrument/
+- Summary: BSQ-4 Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Supply voltage: 12VDC, 24VDC, AC220V
+- Protection class: IP65
+
+### BSQ-4A Industrial Instrument
+- URL: https://shcsensors.com/product/bsq-4a-industrial-instrument/
+- Summary: BSQ-4A Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Supply voltage: 12VDC, 24VDC, AC220V
+- Protection class: IP65
+
+### BSQ-1 Industrial Instrument
+- URL: https://shcsensors.com/product/bsq-1-industrial-instrument/
+- Summary: BSQ-1 Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### BSQ-1A Industrial Instrument
+- URL: https://shcsensors.com/product/bsq-1a-industrial-instrument/
+- Summary: BSQ-1A Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### BK-4C Industrial Instrument
+- URL: https://shcsensors.com/product/bk-4c-industrial-instrument/
+- Summary: BK-4C Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+## Force and Torque Sensors
+### SHCN-6 Torque Sensor
+- URL: https://shcsensors.com/product/shcn-6-torque-sensor/
+- Summary: SHCN-6 Torque Sensor is manufactured by XASHC for rotating torque measurement on shafts, motors and test benches. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Combined accuracy (%FS): 0.1 0.2 0.3 ( + )
+- Output: 1.5 mV/V, 0 to 5V, 1 to 5V, 0 to 10mA, 4 to 20mA
+- Creep (%FS/30 min): ±0.1
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.1-±0.5
+- Output temperature effect (%FS/10 C): ±0.1-±0.5
+- Operating temperature: -20 C-+80 C
+- Input impedance (ohm): 750±15 Ω 380±10 Ω
+- Output impedance (ohm): 700±5 Ω 350±3 Ω
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Material: stainless steel
+- Wiring: (+) (-)
+
+### SHN500 Industrial Instrument
+- URL: https://shcsensors.com/product/shn500-industrial-instrument/
+- Summary: SHN500 Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+
+### SHCN-5 Torque Sensor
+- URL: https://shcsensors.com/product/shcn-5-torque-sensor/
+- Summary: SHCN-5 Torque Sensor is manufactured by XASHC for rotating torque measurement on shafts, motors and test benches. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Combined accuracy (%FS): 0.1 0.2 0.3 ( + )
+- Sensitivity (mV/V): 1.0 to 1.5
+- Creep (%FS/30 min): ±0.05
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.05
+- Output temperature effect (%FS/10 C): ±0.05
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 750±15 Ω 380±10 Ω
+- Output impedance (ohm): 700±5 Ω 350±3 Ω
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC
+- Material: stainless steel
+- Wiring: (+) (-)
+
+### SHCN-4 Torque Sensor
+- URL: https://shcsensors.com/product/shcn-4-torque-sensor/
+- Summary: SHCN-4 Torque Sensor is manufactured by XASHC for rotating torque measurement on shafts, motors and test benches. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Measuring range: 0-±5. ±10. ±20. ±50. ±100. ±200. ±500. ±1000 . ±2000 ±5000 ±10000 ±20000 ±3+5+6
+- Storage temperature: -20-60 C
+
+### SHCN-3 Torque Sensor
+- URL: https://shcsensors.com/product/shcn-3-torque-sensor/
+- Summary: SHCN-3 Torque Sensor is manufactured by XASHC for rotating torque measurement on shafts, motors and test benches. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Combined accuracy (%FS): 0.1 0.3 0.5 ( + )
+- Sensitivity (mV/V): 1.0 to 2.0
+- Creep (%FS/30 min): ±0.05
+- Zero output (%FS): ±2
+- Zero temperature effect (%FS/10 C): ±0.05
+- Output temperature effect (%FS/10 C): ±0.05
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 750±15 Ω 380±10 Ω
+- Output impedance (ohm): 700±5 Ω 350±3 Ω
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 120
+- Bridge excitation: 10VDC
+- Material: stainless steel
+- Wiring: (+) (-)
+
+### SHCN-2 Torque Sensor
+- URL: https://shcsensors.com/product/shcn-2-torque-sensor/
+- Summary: SHCN-2 Torque Sensor is manufactured by XASHC for rotating torque measurement on shafts, motors and test benches. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Combined accuracy (%FS): 0.1 0.2 0.3 ( + )
+- Sensitivity (mV/V): 1.0 to 2.0
+- Creep (%FS/30 min): ±0.1-±0.05
+- Zero output (%FS): ±2
+- Zero temperature effect (%FS/10 C): ±0.05
+- Output temperature effect (%FS/10 C): ±0.05
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 380±10 Ω 750±15 Ω
+- Output impedance (ohm): 350±3 Ω 700±5 Ω
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 120
+- Bridge excitation: 10VDC
+- Material: stainless steel
+- Wiring: (+) (-)
+
+### SHCN-1 Torque Sensor
+- URL: https://shcsensors.com/product/shcn-1-torque-sensor/
+- Summary: SHCN-1 Torque Sensor is manufactured by XASHC for rotating torque measurement on shafts, motors and test benches. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Combined accuracy (%FS): 0.1 0.2 0.3 ( + )
+- Sensitivity (mV/V): 1.0 to 1.5
+- Creep (%FS/30 min): ±0.1-±0.3
+- Zero output (%FS): ±1
+- Zero temperature effect (%FS/10 C): ±0.1-±0.3
+- Output temperature effect (%FS/10 C): ±0.1-±0.3
+- Operating temperature: -20 C-+65 C
+- Input impedance (ohm): 750±30
+- Output impedance (ohm): 700±5
+- Insulation resistance (Mohm): ≥5000
+- Safe overload (%FS): 150
+- Bridge excitation: 10VDC
+- Material: stainless steel
+- Wiring: (+) (-)
+
+## Panel Instruments and Controllers
+### SHC-XST-D Control Instrument
+- URL: https://shcsensors.com/product/shc-xst-d-control-instrument/
+- Summary: SHC-XST-D Control Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Accuracy: ±0.2% FS
+- A/D converter: 16-bit
+- Power supply: 220V AC
+- Relay output: available
+- EMC immunity: class I
+- Input signal: RTD, thermocouple, DC current 4 to 20 mA, DC voltage 0 to 10 V
+- Function: weighing indicator
+
+### SHC-XST Control Instrument
+- URL: https://shcsensors.com/product/shc-xst-control-instrument/
+- Summary: SHC-XST Control Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Accuracy: ±0.2% FS
+- Program profile: 8 segments
+- Input signal: RTD, thermocouple
+- Function: weighing indicator
+
+### SHC-R80 Industrial Instrument
+- URL: https://shcsensors.com/product/shc-r80-industrial-instrument/
+- Summary: SHC-R80 Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Function: paperless recorder
+
+### SHC-R70B Industrial Instrument
+- URL: https://shcsensors.com/product/shc-r70b-industrial-instrument/
+- Summary: SHC-R70B Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Channels: 8 to 64
+- Input signal: thermocouple, DC current 4 to 20 mA, DC voltage 0 to 10 V
+- Display: 5-inch 320×234 LCD
+
+### SHC-XSE Control Instrument
+- URL: https://shcsensors.com/product/shc-xse-control-instrument/
+- Summary: SHC-XSE Control Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Program profile: 8 segments
+- Function: weighing indicator
+
+### SHC-R70 Industrial Instrument
+- URL: https://shcsensors.com/product/shc-r70-industrial-instrument/
+- Summary: SHC-R70 Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- A/D converter: 16-bit
+- Power supply: 220V AC
+- Channels: 1 to 16
+- Logging memory: 64 MB internal
+- Function: paperless recorder
+- Data export: USB flash drive port
+
+### SHC-R10R Industrial Instrument
+- URL: https://shcsensors.com/product/shc-r10r-industrial-instrument/
+- Summary: SHC-R10R Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Accuracy: ±0.2% FS
+- A/D converter: 16-bit
+- Control cycle: 0.2 s
+- Relay output: available
+- EMC immunity: class I
+- Input signal: RTD, thermocouple, DC current 4 to 20 mA, DC voltage 0 to 10 V, remote pressure transmitter
+- Function: paperless recorder
+
+### SHC-R30 Industrial Instrument
+- URL: https://shcsensors.com/product/shc-r30-industrial-instrument/
+- Summary: SHC-R30 Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- A/D converter: 16-bit
+- Power supply: 220V AC
+- Channels: 1 to 16
+- Logging memory: 64 MB internal
+- Display: 5-inch 320×240 LCD
+- Function: paperless recorder
+- Data export: USB flash drive port
+
+### SHC-M Industrial Instrument
+- URL: https://shcsensors.com/product/shc-m-industrial-instrument/
+- Summary: SHC-M Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Power supply: 220V AC
+
+### SHC-N6 Industrial Instrument
+- URL: https://shcsensors.com/product/shc-n6-industrial-instrument/
+- Summary: SHC-N6 Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Panel size: 72×72 mm
+- Power supply: 220V AC
+- Relay output: available
+- Counting frequency: 10kHz
+- Sensor supply: 150mA
+- Function: counter / batch controller
+
+### SHC-N Industrial Instrument
+- URL: https://shcsensors.com/product/shc-n-industrial-instrument/
+- Summary: SHC-N Industrial Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Counting frequency: 10kHz
+- Function: counter / batch controller
+
+### SHC-LE Multi-channel Scanner
+- URL: https://shcsensors.com/product/shc-le-multi-channel-scanner/
+- Summary: SHC-LE Multi-channel Scanner is manufactured by XASHC for multi-point temperature or process signal scanning from one panel unit. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Accuracy: ±0.05% FS
+- Power supply: 220V AC
+
+### SHC-L8 Multi-channel Scanner
+- URL: https://shcsensors.com/product/shc-l8-multi-channel-scanner/
+- Summary: SHC-L8 Multi-channel Scanner is manufactured by XASHC for multi-point temperature or process signal scanning from one panel unit. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Accuracy: ±0.2% FS
+- Power supply: 220V AC
+- Relay output: available
+- EMC immunity: class I
+
+### SHC-L16 Multi-channel Scanner
+- URL: https://shcsensors.com/product/shc-l16-multi-channel-scanner/
+- Summary: SHC-L16 Multi-channel Scanner is manufactured by XASHC for multi-point temperature or process signal scanning from one panel unit. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Accuracy: ±0.2% FS
+- Relay output: available
+- EMC immunity: class I
+
+### SHC-CHB Control Instrument
+- URL: https://shcsensors.com/product/shc-chb-control-instrument/
+- Summary: SHC-CHB Control Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Accuracy: ±0.2% FS
+- Program profile: 8 segments
+
+### SHC-CH6 Control Instrument
+- URL: https://shcsensors.com/product/shc-ch6-control-instrument/
+- Summary: SHC-CH6 Control Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Accuracy: ±0.5% FS
+- Alarm outputs: 2 relay points, upper or lower limit selectable
+
+### SHC-C9 PID Controller
+- URL: https://shcsensors.com/product/shc-c9-pid-controller/
+- Summary: SHC-C9 PID Controller is manufactured by XASHC for closed-loop temperature, pressure or flow control from a panel-mounted controller. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Accuracy: ±0.2% FS
+- A/D converter: 16-bit
+- Control cycle: 0.2 s
+- Power supply: 220V AC
+- Control mode: manual / automatic switching
+- Tuning: auto-tuning PID
+- Relay output: available
+- Program profile: 30 segments
+- EMC immunity: class I
+- Input signal: RTD, thermocouple, DC current 4 to 20 mA, DC voltage 0 to 10 V, remote pressure transmitter
+- Alarm outputs: up to 3 relay points
+
+### SHC-C5 PID Controller
+- URL: https://shcsensors.com/product/shc-c5-pid-controller/
+- Summary: SHC-C5 PID Controller is manufactured by XASHC for closed-loop temperature, pressure or flow control from a panel-mounted controller. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Accuracy: ±0.2% FS
+- A/D converter: 16-bit
+- Control cycle: 0.2 s
+- Power supply: 220V AC
+- Display: dual 4-digit LED
+- Control mode: manual / automatic switching
+- Tuning: auto-tuning PID
+- Relay output: available
+- EMC immunity: class I
+- Input signal: RTD, thermocouple, DC current 4 to 20 mA, DC voltage 0 to 10 V, remote pressure transmitter
+- Alarm outputs: up to 3 relay points
+
+### SHC-BT Loop-powered Display
+- URL: https://shcsensors.com/product/shc-bt-loop-powered-display/
+- Summary: SHC-BT Loop-powered Display is manufactured by XASHC for local indication on a 4-20 mA loop without extra wiring. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Loop drop: 3.3V at 20 mA
+- Wiring: two-wire, loop powered
+- Overload current: 100mA
+
+### SHC Multi-channel Scanner
+- URL: https://shcsensors.com/product/shc-multi-channel-scanner/
+- Summary: SHC Multi-channel Scanner is manufactured by XASHC for multi-point temperature or process signal scanning from one panel unit. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Accuracy: ±0.2% FS
+- Channels: 5 to 80
+
+### PY500 Control Instrument
+- URL: https://shcsensors.com/product/py500-control-instrument/
+- Summary: PY500 Control Instrument is manufactured by XASHC for panel indication, alarm and signal conditioning inside control cabinets. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
+- Relay output: available
+
+## Data Acquisition
+### SHC-M400 Data Acquisition Module
+- URL: https://shcsensors.com/product/shc-m400-data-acquisition-module/
+- Summary: SHC-M400 Data Acquisition Module is manufactured by XASHC for collecting and logging sensor signals for later analysis. The unit is produced at our plant in Jingyang, Xianyang, Shaanxi, China and ships with its own test record.
 
