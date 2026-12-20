@@ -1532,6 +1532,7 @@
 
 ## Technical notes
 - Index: https://shcsensors.com/news/
+- Explosion Protection and Ingress Ratings for Metallurgy and Heavy Industry Installations (2026-12-20): https://shcsensors.com/articles/explosion-protection-and-ingress-ratings-for-metallurgy-and-heavy/ — Compliance in Metallurgy and Heavy Industry is decided by the area classification drawing, not by the instrument catalogue. The transmitter has to match the dra
 - Signal Wiring, Grounding and Loop Integrity for Metallurgy and Heavy Industry (2026-12-20): https://shcsensors.com/articles/signal-wiring-grounding-and-loop-integrity-for-metallurgy-and-heavy/ — Most intermittent readings in Metallurgy and Heavy Industry trace back to the loop rather than the sensor, and a few wiring decisions made at installation deter
 - Installing Pressure Transmitters in Power Generation: Mounting, Impulse Lines and Grounding (2026-12-20): https://shcsensors.com/articles/installing-pressure-transmitters-in-power-generation-mounting/ — Most transmitter problems attributed to the instrument are created during installation. In Power Generation, the mounting position and the impulse line layout d
 - Diagnosing Transmitter Faults in Pulp and Paper Mills: Zero Drift, Spikes and Blocked Ports (2026-12-20): https://shcsensors.com/articles/diagnosing-transmitter-faults-in-pulp-and-paper-mills-zero-drift/ — A wrong reading in Pulp and Paper Mills has three possible owners: the process, the installation and the instrument. The diagnostic order matters, because repla
