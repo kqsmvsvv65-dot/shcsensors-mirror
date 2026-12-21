@@ -1,0 +1,98 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Choosing Panel Instruments: Accuracy, Scan Rate, Relay Logic and Logging — XASHC</title><meta name="description" content="Panel instruments - controllers, scanners, recorders and loop displays - are specified on four things that are
+usually quoted badly: input compatibility, accura"><link rel="canonical" href="https://shcsensors.com/articles/choosing-panel-instruments-accuracy-scan-rate-relay-logic-and-logging/"><style>body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2933;line-height:1.65;background:#fff}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid #e3e7ec;padding:18px 0;margin-bottom:8px}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{font-weight:700;letter-spacing:.06em;font-size:15px}
+header a{color:#1f2933;text-decoration:none;font-size:13.5px;margin-left:16px}
+.note{background:#f5f7fa;border-left:3px solid #94a3b8;padding:10px 14px;font-size:13px;color:#475467;margin:18px 0}
+h1{font-size:27px;line-height:1.3;margin:28px 0 12px}
+h2{font-size:19px;margin:34px 0 10px;padding-bottom:7px;border-bottom:2px solid #1f2933}
+p,li{font-size:15px;color:#3d4a58}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0 0}
+th,td{border:1px solid #e3e7ec;padding:9px 12px;text-align:left;vertical-align:top}
+th{background:#f7f8fa;font-weight:500;width:36%}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:14px}
+.card{border:1px solid #e3e7ec;border-radius:10px;padding:16px 18px}
+.card a{color:#0f1c2b;text-decoration:none;font-weight:600;font-size:14.5px}
+.card p{margin:6px 0 0;font-size:13.5px;color:#667085}
+.meta{font-size:13px;color:#8a97a6;margin:4px 0 0}
+footer{margin-top:56px;border-top:1px solid #e3e7ec;padding:24px 0 40px;font-size:13px;color:#667085}
+.faq dt{font-weight:600;font-size:15px;margin:16px 0 6px;color:#0f1c2b}
+.faq dd{margin:0;font-size:14.5px;color:#3d4a58}
+a{color:#0b5cad}
+</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-21.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / Choosing Panel Instruments: Accuracy, Scan Rate, Relay Logic and Logging</p><h1>Choosing Panel Instruments: Accuracy, Scan Rate, Relay Logic and Logging</h1><p class="meta">Published 2026-12-20</p><article><p class="xp-lead">Panel instruments - controllers, scanners, recorders and loop displays - are specified on four things that are
+usually quoted badly: input compatibility, accuracy against full scale, how often a channel is actually read, and what the relay
+contacts do when power fails. This note covers those four, plus the logging depth a trend or batch record actually needs.</p>
+
+<h2>Universal inputs and what "universal" has to include</h2>
+<p>A universal input card accepts Pt100 and Pt1000 resistance sensors, thermocouples of several types, 4 to 20 mA and 0 to 10 V
+without a hardware change. On our controllers the input set is RTD, thermocouple, DC current 4 to 20 mA and DC voltage 0 to 10 V.
+The value of a universal input is not versatility for its own sake - it is that a spare channel can be re-tasked during
+commissioning without ordering a different card, and that a plant standardises on one instrument type across temperature, pressure
+and level loops.</p>
+<p>Two limits are worth checking before ordering. First, a universal input is linearised per input type; changing the input type in
+the menu also changes the linearisation, so a channel configured for a K thermocouple will read a Pt100 incorrectly until the type
+is changed. Second, galvanic isolation between channels is not universal - shared common inputs are cheaper but tie the sensors
+together electrically, which matters where one sensor is grounded through its sheath.</p>
+
+<h2>Accuracy against full scale, not against reading</h2>
+<p>Panel instruments are normally quoted at ±0.2 %FS. On a 0 to 600 °C range that is ±1.2 °C regardless of the reading; on a 0 to
+100 °C range it is ±0.2 °C. The A/D resolution behind that figure is typically 16-bit, which is more than the accuracy figure
+needs, and exists so that the display does not flicker in the last digit. The practical consequence is the same as for
+transmitters: narrow the range to the process window and the instrument gets better at no cost.</p>
+<p>Where the instrument reads a 4 to 20 mA transmitter, the error budget is the sum of transmitter error and display error. A
+0.5 %FS transmitter on a 0 to 10 bar range contributes ±0.05 bar; the display adds ±0.02 bar at 0.2 %FS. Improving the display
+beyond that point buys nothing.</p>
+
+<h2>Scan rate and channel count</h2>
+<p>A multi-channel scanner reads its channels in sequence, not simultaneously. With 8 to 64 channels on one instrument, the
+per-channel update rate falls as channels are added, and the display's refresh rate says nothing about it. For alarm scanning and
+trend logging that is acceptable; for a fast interlock it is not, and the interlock belongs in a PLC or a dedicated trip amplifier.</p>
+<p>Recorders follow the same logic. A 1 to 16 channel paperless recorder with 64 MB internal memory and a USB export port is sized
+for trend records at minute or second intervals over weeks, not for capturing a 20 ms transient. Define the record interval from
+the shortest event the record must resolve, then check that the memory and the export routine cover the retention period.</p>
+
+<h2>Relay logic: what happens when the power fails</h2>
+<p>Alarm and control relays are the part of a panel instrument that touches the plant. Three settings decide whether they help or
+harm: whether the relay is energised or de-energised in the normal state, the hysteresis band that stops chatter at the setpoint,
+and the delay that ignores a transient. A de-energised-normal relay drops out on power failure and therefore fails to the alarm
+state - the correct choice for a high-temperature or high-pressure trip. An energised-normal relay is used only where the
+consequence of a spurious trip is worse than the consequence of a missed alarm.</p>
+<p>For on/off control of a heater, a solenoid or a pump, the hysteresis band should be wider than the process noise, and the cycle
+time should be longer than the actuator's own response. A band narrower than the noise produces relay chatter that destroys
+contacts long before the process is at risk. Where the load is inductive, the relay should drive an interposing contactor, not the
+coil directly.</p>
+
+<h2>Loop-powered displays and panel space</h2>
+<p>A loop-powered display takes its supply from the 4 to 20 mA loop and needs no separate power connection - useful in a
+field enclosure or where a 220 V feed is not available at the panel. The cost is a voltage drop in the loop, typically 2 to 4 V,
+which must be checked against the transmitter's load capability: a 750 ohm transmitter at 24 VDC has enough headroom for a display
+and a 250 ohm input card, but not for a display and two input cards.</p>
+<p>Panel dimensions drive the choice of format. 72 × 72 mm instruments fit four across a standard 300 mm sub-panel; 96 × 96 mm
+instruments fit three. Power is usually 220 VAC, with 24 VDC available for field installations. Where several instruments share a
+sub-panel, allow space for the terminal covers - a row of instruments mounted edge to edge cannot be wired.</p>
+
+<h2>Frequently Asked Questions</h2>
+<h3>Can one scanner handle RTDs and 4-20 mA transmitters together?</h3>
+<p>Yes, on the universal-input models, with the input type set per channel. Isolation between channels should be confirmed where the
+sensors are grounded at different potentials.</p>
+<h3>How many records fit in 64 MB?</h3>
+<p>It depends on channel count and record interval. Sixteen channels at one record per second is roughly 5 MB per day; the same
+sixteen channels at one record per minute is under 100 kB per day. Size the interval from the process, not from the memory.</p>
+<h3>Why does my controller overshoot on start-up?</h3>
+<p>Usually an integral term that starts winding up while the process is far from setpoint. Enable integral hold or anti-windup, and
+set the proportional band from the actual process response rather than from the factory default.</p>
+<h3>Should the trip relay be wired normally open or normally closed?</h3>
+<p>Wire so that loss of power produces the safe state for the process, and check the instrument's normal-state setting matches the
+wiring. The two are independent choices and are the most common source of a trip that works on test and fails in service.</p>
+
+<h2>Products for this application</h2>
+<ul class="xp-related"><li><a href="/product/shc-c5-pid-controller/">SHC-C5 PID Controller</a> &mdash; universal input, relay and 4-20 mA retransmission, 0.2 %FS.</li><li><a href="/product/shc-r70-industrial-instrument/">SHC-R70 Paperless Recorder</a> &mdash; 1 to 16 channels, 64 MB internal memory, USB export.</li><li><a href="/product/shc-l16-multi-channel-scanner/">SHC-L16 Multi-channel Scanner</a> &mdash; 16 channels of RTD, thermocouple or 4-20 mA with alarm relays.</li></ul>
+<p>Full range: <a href="/product-category/instruments-systems/panel-instruments/">panel instrument range</a>.</p>
+<h2>Related reading</h2>
+<ul class="xp-related"><li><a href="/articles/pt100-temperature-transmitters-two-wire-loops-and-exia-selection/">Pt100 Temperature Transmitters: Two-Wire Loops, Head Mounting and Ex Ia Selection</a></li><li><a href="/articles/load-cell-capacity-accuracy-and-mounting-in-weighing-systems/">Load Cells in Weighing Systems: Capacity, Accuracy Class and Mounting</a></li></ul>
+<h2>Specify from your process conditions</h2>
+<p>Send the input types, channel count, alarm function, output required and panel space. Our engineers return a model code, lead time and price within one business day (Mon-Sat, 08:30-18:00 GMT+8).</p>
+<p style="margin:18px 0 0"><a href="/contact-us/?model=SHC-C5%20PID%20Controller" style="display:inline-block;background:#0b2239;color:#fff;padding:13px 22px;border-radius:9px;text-decoration:none;font-weight:600;font-size:14px">Request a quotation</a>&nbsp;&nbsp;<a href="https://wa.me/8615529283736" target="_blank" rel="noopener nofollow" style="display:inline-block;border:1px solid #0b2239;color:#0b2239;padding:12px 20px;border-radius:9px;text-decoration:none;font-weight:600;font-size:14px">WhatsApp</a></p>
+<p style="font-size:13px;color:#5b6674;margin-top:10px">Or email <a href="mailto:shc-sensor@foxmail.com">shc-sensor@foxmail.com</a> &middot; +86 155 2928 3736</p></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ultrasonic Level Meters: Dead Zone, Foam and Vapour Problems — XASHC</title><meta name="description" content="An ultrasonic level meter usually fails in a predictable order: the dead zone first, foam second, and vapour or condensation third. Each has a different remedy,"><link rel="canonical" href="https://shcsensors.com/articles/ultrasonic-level-meter-dead-zone-foam-and-vapour/"><style>body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2933;line-height:1.65;background:#fff}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid #e3e7ec;padding:18px 0;margin-bottom:8px}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{font-weight:700;letter-spacing:.06em;font-size:15px}
+header a{color:#1f2933;text-decoration:none;font-size:13.5px;margin-left:16px}
+.note{background:#f5f7fa;border-left:3px solid #94a3b8;padding:10px 14px;font-size:13px;color:#475467;margin:18px 0}
+h1{font-size:27px;line-height:1.3;margin:28px 0 12px}
+h2{font-size:19px;margin:34px 0 10px;padding-bottom:7px;border-bottom:2px solid #1f2933}
+p,li{font-size:15px;color:#3d4a58}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0 0}
+th,td{border:1px solid #e3e7ec;padding:9px 12px;text-align:left;vertical-align:top}
+th{background:#f7f8fa;font-weight:500;width:36%}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:14px}
+.card{border:1px solid #e3e7ec;border-radius:10px;padding:16px 18px}
+.card a{color:#0f1c2b;text-decoration:none;font-weight:600;font-size:14.5px}
+.card p{margin:6px 0 0;font-size:13.5px;color:#667085}
+.meta{font-size:13px;color:#8a97a6;margin:4px 0 0}
+footer{margin-top:56px;border-top:1px solid #e3e7ec;padding:24px 0 40px;font-size:13px;color:#667085}
+.faq dt{font-weight:600;font-size:15px;margin:16px 0 6px;color:#0f1c2b}
+.faq dd{margin:0;font-size:14.5px;color:#3d4a58}
+a{color:#0b5cad}
+</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-21.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / Ultrasonic Level Meters: Dead Zone, Foam and Vapour Problems</p><h1>Ultrasonic Level Meters: Dead Zone, Foam and Vapour Problems</h1><p class="meta">Published 2026-12-20</p><article><p class="xp-lead">An ultrasonic level meter usually fails in a predictable order: the dead zone first, foam second, and vapour or condensation third. Each has a different remedy, and none of them is solved by buying a more expensive transducer.</p>
+<h2>How the Echo Is Produced</h2>
+<p>A transducer fires a burst of sound at the surface and times the return. The time of flight is converted to distance using the speed of sound in air, which is roughly 343 m/s at 20 °C and changes by about 0.6 m/s for every degree. A tank with warm vapour above a cold liquid therefore has a temperature gradient in the sound path, and an uncompensated instrument will read short.</p>
+<p>The SHCS-1 covers 0 to 30 m with resolution of 1 mm below 10 m and 5 mm above, accuracy of ±0.25 %FS or ±0.5 %FS, and runs on 24 VDC or 220 VAC at IP66. Those figures hold in still air with a clean reflecting surface; the installation decides whether the conditions exist.</p>
+
+<h2>The Dead Zone Is a Hard Limit</h2>
+<p>Immediately below the transducer face there is a region where the transmitter is still ringing from its own pulse and cannot hear a return. This near-field dead zone is typically 0.3 to 0.5 m, and it is a property of the transducer, not a setting.</p>
+<p>The mounting height must therefore be the maximum level plus the dead zone plus a working margin. A common mistake is to mount the instrument to cover 0-100 % of the tank height and then discover that the top 40 cm is unmeasurable, which is exactly where the high-level alarm sits. Set the alarm below the dead zone, or mount higher and accept a small unmeasured band at the bottom.</p>
+
+<h2>Foam, Vapour and Condensation</h2>
+<p>Foam is the most reliable way to make an ultrasonic measurement fail. Thin, loose foam scatters part of the pulse and softens the echo. Dense detergent foam absorbs it, and the instrument reports loss of echo at a level that has not changed. There is no mounting position that fixes this; the alternatives are a guided-wave instrument or a submersible pressure transmitter.</p>
+<p>Vapour and mist attenuate sound in the same way, and condensation on the transducer face is worse still: a water film both attenuates and detunes the crystal. In tanks that are heated, or that cycle between warm and cold, a transducer with a self-cleaning face or a purge connection is worth more than extra accuracy.</p>
+
+<h2>Tank Internals and False Echoes</h2>
+<p>Agitator blades, ladder rungs, heating coils, inlet streams and weld seams all return echoes. Modern instruments store an echo profile and suppress returns from known fixed objects, which works when the tank is empty and the geometry is stable. It does not work when the agitator turns or when a build-up changes the shape of the obstruction.</p>
+<p>Mounting rules reduce the problem before software has to: keep the beam clear of the wall by at least the specified minimum distance, avoid a nozzle that is narrower than the transducer, and never mount directly over an inlet that produces a standing wave or a foam crown.</p>
+
+<h2>Open Channels and Sumps</h2>
+<p>In flumes and weirs the instrument measures head, and a separate conversion turns head into flow. That conversion is only as good as the structure: a partially blocked flume or a settled approach channel shifts the head-flow relationship without any change in the reading. The SHCCS-2 and the open-channel flow range exist for this duty, and the level transmitter is only one part of a measurement that includes the civil structure.</p>
+<p>In pump sumps the difficulty is the surface itself. Water falling from an inlet, a running pump and a floating crust all break the echo. A stilling well around the beam path costs little and fixes most of it.</p>
+
+<h2>Commissioning Checks That Save a Return</h2>
+<p>Fill the tank to two known levels and compare. A constant offset at both points is a mounting height or reference error; a difference that grows with level is a sound-velocity or scaling error. Then watch the echo quality indicator, if the instrument has one, through a full cycle including the agitator running and the inlet valve opening. An installation that only works when the plant is quiet will fail in production.</p>
+
+<h2>Frequently Asked Questions</h2>
+<h3>How large is the dead zone?</h3><p>Typically 0.3 to 0.5 m for tank transducers, and proportionally larger for long-range models. It is fixed by the transducer design and cannot be adjusted out.</p>
+<h3>Does air temperature affect the reading?</h3><p>Yes. Sound speed changes about 0.6 m/s per °C. Instruments with an internal temperature sensor compensate for ambient air, but not for a strong gradient between the transducer and the liquid surface.</p>
+<h3>Can an ultrasonic meter measure through foam?</h3><p>Only thin, transient foam. Persistent foam absorbs or scatters the pulse and the reading becomes unreliable regardless of gain settings.</p>
+
+<h2>Products for this application</h2>
+<ul class="xp-related"><li><a href="/product/shcs-1-ultrasonic-level-meter/">SHCS-1 Ultrasonic Level Meter</a> &mdash; 0 to 30 m, ±0.25 %FS, 1 mm resolution below 10 m, IP66, 24 VDC or 220 VAC.</li><li><a href="/product/shccs-2-ultrasonic-level-meter/">SHCCS-2 Ultrasonic Level Meter</a> &mdash; Non-contact level for open channels, tanks and sumps.</li><li><a href="/product/shccs-4-ultrasonic-level-difference-meter/">SHCCS-4 Ultrasonic Level Difference Meter</a> &mdash; Differential ultrasonic level between two points, for screens and channel drops.</li></ul>
+<p>Full range: <a href="/product-category/level-measurement/ultrasonic-level/">ultrasonic level range</a>.</p>
+<h2>Related reading</h2>
+<ul class="xp-related"><li><a href="/articles/submersible-level-transmitters-deep-wells-and-wastewater-sumps/">Submersible Level Transmitters in Deep Wells and Wastewater Sumps</a></li><li><a href="/articles/choosing-level-measurement-submersible-ultrasonic-magnetostrictive/">Choosing Between Submersible, Ultrasonic and Magnetostrictive Level Measurement</a></li></ul>
+<h2>Specify from your process conditions</h2>
+<p>Send the medium, measuring range, temperature, process connection, output signal and quantity. Our engineers return a model code, lead time and price within one business day (Mon-Sat, 08:30-18:00 GMT+8).</p>
+<p style="margin:18px 0 0"><a href="/contact-us/?model=SHCS-1%20Ultrasonic%20Level%20Meter" style="display:inline-block;background:#0b2239;color:#fff;padding:13px 22px;border-radius:9px;text-decoration:none;font-weight:600;font-size:14px">Request a quotation</a>&nbsp;&nbsp;<a href="https://wa.me/8615529283736?text=Hello%20XASHC%2C%20I%20need%20a%20quotation%20for%20SHCS-1%20Ultrasonic%20Level%20Meter" target="_blank" rel="noopener nofollow" style="display:inline-block;border:1px solid #0b2239;color:#0b2239;padding:12px 20px;border-radius:9px;text-decoration:none;font-weight:600;font-size:14px">WhatsApp</a></p>
+<p style="font-size:13px;color:#5b6674;margin-top:10px">Or email <a href="mailto:shc-sensor@foxmail.com">shc-sensor@foxmail.com</a> &middot; +86 155 2928 3736</p></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>

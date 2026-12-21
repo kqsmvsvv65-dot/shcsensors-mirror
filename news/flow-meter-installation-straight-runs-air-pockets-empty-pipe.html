@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Flow Meter Installation: Straight Runs, Air Pockets and Empty-Pipe Alarms — XASHC</title><meta name="description" content="Most flow meters that read wrongly were installed correctly enough to pass a commissioning check and wrongly enough to drift for years. The installation decides"><link rel="canonical" href="https://shcsensors.com/articles/flow-meter-installation-straight-runs-air-pockets-empty-pipe/"><style>body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2933;line-height:1.65;background:#fff}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid #e3e7ec;padding:18px 0;margin-bottom:8px}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{font-weight:700;letter-spacing:.06em;font-size:15px}
+header a{color:#1f2933;text-decoration:none;font-size:13.5px;margin-left:16px}
+.note{background:#f5f7fa;border-left:3px solid #94a3b8;padding:10px 14px;font-size:13px;color:#475467;margin:18px 0}
+h1{font-size:27px;line-height:1.3;margin:28px 0 12px}
+h2{font-size:19px;margin:34px 0 10px;padding-bottom:7px;border-bottom:2px solid #1f2933}
+p,li{font-size:15px;color:#3d4a58}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0 0}
+th,td{border:1px solid #e3e7ec;padding:9px 12px;text-align:left;vertical-align:top}
+th{background:#f7f8fa;font-weight:500;width:36%}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:14px}
+.card{border:1px solid #e3e7ec;border-radius:10px;padding:16px 18px}
+.card a{color:#0f1c2b;text-decoration:none;font-weight:600;font-size:14.5px}
+.card p{margin:6px 0 0;font-size:13.5px;color:#667085}
+.meta{font-size:13px;color:#8a97a6;margin:4px 0 0}
+footer{margin-top:56px;border-top:1px solid #e3e7ec;padding:24px 0 40px;font-size:13px;color:#667085}
+.faq dt{font-weight:600;font-size:15px;margin:16px 0 6px;color:#0f1c2b}
+.faq dd{margin:0;font-size:14.5px;color:#3d4a58}
+a{color:#0b5cad}
+</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-21.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / Flow Meter Installation: Straight Runs, Air Pockets and Empty-Pipe Alarms</p><h1>Flow Meter Installation: Straight Runs, Air Pockets and Empty-Pipe Alarms</h1><p class="meta">Published 2026-12-20</p><article><p class="xp-lead">Most flow meters that read wrongly were installed correctly enough to pass a commissioning check and wrongly enough to drift for years. The installation decides the error, and the error is usually invisible until someone compares the totaliser with a tank.</p>
+<h2>Straight Pipe: Why the Numbers Differ</h2>
+<p>Every meter type needs a settled velocity profile, and each tolerates a different amount of disturbance. A turbine typically wants ten diameters upstream and five downstream. A vortex meter wants more — fifteen to twenty upstream — because the shedding frequency is sensitive to swirl. A clamp-on ultrasonic meter wants ten and five, plus a full pipe throughout that length.</p>
+<p>The downstream requirement exists for a reason that is often ignored: an elbow immediately after the meter creates a recirculation zone that reaches back into the measuring section. Where space is short, a flow straightener can substitute for some of the upstream length, at the cost of pressure drop.</p>
+<p>Positive displacement meters are the exception. An oval gear meter measures trapped volume and needs no upstream run, which is why it appears so often on skids where there is no room for anything else.</p>
+
+<h2>Orientation and Air</h2>
+<p>Liquid lines should not have the meter at a high point where gas collects, and gas lines should not have it at a low point where condensate collects. On a horizontal liquid line, mounting the electronics below the pipe invites damage; mounting the measuring section where the pipe can drain empty gives false low readings during shutdown.</p>
+<p>Vertical upward flow is the most forgiving arrangement for any velocity-type meter: the profile is symmetric and any bubbles are swept through rather than trapped.</p>
+<p>Self-draining is a separate consideration. A meter that cannot drain will hold product across a shutdown, which matters for hygienic and for crystallising duties.</p>
+
+<h2>Empty Pipe and Low Flow</h2>
+<p>An empty pipe is not the same as zero flow, but many meters report it as such. Where the process can run dry — pump stop, batch end, gravity drain — the instrument needs either a reliable empty-pipe detection or an interlock from the pump status. A totaliser that keeps counting during a dry run produces a billing error that is hard to unwind later.</p>
+<p>Low-flow cut-off is the other setting worth reviewing. Velocity meters lose accuracy below a minimum Reynolds number and can produce noise-driven totals at zero flow. Setting a cut-off at the lowest credible flow is safer than trusting the bottom of the quoted range.</p>
+
+<h2>Grounding, Shielding and Noise</h2>
+<p>Electromagnetic and some ultrasonic meters are sensitive to plant noise. Ground the meter body to the pipe with a proper bonding strap, ground the shield at the panel end only, and keep signal cable away from variable-frequency drive output cables. A reading that jumps when a nearby motor starts is an installation problem, not a meter problem.</p>
+<p>For pulse outputs, check the pull-up and the cable capacitance over the actual run. A pulse that is clean on the bench can be lost over 100 m of unshielded cable.</p>
+
+<h2>Commissioning Checks Worth the Hour</h2>
+<ul>
+<li>Confirm the pipe is full and the flow is steady, then verify zero with the line blocked or the pump stopped.</li>
+<li>Compare the meter total against a tank-fill or tank-draw volume over a known interval. This catches a scale factor error that a spot reading cannot.</li>
+<li>Record signal strength, gain and flow at three operating points for later comparison.</li>
+<li>Check that the low-flow cut-off is above the noise floor and below the smallest real flow.</li>
+<li>Confirm the direction of flow, then confirm that reverse flow is either measured or blocked, as the process requires.</li>
+</ul>
+
+<h2>What a Wrong Installation Looks Like Later</h2>
+<p>It looks like a slow argument. The meter reads 3 % high compared with the tank, then 5 %, then the maintenance team adjusts the calibration factor to make it agree, and the original cause — a swirl from a close-coupled elbow, or a partly blocked strainer changing the profile — is never found. Two years later the meter is condemned for drift when nothing inside it ever moved.</p>
+<p>The cheapest protection is a commissioning record: pipe size, wall thickness, straight run available, fluid, temperature, and the three-point check. When the reading is questioned later, that record answers most of the questions before anyone opens the pipe.</p>
+
+<h2>Frequently Asked Questions</h2>
+<h3>Can I install a flow meter vertically?</h3><p>Yes, with upward flow. Downward vertical flow in a liquid line can run partially full and should be avoided.</p>
+<h3>How much straight run is really necessary?</h3><p>Turbine about 10D upstream, vortex 15 to 20D, ultrasonic 10D, and positive displacement effectively none. Fewer diameters mean a larger uncertainty, not an immediate failure.</p>
+<h3>Why does the totaliser keep counting with the pump off?</h3><p>Either the low-flow cut-off is below the noise floor, or the pipe is not actually empty and convection is moving liquid past the sensor.</p>
+
+<h2>Products for this application</h2>
+<ul class="xp-related"><li><a href="/product/lwgy-flow-meter/">LWGY Flow Meter</a> &mdash; Turbine, ±1 %R, ±0.5 %R or ±0.2 %R, turndown 1:10 to 1:20, Exd IIB T6, IP65.</li><li><a href="/product/lugb-flow-meter/">LUGB Flow Meter</a> &mdash; Vortex, liquid ±0.5 %, gas and steam ±1.0 % or ±1.5 %, turndown 1:10 to 1:15, Exd IIB T6.</li><li><a href="/product/lz-flow-meter/">LZ Flow Meter</a> &mdash; Variable area, 10:1 turndown, 1.5 or 1.0 class, media -40 °C to 100 °C, IP65, no power.</li></ul>
+<p>Full range: <a href="/product-category/flow-measurement/flow-meters/">flow meter range</a>.</p>
+<h2>Related reading</h2>
+<ul class="xp-related"><li><a href="/articles/turbine-vs-vortex-vs-oval-gear-flow-meter-selection/">Turbine vs Vortex vs Oval Gear: Selecting a Flow Meter for the Actual Duty</a></li><li><a href="/articles/clamp-on-ultrasonic-flow-meter-reading-trustworthy/">Clamp-On Ultrasonic Flow Meters: What Decides Whether the Reading Can Be Trusted</a></li></ul>
+<h2>Specify from your process conditions</h2>
+<p>Send the medium, measuring range, temperature, process connection, output signal and quantity. Our engineers return a model code, lead time and price within one business day (Mon-Sat, 08:30-18:00 GMT+8).</p>
+<p style="margin:18px 0 0"><a href="/contact-us/?model=LWGY%20Flow%20Meter" style="display:inline-block;background:#0b2239;color:#fff;padding:13px 22px;border-radius:9px;text-decoration:none;font-weight:600;font-size:14px">Request a quotation</a>&nbsp;&nbsp;<a href="https://wa.me/8615529283736?text=Hello%20XASHC%2C%20I%20need%20a%20quotation%20for%20LWGY%20Flow%20Meter" target="_blank" rel="noopener nofollow" style="display:inline-block;border:1px solid #0b2239;color:#0b2239;padding:12px 20px;border-radius:9px;text-decoration:none;font-weight:600;font-size:14px">WhatsApp</a></p>
+<p style="font-size:13px;color:#5b6674;margin-top:10px">Or email <a href="mailto:shc-sensor@foxmail.com">shc-sensor@foxmail.com</a> &middot; +86 155 2928 3736</p></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pt100 Temperature Transmitters: Two-Wire Loops, Head Mounting and Ex ia Selection — XASHC</title><meta name="description" content="A Pt100 element is a resistor. A temperature transmitter converts that resistance into a current or voltage a
+control system can read over distance without cari"><link rel="canonical" href="https://shcsensors.com/articles/pt100-temperature-transmitters-two-wire-loops-and-exia-selection/"><style>body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2933;line-height:1.65;background:#fff}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid #e3e7ec;padding:18px 0;margin-bottom:8px}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{font-weight:700;letter-spacing:.06em;font-size:15px}
+header a{color:#1f2933;text-decoration:none;font-size:13.5px;margin-left:16px}
+.note{background:#f5f7fa;border-left:3px solid #94a3b8;padding:10px 14px;font-size:13px;color:#475467;margin:18px 0}
+h1{font-size:27px;line-height:1.3;margin:28px 0 12px}
+h2{font-size:19px;margin:34px 0 10px;padding-bottom:7px;border-bottom:2px solid #1f2933}
+p,li{font-size:15px;color:#3d4a58}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0 0}
+th,td{border:1px solid #e3e7ec;padding:9px 12px;text-align:left;vertical-align:top}
+th{background:#f7f8fa;font-weight:500;width:36%}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:14px}
+.card{border:1px solid #e3e7ec;border-radius:10px;padding:16px 18px}
+.card a{color:#0f1c2b;text-decoration:none;font-weight:600;font-size:14.5px}
+.card p{margin:6px 0 0;font-size:13.5px;color:#667085}
+.meta{font-size:13px;color:#8a97a6;margin:4px 0 0}
+footer{margin-top:56px;border-top:1px solid #e3e7ec;padding:24px 0 40px;font-size:13px;color:#667085}
+.faq dt{font-weight:600;font-size:15px;margin:16px 0 6px;color:#0f1c2b}
+.faq dd{margin:0;font-size:14.5px;color:#3d4a58}
+a{color:#0b5cad}
+</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-21.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / Pt100 Temperature Transmitters: Two-Wire Loops, Head Mounting and Ex ia Selection</p><h1>Pt100 Temperature Transmitters: Two-Wire Loops, Head Mounting and Ex ia Selection</h1><p class="meta">Published 2026-12-20</p><article><p class="xp-lead">A Pt100 element is a resistor. A temperature transmitter converts that resistance into a current or voltage a
+control system can read over distance without caring about lead resistance. Range, sensor class, loop load, explosion
+protection and probe geometry are the five decisions that follow. This note covers them for the head-mounted and integral
+transmitters we build for -50 to 600 °C service.</p>
+
+<h2>Why a transmitter instead of a bare RTD</h2>
+<p>A bare Pt100 changes about 0.385 ohm per °C. A two-wire lead of 0.5 ohm adds roughly 1.3 °C of error, and that error moves
+with ambient temperature. Three-wire and four-wire connections cancel it in the input circuit, but only if the whole run is
+compensated. A transmitter mounted at the sensor converts the resistance to 4 to 20 mA within centimetres of the element, so the
+long run carries current, not resistance, and lead error disappears.</p>
+
+<h2>Two-wire loop and load capacity</h2>
+<p>In a two-wire loop the transmitter draws its own power from the same pair that carries the signal, typically 24 VDC. The
+available voltage at the transmitter is the supply minus the drop across the receiver and the cable, which is why load capacity
+is quoted in ohms: 750 ohm at 24 VDC for the SBW series, and 0 to 500 ohm for the SBXW and SHW-SBYW. A 250 ohm input card plus
+cable resistance of 50 ohm sits comfortably inside both figures. Add an isolator, a recorder and a long run and the total can
+approach the limit, at which point the transmitter stops regulating and the reading collapses - a fault that looks like a sensor
+failure but is a supply budget failure.</p>
+
+<h2>Range and sensor class</h2>
+<p>The SBW series covers -50 to 600 °C with Pt100 or Pt1000 elements in class A or class B. Class A holds ±(0.15 + 0.002|t|) °C,
+class B ±(0.30 + 0.005|t|) °C; at 400 °C that is roughly ±0.95 °C against ±2.3 °C. The element class is fixed at manufacture and
+cannot be improved downstream, so it should be chosen against the process tolerance rather than against the transmitter
+accuracy, which is typically 0.2 %FS or 0.5 %FS.</p>
+<p>Range should be set to the process window, not to the full capability of the element. A transmitter configured for 0 to
+600 °C spends 4 to 20 mA across 600 degrees; configured for 150 to 250 °C, the same signal resolves 100 degrees, and one bit of
+a 12-bit input goes from 0.15 °C to 0.024 °C. Narrow ranges cost nothing and improve everything downstream.</p>
+
+<h2>Explosion protection and ambient limits</h2>
+<p>The SBW is marked Exia IIC T6 - intrinsically safe, suitable for gases in group IIC and with a surface temperature class that
+permits use up to 85 °C ambient at T6. Intrinsic safety is a system property: the transmitter, the barrier or isolator and the
+cable parameters must be checked together, and the certificate covers the transmitter alone. The SBXW and SHW-SBYW are marked
+Exib IIC T6 and are limited to -20 to 85 °C ambient, which is an enclosure temperature, not a process temperature.</p>
+<p>Head-mounted transmitters sit inside the connection head, where the temperature is the process temperature minus whatever the
+standoff and the head allow. On a 400 °C line, a head mounted directly on a short nipple can exceed the 85 °C ambient limit and
+the transmitter will drift or fail. The fix is mechanical: a longer nipple or a remote mounting bracket, so the head stays
+within its rating.</p>
+
+<h2>Probe geometry and process connection</h2>
+<p>The SBW uses an 8 mm 316L stainless sheath with M20×1.5 process connection, protected to IP65 or IP68 depending on the head
+and cable entry. Sheath diameter sets response time: an 8 mm sheath responds in seconds in flowing liquid and in tens of seconds
+in still air. Where the process needs a thermowell for removal under pressure, the well adds its own lag, and the assembly
+response becomes the dominant term - worth measuring before tightening the control loop.</p>
+
+<h2>Installation points that decide the reading</h2>
+<p>Immerse the sensing length fully in the medium; a probe that is half in a pipe reads the pipe wall, not the fluid. In liquid
+lines, mount against the flow or perpendicular to it, not in the wake of a bend. In gas ducts, insert at least ten sheath
+diameters. Keep the transmitter head out of direct sun where ambient approaches its limit, and route the loop cable away from
+variable-frequency drives - a 4 to 20 mA signal tolerates noise far better than a millivolt thermocouple, but not an induced
+surge on a shared tray.</p>
+
+<h2>Frequently Asked Questions</h2>
+<h3>Pt100 or Pt1000?</h3>
+<p>Pt100 is the default for industrial service; Pt1000 gives ten times the resistance change per degree, which suits long
+two-wire runs and low-power dataloggers. The transmitter input must match the element, and most of our units are ordered for one
+or the other.</p>
+<h3>Two-wire, three-wire or four-wire RTD?</h3>
+<p>Two-wire is acceptable only with a transmitter at the sensor. Three-wire is the industrial standard for a direct RTD input
+and cancels equal lead resistance. Four-wire removes lead resistance entirely and is used for laboratory-grade measurement.</p>
+<h3>Can the same transmitter take a thermocouple?</h3>
+<p>Not the Pt100 units described here - the input circuit and cold-junction compensation are different. Specify the input type
+with the order.</p>
+<h3>What causes a reading that drifts upward overnight?</h3>
+<p>Usually moisture in the connection head changing the insulation resistance, or a head temperature that exceeds the ambient
+rating as the plant heats up. Both are found by opening the head and reading the transmitter with the loop isolated.</p>
+
+<h2>Products for this application</h2>
+<ul class="xp-related"><li><a href="/product/sbw-explosion-proof-temperature-transmitter/">SBW Explosion-proof Temperature Transmitter</a> &mdash; -50 to 600 degC, Pt100 or Pt1000, Exia IIC T6, 4-20 mA, 750 ohm at 24 VDC.</li><li><a href="/product/wzp020-rtd-temperature-sensor/">WZP020 RTD Temperature Sensor</a> &mdash; -50 to 450 degC threaded Pt100 probe, stainless sheath.</li><li><a href="/product/shw-sbyw-temperature-transmitter/">SHW-SBYW Temperature Transmitter</a> &mdash; Head mounted, 0.2 or 0.5 %FS, 4-20 mA or 1-5 V, Exib IIC T6.</li></ul>
+<p>Full range: <a href="/product-category/temperature-humidity/temperature-transmitters/">temperature transmitter range</a>.</p>
+<h2>Related reading</h2>
+<ul class="xp-related"><li><a href="/articles/load-cell-capacity-accuracy-and-mounting-in-weighing-systems/">Load Cells in Weighing Systems: Capacity, Accuracy Class and Mounting</a></li><li><a href="/articles/draw-wire-linear-potentiometer-or-magnetostrictive-displacement-sensor/">Draw-Wire, Linear Potentiometer or Magnetostrictive: Choosing a Displacement Sensor</a></li></ul>
+<h2>Specify from your process conditions</h2>
+<p>Send the medium, measuring range, temperature, process connection, output signal and quantity. Our engineers return a model code, lead time and price within one business day (Mon-Sat, 08:30-18:00 GMT+8).</p>
+<p style="margin:18px 0 0"><a href="/contact-us/?model=SBW%20Explosion-proof%20Temperature%20Transmitter" style="display:inline-block;background:#0b2239;color:#fff;padding:13px 22px;border-radius:9px;text-decoration:none;font-weight:600;font-size:14px">Request a quotation</a>&nbsp;&nbsp;<a href="https://wa.me/8615529283736?text=Hello%20XASHC%2C%20I%20need%20a%20quotation%20for%20SBW%20Explosion-proof%20Temperature%20Transmitter" target="_blank" rel="noopener nofollow" style="display:inline-block;border:1px solid #0b2239;color:#0b2239;padding:12px 20px;border-radius:9px;text-decoration:none;font-weight:600;font-size:14px">WhatsApp</a></p>
+<p style="font-size:13px;color:#5b6674;margin-top:10px">Or email <a href="mailto:shc-sensor@foxmail.com">shc-sensor@foxmail.com</a> &middot; +86 155 2928 3736</p></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>
