@@ -13,6 +13,21 @@
 - Site languages: English, Russian, Spanish, French, German, Portuguese, Arabic
 
 ## Pressure Transmitters
+### 7MF Pressure Transmitter: Equivalent Model, Specifications and Price
+- URL: https://shcsensors.com/product/7mf-pressure-transmitter-equivalent/
+- Summary: 7MF pressure transmitter equivalent for hazardous areas: Ex d IIC T6 or Ex ia IIC T6, 0-1 MPa to 100 MPa, 4-20 mA two-wire, indicative ex-works USD 85-195.
+### A-10 Pressure Transmitter: Equivalent Model, Specifications and Price
+- URL: https://shcsensors.com/product/a-10-pressure-transmitter-equivalent/
+- Summary: A-10 pressure transmitter equivalent with 3 1/2 digit local display: 0-3 kPa to 0-600 kPa, 4-20 mA two-wire, indicative ex-works USD 55-125, 7-15 working days.
+### S-20 Pressure Transmitter: Equivalent Model, Specifications and Price
+- URL: https://shcsensors.com/product/s-20-pressure-transmitter-equivalent/
+- Summary: S-20 pressure transmitter equivalent: -100 kPa to 100 MPa gauge, absolute or sealed gauge, 4-20 mA or voltage output, 0.1 to 0.5 %FS, indicative ex-works USD 45-110.
+### PMP71 Pressure Transmitter: Equivalent Model, Specifications and Price
+- URL: https://shcsensors.com/product/pmp71-pressure-transmitter-equivalent/
+- Summary: PMP71 pressure transmitter equivalent for hot process duty: media temperature to +300 degC at the diaphragm, 0-3 kPa to 0-600 kPa, 4-20 mA, indicative ex-works USD 120-260.
+### 2088 Pressure Transmitter: Equivalent Model, Specifications and Price
+- URL: https://shcsensors.com/product/2088-pressure-transmitter-equivalent/
+- Summary: 2088 pressure transmitter equivalent: 0-3 kPa to 0-600 kPa gauge or absolute, 4-20 mA two-wire, 12-36 VDC, 0.1 to 0.5 %FS, indicative ex-works USD 60-145.
 ### SHC33XH Pressure Transmitter
 - URL: https://shcsensors.com/product/shc33xh-pressure-transmitter/
 - Summary: Pressure transmitter for hydraulic, pneumatic and utility lines. M20×1.5 or customer-specified | IP65.
@@ -240,12 +255,6 @@
 ### SHC20/21 Explosion-proof Pressure Transmitter
 - URL: https://shcsensors.com/product/shc20-21-explosion-proof-pressure-transmitter/
 - Summary: Pressure transmitter, explosion-proof for hydraulic, pneumatic and utility lines. 0.1, 0.25, 0.5 %FS optional accuracy; 4-20 mA, 1-5 V, 0-5 V, 0-10 V output; IP68.
-- Measuring range: -100 kPa ... 0~20 kPa ... 100 MPa
-- Pressure type: Gauge, absolute, sealed gauge
-- Supply voltage: 24 VDC, 12 VDC
-- Output signal: 4-20 mA, 1-5 V, 0-5 V, 0-10 V
-- Compensation temperature: -10 ~ 70 degC
-- Working temperature: -20 ~ 85 degC
 ### SHC16 Flush Diaphragm Pressure Transmitter
 - URL: https://shcsensors.com/product/shc16-flush-diaphragm-pressure-transmitter/
 - Summary: Pressure transmitter, flush-diaphragm for hydraulic, pneumatic and utility lines. 0.1, 0.25, 0.5 %FS optional accuracy | 4-20 mA, 1-5 V, 0-5 V, 0-10 V output | IP65.
@@ -274,6 +283,15 @@
 - Compensation temperature: -10 ~ 70 degC
 - Working temperature: -20 ~ 85 degC
 ## Differential Pressure
+### EJA110A Differential Pressure Transmitter: Equivalent Model, Specifications and Price
+- URL: https://shcsensors.com/product/eja110a-differential-pressure-transmitter-equivalent/
+- Summary: EJA110A differential pressure transmitter equivalent: 0-6 kPa to 7 MPa capsule range, 4-20 mA two-wire, 0.1 to 0.5 %FS, indicative ex-works USD 130-270, 7-15 working days.
+### 3051S Differential Pressure Transmitter: Equivalent Model, Specifications and Price
+- URL: https://shcsensors.com/product/3051s-differential-pressure-transmitter-equivalent/
+- Summary: 3051S differential pressure transmitter equivalent: 0.05 % digital accuracy, 0.25 % FS overall performance, LCD with bar indication, key-set zero and span, indicative ex-works USD 180-360.
+### 3051 Differential Pressure Transmitter: Equivalent Model, Specifications and Price
+- URL: https://shcsensors.com/product/3051-differential-pressure-transmitter-equivalent/
+- Summary: 3051 differential pressure transmitter equivalent: 4-20 mA or HART, ranges from 0-1.3 kPa upward, static pressure to 14 MPa, 316L or Hastelloy wetted parts, indicative ex-works USD 150-320, 7-15 working days.
 ### SHC3351 Differential Pressure Transmitter
 - URL: https://shcsensors.com/product/shc3351-differential-pressure-transmitter/
 - Summary: Differential pressure instrument for hydraulic, pneumatic and utility lines. Supplied with datasheet and calibration record on request.
@@ -376,12 +394,6 @@
 ### SHC1151/3051 Capacitance Smart Transmitter
 - URL: https://shcsensors.com/product/shc1151-3051-capacitance-smart-transmitter/
 - Summary: SHC1151/3051 capacitance smart differential pressure transmitter with HART: range codes from 0-1.3 kPa to 0-6.89 MPa, 4-20 mA output, 4, 10 or 14 MPa static pressure, 316L, Hastelloy C or Monel wetted parts, die-cast aluminium housing.
-- Output signal: 4-20 mA, 1-5 V, 4-20 mA + HART
-- Range codes: A1 0-1.3~7.5 kPa / A2 0-6.2~37.4 kPa / A3 0-31.1~186.8 kPa / A4 0-117~690 kPa / A5 0-345~2068 kPa / A6 0-1170~6890 kPa
-- Max working pressure: E1 4 MPa / E2 10 MPa / E3 14 MPa
-- Wetted materials: J1 316L all / J2 316L + Hastelloy C / J3 316L + Monel / J4 Hastelloy C all / J5 Hastelloy C + Tantalum / J6 Monel all
-- Process connection: NPT1/2 on the manifold
-- Electrical connection: M20x1.5
 ## Level Transmitters
 ### SHC-4 Level Transmitter
 - URL: https://shcsensors.com/product/shc-4-level-transmitter/
@@ -537,6 +549,9 @@
 - Compensation temperature: 0 ~ 70 degC
 - Medium temperature: 0 ~ 100 degC
 ## Temperature Transmitters
+### 248 Temperature Transmitter: Equivalent Model, Specifications and Price
+- URL: https://shcsensors.com/product/248-temperature-transmitter-equivalent/
+- Summary: 248 temperature transmitter equivalent: Pt100 with -50 to +500 degC range, 4-20 mA or 1-5 VDC, stainless terminal head and probe, indicative ex-works USD 35-85.
 ### SHW-SBYW Temperature Transmitter
 - URL: https://shcsensors.com/product/shw-sbyw-temperature-transmitter/
 - Summary: Temperature transmitter for head mounting on RTD and thermocouple assemblies. 24 VDC ±10%. Probe length, thread and range are configured at order.
@@ -737,13 +752,16 @@
 - Summary: Pressure sensor element for OEM integration inside instruments and manifolds. Ranges, threads and output signal are configured at order.
 - Power supply: 5 to 12mA : 15VDC
 ## Ultrasonic Level Meters
+### FMU30 Ultrasonic Level Meter: Equivalent Model, Specifications and Price
+- URL: https://shcsensors.com/product/fmu30-ultrasonic-level-meter-equivalent/
+- Summary: FMU30 ultrasonic level meter equivalent: 0-30 m range, 0.25 to 0.5 %FS, 24 VDC or 220 VAC, IP66, 4-20 mA and relay outputs, indicative ex-works USD 130-265.
 ### SHCS-1 Ultrasonic Level Meter
 - URL: https://shcsensors.com/product/shcs-1-ultrasonic-level-meter/
 - Summary: Ultrasonic level meter for non-contact level in tanks and wet wells. 0 to 30 m range | IP66.
 - Measuring range: 0 to 30m
 - Accuracy: ±0.25%F.S, ±0.5F.S
 - Resolution: ≥10m,5mm <10m,1mm
-- Operating voltage: 24VDC \ 220VAC
+- Operating voltage: 24VDC  220VAC
 - Ambient temperature: -20-+60 C
 - Protection class: IP66
 ### SHCCS-4 Ultrasonic Level Difference Meter
@@ -752,7 +770,7 @@
 - Measuring range: 0 to 30m
 - Accuracy: ±0.25%F.S, ±0.5F.S
 - Resolution: ≥10m,5mm <10m,1mm
-- Operating voltage: 24VDC \ 220VAC
+- Operating voltage: 24VDC  220VAC
 - Ambient temperature: -20-+60 C
 - Protection class: IP66
 ### SHCCS-2 Ultrasonic Level Meter
@@ -761,7 +779,7 @@
 - Measuring range: 0 to 30m
 - Accuracy: ±0.25%F.S, ±0.5F.S
 - Resolution: ≥10m,5mm <10m,1mm
-- Operating voltage: 24VDC \ 220VAC
+- Operating voltage: 24VDC  220VAC
 - Ambient temperature: -20-+60 C
 - Protection class: IP66
 ## Level Controllers
@@ -775,7 +793,7 @@
 - Measuring range: 0 to 30m
 - Accuracy: ±0.25%F.S, ±0.5F.S
 - Resolution: ≥10m,5mm <10m,1mm
-- Operating voltage: 24VDC \ 220VAC
+- Operating voltage: 24VDC  220VAC
 - Ambient temperature: -20-+60 C
 - Protection class: IP66
 ### Flow Meter
@@ -1093,21 +1111,9 @@
 ### SHC-W Miniature Load Cell (1-50 kg)
 - URL: https://shcsensors.com/product/shc-w-load-cell/
 - Summary: Miniature aluminium load cell for 1 to 50 kg, 0.05 to 0.1 %FS, for platform scales, price-computing scales, batching and small force measurement.
-- Capacity (kg): 1, 3, 5, 10, 20, 30, 50kg
-- Combined accuracy (%FS): 0.05 to 0.1 ( + )
-- Sensitivity (mV/V): 2.0±0.1
-- Creep (%FS/30 min): ±0.05-±0.1
-- Zero output (%FS): ±1
-- Zero temperature effect (%FS/10 C): ±0.05-±0.1
 ### SHC-9 Pin-Type Load Cell (5-20 t)
 - URL: https://shcsensors.com/product/shc-9-load-cell/
 - Summary: Pin-type load cell for 5 to 20 t that replaces a clevis pin, stainless steel body, for port, lifting and linkage load measurement.
-- Capacity (kg): 5 to 20t
-- Combined accuracy (%FS): 0.5 ( + )
-- Sensitivity (mV/V): 1.5±0.1
-- Creep (%FS/30 min): ±0.5
-- Zero output (%FS): ±1
-- Zero temperature effect (%FS/10 C): ±0.5
 ### SHC-M Weighing Module
 - URL: https://shcsensors.com/product/shc-m-weighing-module/
 - Summary: Weighing module, module type for vessel weighing with jacking and limit stops. Supplied with datasheet and calibration record on request.
@@ -1133,39 +1139,15 @@
 ### SHC-6C Bridge Load Cell (1-30 t)
 - URL: https://shcsensors.com/product/shc-6c-load-cell/
 - Summary: Bridge-type load cell for 1 to 30 t, stainless steel, self-resetting load point, for vehicle, axle and heavy platform weighing.
-- Capacity (kg): 1 to 30t
-- Combined accuracy (%FS): 0.03 to 0.05 ( + )
-- Sensitivity (mV/V): 2.0±0.1
-- Creep (%FS/30 min): ±0.03±0.05
-- Zero output (%FS): ±1
-- Zero temperature effect (%FS/10 C): ±0.03±0.05
 ### SHC-6D Bridge Load Cell (5-20 t)
 - URL: https://shcsensors.com/product/shc-6d-load-cell/
 - Summary: Bridge-type load cell for 5 to 20 t with self-resetting saddle, for axle, suspension and hopper weighing.
-- Capacity (kg): 5 to 20t
-- Combined accuracy (%FS): 0.03 to 0.05 ( + )
-- Sensitivity (mV/V): 2.0±0.1
-- Creep (%FS/30 min): ±0.03±0.05
-- Zero output (%FS): ±1
-- Zero temperature effect (%FS/10 C): ±0.03±0.05
 ### SHC-6B Bridge Load Cell (5-50 t)
 - URL: https://shcsensors.com/product/shc-6b-load-cell/
 - Summary: Bridge-type load cell for 5 to 50 t with shear-beam body, for truck scales, rail weighbridges and steel plant weighing.
-- Capacity (kg): 5 to 50t
-- Combined accuracy (%FS): 0.03 to 0.05 ( + )
-- Sensitivity (mV/V): 2.0±0.1
-- Creep (%FS/30 min): ±0.03±0.05
-- Zero output (%FS): ±1
-- Zero temperature effect (%FS/10 C): ±0.03±0.05
 ### SHC-4B Spoke-Type Load Cell (0.5-50 t)
 - URL: https://shcsensors.com/product/shc-4b-load-cell/
 - Summary: Spoke-type load cell for 0.5 to 50 t, low height and fully sealed, for platform scales, silos and tank weighing.
-- Capacity (kg): 0.5 to 50t
-- Combined accuracy (%FS): 0.03 to 0.05 ( + )
-- Sensitivity (mV/V): 2.0±0.1
-- Creep (%FS/30 min): ±0.03±0.05
-- Zero output (%FS): ±1
-- Zero temperature effect (%FS/10 C): ±0.03±0.05
 ### SHC-5A Cantilever Beam Load Cell (50 kg to 20 t)
 - URL: https://shcsensors.com/product/shc-5a-cantilever-beam-load-cell/
 - Summary: Cantilever beam load cell for 50 kg to 20 t, fixed at one end and loaded at the other, for truck scales, hopper scales and platform weighing.
@@ -1175,12 +1157,6 @@
 ### SHC-6A Bridge Load Cell (10-50 t)
 - URL: https://shcsensors.com/product/shc-6a-load-cell/
 - Summary: Bridge-type load cell for 10 to 50 t with self-aligning load point, for rail weighbridges, truck scales and heavy machinery.
-- Capacity (kg): 10 to 50t
-- Combined accuracy (%FS): 0.02 ( + )
-- Sensitivity (mV/V): 2.0±0.1
-- Creep (%FS/30 min): ±0.02
-- Zero output (%FS): ±1
-- Zero temperature effect (%FS/10 C): ±0.02
 ### SHC-4B-M Weighing Module
 - URL: https://shcsensors.com/product/shc-4b-m-weighing-module/
 - Summary: Weighing module, module type for vessel weighing with jacking and limit stops. Supplied with datasheet and calibration record on request.
@@ -1195,12 +1171,6 @@
 ### SHC-4A Spoke-Type Load Cell (0.3-50 t)
 - URL: https://shcsensors.com/product/shc-4a-load-cell/
 - Summary: Spoke-type load cell for 0.3 to 50 t, low profile and sealed, for truck scales, rail weighbridges and silo weighing.
-- Capacity (kg): 0.3 to 50t
-- Combined accuracy (%FS): 0.03 to 0.05 ( + )
-- Sensitivity (mV/V): 2.0±0.1
-- Creep (%FS/30 min): ±0.03±0.05
-- Zero output (%FS): ±1
-- Zero temperature effect (%FS/10 C): ±0.03±0.05
 ### SHC-3B Medical Tension Load Cell
 - URL: https://shcsensors.com/product/shc-3b-medical-tension-load-cell/
 - Summary: Medical tension load cell for 50, 100 and 150 kg, stainless steel, high resolution, for patient hoists, traction and rehabilitation equipment.
@@ -1213,57 +1183,21 @@
 ### SHC-2C Parallel-Beam Load Cell (50-1000 kg)
 - URL: https://shcsensors.com/product/shc-2c-load-cell/
 - Summary: Parallel-beam load cell for 50 to 1000 kg on a 600 x 500 mm platform, four-corner corrected, for bench, floor and batching scales.
-- Capacity (kg): 50 to 1000kg
-- Combined accuracy (%FS): 0.05 ( + )
-- Sensitivity (mV/V): 2.0±0.1
-- Creep (%FS/30 min): ±0.05-±0.1
-- Zero output (%FS): ±1
-- Zero temperature effect (%FS/10 C): ±0.05-±0.1
 ### SHC-2D Parallel-Beam Load Cell (50-2000 kg)
 - URL: https://shcsensors.com/product/shc-2d-load-cell/
 - Summary: Parallel-beam load cell for 50 to 2000 kg, corner-corrected in production, for single-cell platform and special-purpose scales.
-- Capacity (kg): 50 to 2000kg
-- Combined accuracy (%FS): 0.05 ( + )
-- Sensitivity (mV/V): 2.0±0.1
-- Creep (%FS/30 min): ±0.05-±0.1
-- Zero output (%FS): ±1
-- Zero temperature effect (%FS/10 C): ±0.05-±0.1
 ### SHC-2B Parallel-Beam Load Cell (200-700 kg)
 - URL: https://shcsensors.com/product/shc-2b-load-cell/
 - Summary: Parallel-beam load cell for 200 to 700 kg on a 650 x 650 mm platform, corner-corrected, for bench and floor scales.
-- Capacity (kg): 200 to 700kg
-- Combined accuracy (%FS): 0.05 ( + )
-- Sensitivity (mV/V): 2.0±0.1
-- Creep (%FS/30 min): ±0.05-±0.1
-- Zero output (%FS): ±1
-- Zero temperature effect (%FS/10 C): ±0.05-±0.1
 ### SHC-2A Parallel-Beam Load Cell (100-700 kg)
 - URL: https://shcsensors.com/product/shc-2a-load-cell/
 - Summary: Parallel-beam load cell for 100 to 700 kg on a 600 x 600 mm platform, four-corner corrected, for bench, floor and batching scales.
-- Capacity (kg): 100 to 700kg
-- Combined accuracy (%FS): 0.05 ( + )
-- Sensitivity (mV/V): 2.0±0.1
-- Creep (%FS/30 min): ±0.05-±0.1
-- Zero output (%FS): ±1
-- Zero temperature effect (%FS/10 C): ±0.05-±0.1
 ### SHC-1 Sealed Compression Load Cell (3-150 kg)
 - URL: https://shcsensors.com/product/shc-1-load-cell/
 - Summary: Sealed compression load cell for 3 to 150 kg with T-shaped overload protection, for belt scales and batching scales.
-- Capacity (kg): 3 to 150kg
-- Combined accuracy (%FS): 0.05 ( + )
-- Sensitivity (mV/V): 2.0±0.1
-- Creep (%FS/30 min): ±0.05-±0.1
-- Zero output (%FS): ±1
-- Zero temperature effect (%FS/10 C): ±0.05-±0.1
 ### SHC-1B Compression Load Cell (150 kg)
 - URL: https://shcsensors.com/product/shc-1b-load-cell/
 - Summary: Compression load cell for 150 kg, stainless steel, for engineering force checks, overload detection and impact force measurement.
-- Capacity (kg): 150kg
-- Combined accuracy (%FS): 0.1 ( + )
-- Sensitivity (mV/V): 2.0
-- Creep (%FS/30 min): ±0.1
-- Zero output (%FS): ±1
-- Zero temperature effect (%FS/10 C): ±0.1
 ### SHC-1A Semiconductor Strain Load Cell
 - URL: https://shcsensors.com/product/shc-1a-semiconductor-strain-load-cell/
 - Summary: Semiconductor strain-gauge load cell for 3 to 150 kg, high output signal, low transverse sensitivity, for belt scales, batching scales and OEM machines.
@@ -1452,10 +1386,17 @@
 
 ## Technical notes
 - Index: https://shcsensors.com/news/
+- Explosion Protection and Ingress Ratings for Oil, Gas and Petrochemical Installations (2026-12-22): https://shcsensors.com/articles/explosion-protection-and-ingress-ratings-for-oil-gas-and/ — Compliance in Oil, Gas and Petrochemical is decided by the area classification drawing, not by the instrument catalogue. The transmitter has to match the drawin
+- SHC42 Micro Differential Pressure Transmitter in Water and Wastewater: Specification Review and Application Notes (2026-12-22): https://shcsensors.com/articles/shc42-micro-differential-pressure-transmitter-in-water-and/ — This review looks at how SHC42 Micro Differential Pressure Transmitter behaves in Water and Wastewater, where its published specification is comfortable and whe
+- Wetted Material and Diaphragm Selection for Metallurgy and Heavy Industry (2026-12-22): https://shcsensors.com/articles/wetted-material-and-diaphragm-selection-for-metallurgy-and-heavy/ — Material selection for Metallurgy and Heavy Industry is decided by the chemistry of the medium and the temperature at the diaphragm, and getting it wrong is one
+- Pressure Measurement in Hygienic Processing: Where It Fits and What It Protects (2026-12-22): https://shcsensors.com/articles/pressure-measurement-in-hygienic-processing-where-it-fits-and-what/ — In Hygienic Processing, pressure measurement rarely exists for its own sake. It exists because some downstream decision, an alarm, a control loop or a protectio
+- Installing Pressure Transmitters in Chemical and Aggressive Media: Mounting, Impulse Lines and Grounding (2026-12-22): https://shcsensors.com/articles/installing-pressure-transmitters-in-chemical-and-aggressive-media/ — Most transmitter problems attributed to the instrument are created during installation. In Chemical and Aggressive Media, the mounting position and the impulse 
+- Gauge, Absolute or Differential: Choosing the Reference for Power Generation (2026-12-22): https://shcsensors.com/articles/gauge-absolute-or-differential-choosing-the-reference-for-power/ — The reference against which a pressure is measured decides what the reading means. In Power Generation, choosing the wrong reference produces an instrument that
+- Service Life, Drift and Maintenance Planning for Chemical and Aggressive Media (2026-12-22): https://shcsensors.com/articles/service-life-drift-and-maintenance-planning-for-chemical-and/ — In Chemical and Aggressive Media the useful life of a pressure transmitter is set less by the datasheet and more by three things: how it is mounted, how often i
+- Installing Pressure Transmitters by Industry: Power, Pharmaceutical, Steam and Metallurgy (2026-12-21): https://shcsensors.com/articles/installing-pressure-transmitters-by-industry/ — Installation decides more of a pressure transmitter's service life than its datasheet does. The same instrument that runs for eight years on a water line can fa
 - Wetted Material and Diaphragm Selection for Pulp and Paper Mills (2026-12-21): https://shcsensors.com/articles/wetted-material-and-diaphragm-selection-for-pulp-and-paper-mills/ — Material selection for Pulp and Paper Mills is decided by the chemistry of the medium and the temperature at the diaphragm, and getting it wrong is one of the f
 - Pressure Measurement in Chemical and Aggressive Media: Where It Fits and What It Protects (2026-12-21): https://shcsensors.com/articles/pressure-measurement-in-chemical-and-aggressive-media-where-it-fits/ — In Chemical and Aggressive Media, pressure measurement rarely exists for its own sake. It exists because some downstream decision, an alarm, a control loop or a
 - Service Life, Drift and Maintenance Planning for Pharmaceutical and Bioprocess Service (2026-12-21): https://shcsensors.com/articles/service-life-drift-and-maintenance-planning-for-pharmaceutical-and/ — In Pharmaceutical and Bioprocess Service the useful life of a pressure transmitter is set less by the datasheet and more by three things: how it is mounted, how
-- Installing Pressure Transmitters in Metallurgy and Heavy Industry: Mounting, Impulse Lines and Grounding (2026-12-21): https://shcsensors.com/articles/installing-pressure-transmitters-in-metallurgy-and-heavy-industry/ — Most transmitter problems attributed to the instrument are created during installation. In Metallurgy and Heavy Industry, the mounting position and the impulse 
 - Choosing Panel Instruments: Accuracy, Scan Rate, Relay Logic and Logging (2026-12-20): https://shcsensors.com/articles/choosing-panel-instruments-accuracy-scan-rate-relay-logic-and-logging/ — Panel instruments - controllers, scanners, recorders and loop displays - are specified on four things that are usually quoted badly: input compatibility, accura
 - Pt100 Temperature Transmitters: Two-Wire Loops, Head Mounting and Ex ia Selection (2026-12-20): https://shcsensors.com/articles/pt100-temperature-transmitters-two-wire-loops-and-exia-selection/ — A Pt100 element is a resistor. A temperature transmitter converts that resistance into a current or voltage a control system can read over distance without cari
 - Draw-Wire, Linear Potentiometer or Magnetostrictive: Choosing a Displacement Sensor (2026-12-20): https://shcsensors.com/articles/draw-wire-linear-potentiometer-or-magnetostrictive-displacement-sensor/ — Three sensor families cover most linear position work, and they differ in what they tolerate rather than in what they measure. Stroke, linearity, ingress protec
@@ -1468,19 +1409,15 @@
 - Submersible Level Transmitters in Deep Wells and Wastewater Sumps (2026-12-20): https://shcsensors.com/articles/submersible-level-transmitters-deep-wells-and-wastewater-sumps/ — A submersible level transmitter is chosen by depth, medium and the way the cable leaves the well. The measuring range is the easy part; most field failures come
 - Explosion Protection and Ingress Ratings for Metallurgy and Heavy Industry Installations (2026-12-20): https://shcsensors.com/articles/explosion-protection-and-ingress-ratings-for-metallurgy-and-heavy/ — Compliance in Metallurgy and Heavy Industry is decided by the area classification drawing, not by the instrument catalogue. The transmitter has to match the dra
 - Signal Wiring, Grounding and Loop Integrity for Metallurgy and Heavy Industry (2026-12-20): https://shcsensors.com/articles/signal-wiring-grounding-and-loop-integrity-for-metallurgy-and-heavy/ — Most intermittent readings in Metallurgy and Heavy Industry trace back to the loop rather than the sensor, and a few wiring decisions made at installation deter
-- Installing Pressure Transmitters in Power Generation: Mounting, Impulse Lines and Grounding (2026-12-20): https://shcsensors.com/articles/installing-pressure-transmitters-in-power-generation-mounting/ — Most transmitter problems attributed to the instrument are created during installation. In Power Generation, the mounting position and the impulse line layout d
 - Diagnosing Transmitter Faults in Pulp and Paper Mills: Zero Drift, Spikes and Blocked Ports (2026-12-20): https://shcsensors.com/articles/diagnosing-transmitter-faults-in-pulp-and-paper-mills-zero-drift/ — A wrong reading in Pulp and Paper Mills has three possible owners: the process, the installation and the instrument. The diagnostic order matters, because repla
 - Calibration and Verification of Pressure Transmitters in Hydraulic Systems (2026-12-20): https://shcsensors.com/articles/calibration-and-verification-of-pressure-transmitters-in-hydraulic/ — Calibration in Hydraulic Systems fails more often because of the way the instrument is isolated and vented than because of the transmitter itself, so the proced
-- Installing Pressure Transmitters in Pharmaceutical and Bioprocess Service: Mounting, Impulse Lines and Grounding (2026-12-20): https://shcsensors.com/articles/installing-pressure-transmitters-in-pharmaceutical-and-bioprocess/ — Most transmitter problems attributed to the instrument are created during installation. In Pharmaceutical and Bioprocess Service, the mounting position and the 
 - Wetted Material and Diaphragm Selection for Chemical and Aggressive Media (2026-12-20): https://shcsensors.com/articles/wetted-material-and-diaphragm-selection-for-chemical-and-aggressive/ — Material selection for Chemical and Aggressive Media is decided by the chemistry of the medium and the temperature at the diaphragm, and getting it wrong is one
 - Service Life, Drift and Maintenance Planning for Marine and Offshore Equipment (2026-12-20): https://shcsensors.com/articles/service-life-drift-and-maintenance-planning-for-marine-and-offshore/ — In Marine and Offshore Equipment the useful life of a pressure transmitter is set less by the datasheet and more by three things: how it is mounted, how often i
 - How to Specify a Pressure Transmitter for HVAC and Chilled Water Systems (2026-12-20): https://shcsensors.com/articles/how-to-specify-a-pressure-transmitter-for-hvac-and-chilled-water/ — Specification for HVAC and Chilled Water Systems is less about the datasheet headline range and more about the four or five conditions that will decide whether 
 - Signal Wiring, Grounding and Loop Integrity for Marine and Offshore Equipment (2026-12-20): https://shcsensors.com/articles/signal-wiring-grounding-and-loop-integrity-for-marine-and-offshore/ — Most intermittent readings in Marine and Offshore Equipment trace back to the loop rather than the sensor, and a few wiring decisions made at installation deter
 - Pressure Measurement in Mining and Slurry Service: Where It Fits and What It Protects (2026-12-20): https://shcsensors.com/articles/pressure-measurement-in-mining-and-slurry-service-where-it-fits-and/ — In Mining and Slurry Service, pressure measurement rarely exists for its own sake. It exists because some downstream decision, an alarm, a control loop or a pro
 - Diagnosing Transmitter Faults in Steam and High-Temperature Service: Zero Drift, Spikes and Blocked Ports (2026-12-20): https://shcsensors.com/articles/diagnosing-transmitter-faults-in-steam-and-high-temperature-service/ — A wrong reading in Steam and High-Temperature Service has three possible owners: the process, the installation and the instrument. The diagnostic order matters,
-- Installing Pressure Transmitters in Steam and High-Temperature Service: Mounting, Impulse Lines and Grounding (2026-12-20): https://shcsensors.com/articles/installing-pressure-transmitters-in-steam-and-high-temperature/ — Most transmitter problems attributed to the instrument are created during installation. In Steam and High-Temperature Service, the mounting position and the imp
 - How to Specify a Pressure Transmitter for Steam and High-Temperature Service (2026-12-20): https://shcsensors.com/articles/how-to-specify-a-pressure-transmitter-for-steam-and-high/ — Specification for Steam and High-Temperature Service is less about the datasheet headline range and more about the four or five conditions that will decide whet
-- Company Profile (2026-05-02): https://shcsensors.com/articles/company-profile/ — 
 
 ## Contact
 - Quotation form: https://shcsensors.com/contact-us/

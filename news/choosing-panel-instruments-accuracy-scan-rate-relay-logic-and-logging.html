@@ -21,7 +21,7 @@ footer{margin-top:56px;border-top:1px solid #e3e7ec;padding:24px 0 40px;font-siz
 .faq dt{font-weight:600;font-size:15px;margin:16px 0 6px;color:#0f1c2b}
 .faq dd{margin:0;font-size:14.5px;color:#3d4a58}
 a{color:#0b5cad}
-</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-21.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / Choosing Panel Instruments: Accuracy, Scan Rate, Relay Logic and Logging</p><h1>Choosing Panel Instruments: Accuracy, Scan Rate, Relay Logic and Logging</h1><p class="meta">Published 2026-12-20</p><article><p class="xp-lead">Panel instruments - controllers, scanners, recorders and loop displays - are specified on four things that are
+</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-22.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / Choosing Panel Instruments: Accuracy, Scan Rate, Relay Logic and Logging</p><h1>Choosing Panel Instruments: Accuracy, Scan Rate, Relay Logic and Logging</h1><p class="meta">Published 2026-12-20</p><article><p class="xp-lead">Panel instruments - controllers, scanners, recorders and loop displays - are specified on four things that are
 usually quoted badly: input compatibility, accuracy against full scale, how often a channel is actually read, and what the relay
 contacts do when power fails. This note covers those four, plus the logging depth a trend or batch record actually needs.</p>
 
@@ -95,4 +95,19 @@ wiring. The two are independent choices and are the most common source of a trip
 <h2>Specify from your process conditions</h2>
 <p>Send the input types, channel count, alarm function, output required and panel space. Our engineers return a model code, lead time and price within one business day (Mon-Sat, 08:30-18:00 GMT+8).</p>
 <p style="margin:18px 0 0"><a href="/contact-us/?model=SHC-C5%20PID%20Controller" style="display:inline-block;background:#0b2239;color:#fff;padding:13px 22px;border-radius:9px;text-decoration:none;font-weight:600;font-size:14px">Request a quotation</a>&nbsp;&nbsp;<a href="https://wa.me/8615529283736" target="_blank" rel="noopener nofollow" style="display:inline-block;border:1px solid #0b2239;color:#0b2239;padding:12px 20px;border-radius:9px;text-decoration:none;font-weight:600;font-size:14px">WhatsApp</a></p>
-<p style="font-size:13px;color:#5b6674;margin-top:10px">Or email <a href="mailto:shc-sensor@foxmail.com">shc-sensor@foxmail.com</a> &middot; +86 155 2928 3736</p></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>
+<p style="font-size:13px;color:#5b6674;margin-top:10px">Or email <a href="mailto:shc-sensor@foxmail.com">shc-sensor@foxmail.com</a> &middot; +86 155 2928 3736</p>
+<h2>Fault finding quick reference</h2>
+<table>
+<thead><tr><th>Symptom</th><th>Most likely cause</th><th>First check</th></tr></thead>
+<tbody>
+<tr><td>Display shows the wrong value</td><td>Input type or scaling configured incorrectly</td><td>Check the input code, scaling and decimal point</td></tr>
+<tr><td>Relay chatters at the set point</td><td>Deadband or hysteresis too small</td><td>Widen the deadband</td></tr>
+<tr><td>Analogue output offset</td><td>Output scaling does not match the range</td><td>Re-check the output high and low limits</td></tr>
+</tbody>
+</table>
+<h2>Models used in this application</h2>
+<ul>
+<li><a href="/product/shc-c9-pid-controller/">SHC-C9 PID Controller</a></li>
+<li><a href="/product/shc-l8-multi-channel-scanner/">SHC-L8 8-Channel Temperature Scanner</a></li>
+<li><a href="/product/shc-xse-precision-indicator-and-controller/">SHC-XSE Precision Indicator and Controller (±0.05 %FS)</a></li>
+</ul></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>
