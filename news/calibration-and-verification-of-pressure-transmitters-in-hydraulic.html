@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Calibration and Verification of Pressure Transmitters in Hydraulic Systems — XASHC</title><meta name="description" content="Calibration in Hydraulic Systems fails more often because of the way the instrument is isolated and vented than because of the transmitter itself, so the proced"><link rel="canonical" href="https://shcsensors.com/articles/calibration-and-verification-of-pressure-transmitters-in-hydraulic/"><style>body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2933;line-height:1.65;background:#fff}
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Calibration and Verification of Pressure Transmitters in Hydraulic Systems — XASHC</title><meta name="description" content="A hydraulic system calibrates badly for three reasons that have nothing to do with the instrument: the pressures are high enough that a hand pump is not a refer"><link rel="canonical" href="https://shcsensors.com/articles/calibration-and-verification-of-pressure-transmitters-in-hydraulic/"><style>body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2933;line-height:1.65;background:#fff}
 .wrap{max-width:900px;margin:0 auto;padding:0 20px}
 header{border-bottom:1px solid #e3e7ec;padding:18px 0;margin-bottom:8px}
 header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
@@ -20,74 +20,82 @@ footer{margin-top:56px;border-top:1px solid #e3e7ec;padding:24px 0 40px;font-siz
 .faq dt{font-weight:600;font-size:15px;margin:16px 0 6px;color:#0f1c2b}
 .faq dd{margin:0;font-size:14.5px;color:#3d4a58}
 a{color:#0b5cad}
-</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-24.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / Calibration and Verification of Pressure Transmitters in Hydraulic Systems</p><h1>Calibration and Verification of Pressure Transmitters in Hydraulic Systems</h1><p class="meta">Published 2026-12-20</p><article><p class="xp-lead">Calibration in Hydraulic Systems fails more often because of the way the instrument is isolated and vented than because of the transmitter itself, so the procedure around the bench matters as much as the reference standard.</p>
-<h2>Process Conditions in Hydraulic Systems</h2>
-<p>Working pressure in hydraulic circuits commonly sits between 16 and 35 MPa, with pressure peaks several times the steady-state value during valve shifting. Oil temperature and viscosity change with load, so the transmitter has to hold accuracy across a wide ambient and media temperature band.</p>
-<p>Particle contamination in hydraulic oil can block a small process port and slow the response until the reading lags the actual pressure. Water hammer on long return lines produces oscillating readings that look like electrical noise but are purely hydraulic.</p>
-<h2>What Actually Needs Verifying</h2>
-<p>A calibration certificate confirms that the instrument matched a reference at the moment of test. It says nothing about how the reading will behave after a year of thermal cycling in service.</p>
-<p>The practical question is narrower: is the zero still where it was, and does the span still track within the tolerance the process actually needs? Most service verification can answer those two questions in a fraction of the time a full five-point calibration takes.</p>
-<p>Where the measurement feeds a control loop or a custody transfer, the full procedure is justified. Where it feeds an indicator watched by an operator, a zero check plus a single mid-scale point is usually proportionate.</p>
-<h2>Isolation, Venting and Residual Pressure</h2>
-<p>A transmitter that is isolated but not vented still contains line pressure at the diaphragm. Zeroing it in that condition records the process pressure as the new zero and silently shifts every subsequent reading.</p>
-<p>Three-valve manifolds exist for exactly this reason. Closing the process side, opening the equalise valve and venting to atmosphere is the sequence that produces a trustworthy zero, and the sequence is worth writing on the manifold tag.</p>
-<p>In high-temperature service the instrument should be allowed to reach ambient temperature before verification. A transmitter still at 80 degC will drift away from its own zero as it cools, and the technician will record a fault that does not exist.</p>
-<h2>What Fails in Practice</h2>
-<p>Pressure spikes from fast-closing valves exceed the nominal range by a large margin and are the leading cause of sensor failure in hydraulic service. Particle contamination in hydraulic oil can block a small process port and slow the response until the reading lags the actual pressure. Water hammer on long return lines produces oscillating readings that look like electrical noise but are purely hydraulic.</p>
-<p>Select a range with at least 1.5 times headroom above the highest expected peak, not the nominal working pressure. Fit a snubber or a restrictor at the process port to damp spikes without introducing a long lag. Use a stainless diaphragm and a robust process connection where oil cleanliness cannot be guaranteed.</p>
-<h2>Reference Standards and Traceability</h2>
-<p>The reference should be at least four times more accurate than the instrument under test. A deadweight tester remains the practical reference for high-pressure work where a digital standard of comparable accuracy is expensive.</p>
-<p>Traceability matters mainly when the measurement has a contractual or safety consequence. For internal process control, an annually verified digital standard with a recorded history is sufficient in most plants.</p>
-<p>Record the ambient temperature during calibration. A transmitter verified at 15 degC and installed at 45 degC will show an offset that is entirely explained by the difference, and it is easier to document that up front than to defend it later.</p>
-<h2>Adjusting Zero and Span Without Making It Worse</h2>
-<p>Zero and span adjustments interact on most analogue transmitters. Adjusting span moves zero, so the correct order is zero first, span second, then re-check zero.</p>
-<p>Many modern transmitters store both a factory characteristic and a user trim. Recording the trim values before adjustment means the instrument can be returned to its previous state if the new calibration turns out to be worse.</p>
-<p>If a transmitter needs a large zero correction every interval, the cause is usually mechanical rather than electronic: a strained diaphragm, a leaking seal or a permanently deformed process connection.</p>
-<p>The instrument is usually the cheapest part of the measurement; the piping, cabling and labour around it cost more.</p>
-<h2>Building a Calibration Interval That Holds</h2>
-<p>A fixed annual interval is a default, not a decision. Where drift records show the instrument moving less than a quarter of its tolerance in a year, the interval can be extended without added risk.</p>
-<p>The interval should shorten where the instrument sees thermal cycling, pressure spikes or an aggressive medium, because those are the conditions that actually move a zero.</p>
-<p>Whatever interval is chosen, the record that matters is the trend across intervals, not the certificate from any single one.</p>
-<p>Nothing in the specification prevents a good installation from being made bad by a rushed commissioning, and vice versa.</p>
-<h2>Specifications of the Instrument Discussed</h2>
-<table class="xp-spec"><caption>Key specifications, SHC20/21 Explosion-proof Pressure Transmitter</caption><tbody><tr><th scope="row">Measuring range</th><td>-100 kPa ... 0~20 kPa ... 100 MPa</td></tr><tr><th scope="row">Pressure type</th><td>Gauge, absolute, sealed gauge</td></tr><tr><th scope="row">Supply voltage</th><td>24 VDC, 12 VDC</td></tr><tr><th scope="row">Output signal</th><td>4-20 mA, 1-5 V, 0-5 V, 0-10 V</td></tr><tr><th scope="row">Accuracy</th><td>0.1, 0.25, 0.5 %FS optional</td></tr><tr><th scope="row">Compensation temperature</th><td>-10 ~ 70 degC</td></tr><tr><th scope="row">Working temperature</th><td>-20 ~ 85 degC</td></tr><tr><th scope="row">Process connection</th><td>C1 M20x1.5 / C2 G1/2 / C3 NPT1/2</td></tr><tr><th scope="row">Protection class</th><td>IP68</td></tr><tr><th scope="row">Wetted material</th><td>304 SS thread, 316L SS sensor</td></tr><tr><th scope="row">Long-term stability</th><td>+/-0.2 %FS/year</td></tr><tr><th scope="row">Overload capacity</th><td>150 %FS</td></tr></tbody></table>
-<p>The alternative considered here is the SHC10 General Purpose Pressure Transmitter, which is often specified alongside the SHC20/21 Explosion-proof Pressure Transmitter where the duty spans two different protection concepts or two different pressure ranges.</p>
-<table class="xp-spec"><caption>Key specifications, SHC10 General Purpose Pressure Transmitter</caption><tbody><tr><th scope="row">Measuring range</th><td>-100 kPa ... 0~1 kPa ... 100 MPa</td></tr><tr><th scope="row">Pressure type</th><td>Gauge, absolute, sealed gauge</td></tr><tr><th scope="row">Supply voltage</th><td>24 VDC, 12 VDC</td></tr><tr><th scope="row">Output signal</th><td>4-20 mA, 1-5 V, 0-5 V, 0-10 V</td></tr><tr><th scope="row">Accuracy</th><td>0.1, 0.25, 0.5 %FS optional</td></tr><tr><th scope="row">Compensation temperature</th><td>-10 ~ 70 degC</td></tr><tr><th scope="row">Working temperature</th><td>-20 ~ 85 degC</td></tr><tr><th scope="row">Process connection</th><td>C1 M20x1.5 / C2 G1/2 / C3 NPT1/2</td></tr><tr><th scope="row">Protection class</th><td>IP65</td></tr><tr><th scope="row">Wetted material</th><td>304 SS thread, 316L SS sensor</td></tr><tr><th scope="row">Long-term stability</th><td>+/-0.2 %FS/year</td></tr><tr><th scope="row">Overload capacity</th><td>150 %FS</td></tr></tbody></table>
-<h2>Where This Measurement Is Used</h2>
-<p>Typical installation points include press circuits, hydraulic power units, accumulator banks, test benches. The same instrument type is usually specified across all of them within one plant, which keeps spares and calibration procedures consistent.</p>
-<h2>Selection Criteria at a Glance</h2>
-<table class="xp-spec"><caption>Decision points for SHC20/21 Explosion-proof Pressure Transmitter</caption><tbody><tr><th scope="row">Process risk</th><td>Pressure spikes from fast-closing valves exceed the nominal range by a large margin and are the leading cause of sensor failure in hydraulic service.</td></tr><tr><th scope="row">Mitigation</th><td>Select a range with at least 1.5 times headroom above the highest expected peak, not the nominal working pressure.</td></tr><tr><th scope="row">Recommended range</th><td>Working pressure in the middle third of span, with 1.5x headroom on the highest repeatable peak</td></tr><tr><th scope="row">Wetted parts</th><td>304 SS thread, 316L SS sensor</td></tr><tr><th scope="row">Electrical protection</th><td>IP68</td></tr></tbody></table>
-<h2>Frequently Asked Questions</h2>
-<h3>Can a transmitter be calibrated in place without removing it?</h3><p>Yes, if it is fitted with an isolation manifold and a vent or test port. In-place verification is limited to zero and one or two check points, which is enough to detect drift but not enough to certify the full span.</p>
-<h3>How often should a pressure transmitter be recalibrated?</h3><p>Start from the manufacturer recommendation, then let the plant's own drift records adjust it. Instruments in clean, stable service often hold tolerance for several years; instruments exposed to thermal cycling or pressure spikes may need attention every six months.</p>
-<h3>What causes a transmitter to fail calibration repeatedly?</h3><p>Repeated failure after adjustment usually points to a mechanical cause rather than electronics: a distorted diaphragm, a leaking process seal, contamination in the sensing port or a process connection that transmits mechanical stress to the sensor.</p>
-<h2>Products for this application</h2>
-<ul class="xp-related">
-<li><a href="/product/shc30-industrial-pressure-transmitter/">SHC30 Industrial Pressure Transmitter</a> &mdash; 2088-style die-cast aluminium housing, -100 kPa to 100 MPa, 4-20 mA output, IP65.</li>
-<li><a href="/product/shc10d-miniature-pressure-transmitter/">SHC10D Miniature Pressure Transmitter</a> &mdash; Compact all-welded body for tight spaces, -100 kPa to 100 MPa, IP65/IP67.</li>
-<li><a href="/product/shc500-digital-pressure-gauge/">SHC500 Digital Pressure Gauge</a> &mdash; Battery-powered, -100 kPa to 100 MPa, 5-digit LCD, 3.6 V lithium battery, stainless steel port.</li>
-</ul>
-<p>Full range: <a href="/product-category/pressure-measurement/pressure-transmitters/">pressure transmitter range</a>.</p>
-<h2>Related reading</h2>
-<ul class="xp-related"><li><a href="/articles/installing-pressure-transmitters-in-power-generation-mounting/">Installing Pressure Transmitters in Power Generation: Mounting, Impulse Lines and Grounding</a></li><li><a href="/articles/pressure-measurement-in-mining-and-slurry-service-where-it-fits-and/">Pressure Measurement in Mining and Slurry Service: Where It Fits and What It Protects</a></li></ul>
-<h2>Specify from your process conditions</h2>
-<p>Send the medium, measuring range, temperature, process connection, output signal and quantity. Our engineers return a model code, lead time and price within one business day (Mon-Sat, 08:30-18:00 GMT+8).</p>
-<p style="margin:18px 0 0"><a href="/contact-us/?model=SHC30%20Industrial%20Pressure%20Transmitter" style="display:inline-block;background:#0b2239;color:#fff;padding:13px 22px;border-radius:9px;text-decoration:none;font-weight:600;font-size:14px">Request a quotation</a>&nbsp;&nbsp;<a href="https://wa.me/8615529283736?text=Hello%20XASHC%2C%20I%20need%20a%20quotation%20for%20SHC30%20Industrial%20Pressure%20Transmitter" target="_blank" rel="noopener nofollow" style="display:inline-block;border:1px solid #0b2239;color:#0b2239;padding:12px 20px;border-radius:9px;text-decoration:none;font-weight:600;font-size:14px">WhatsApp</a></p>
-<p style="font-size:13px;color:#5b6674;margin-top:10px">Or email <a href="mailto:shc-sensor@foxmail.com">shc-sensor@foxmail.com</a> &middot; +86 155 2928 3736</p>
-<h2>Fault finding quick reference</h2>
+</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-25.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / Calibration and Verification of Pressure Transmitters in Hydraulic Systems</p><h1>Calibration and Verification of Pressure Transmitters in Hydraulic Systems</h1><p class="meta">Published 2026-12-20</p><article><p class="xp-lead">A hydraulic system calibrates badly for three reasons that have nothing to do with the instrument: the pressures are high enough that a hand pump is not a reference, the accumulator holds energy after the pump stops, and the oil that makes the system work also contaminates everything it touches. Get those three right and the calibration is ordinary arithmetic.</p>
+
+<h2>What Makes Hydraulic Calibration Different</h2>
+<p>The working pressure in a hydraulic system is typically 10 to 35 MPa, and the instrument's full scale is often 40 or 60 MPa. At those values a small error in the reference is a large error in absolute terms, and the reference itself becomes the limiting factor.</p>
+<p>The second difference is stored energy. A system that has been isolated still holds pressure in the accumulator and in the lines downstream of a check valve, and a gauge that reads zero at the test point does not mean the circuit is depressurised.</p>
+<p>The third is contamination. Hydraulic oil carries particles that will damage a reference gauge if it is connected directly, which is why the calibration is normally done with the instrument removed rather than in line.</p>
+
+<h2>Residual Pressure Is the First Safety Step</h2>
+<p>Before any instrument is removed, the circuit has to be proved depressurised — not assumed. The sequence: stop the pump, isolate at the closest valve, bleed at the test point, and confirm on a gauge that the reading has fallen and stayed at zero.</p>
+<p>An accumulator holds pressure after isolation by design. Where one is fitted, its isolation valve has to be closed and its bleed opened, and the result confirmed before a fitting is loosened. A circuit that reads zero at one point can still be pressurised at another.</p>
+
+<h2>What Actually Needs Verifying on a Hydraulic Loop</h2>
 <table>
-<thead><tr><th>Symptom</th><th>Most likely cause</th><th>First check</th></tr></thead>
+<caption>Three checks, in the order that finds problems</caption>
 <tbody>
-<tr><td>Zero drifts but span is correct</td><td>Fill fluid partly vaporised or diaphragm stressed</td><td>Check diaphragm temperature against the fill-fluid limit</td></tr>
-<tr><td>Reading spikes when a pump starts</td><td>Air in the impulse line, or a loose cable entry</td><td>Bleed the lines, check the connector and strain relief</td></tr>
-<tr><td>Reading reads low and moves slowly</td><td>Impulse line partly blocked by process deposit</td><td>Open the root valve, purge the tapping, check the slope</td></tr>
-<tr><td>Differential zero shifts after a steam shutdown</td><td>Condensate levels unequal in the two legs</td><td>Refill both legs, verify pots are at the same height</td></tr>
-<tr><td>Output pinned at 3.6 mA or 21 mA</td><td>Loop supply, wiring or a saturated range</td><td>Measure loop voltage at the transmitter terminals</td></tr>
+<tr><th scope="row">Zero, at atmospheric</th><td>With the instrument isolated and vented. A zero that has moved on a sealed gauge is a fill-fluid or diaphragm issue, not an adjustment.</td></tr>
+<tr><th scope="row">Span, at 50 % and 100 %</th><td>Applied with a deadweight tester or a reference gauge of at least four times better accuracy. A single-point check cannot distinguish a gain error from an offset.</td></tr>
+<tr><th scope="row">Return to zero</th><td>After releasing pressure, the reading should return to the same zero within the tolerance. A hysteresis of several tenths of a percent indicates a mechanical problem, not an electronic one.</td></tr>
 </tbody>
 </table>
-<h2>Models used in this application</h2>
+<p>The third check is the one most often skipped and the most informative: a diaphragm that has taken a set or a fill fluid that has changed volume shows up as hysteresis before it shows up as a span error.</p>
+
+<h2>Reference Gauges That Are Good Enough</h2>
+<p>The rule is a four-to-one ratio: the reference should be at least four times more accurate than the instrument being verified. For a 0.5 % instrument at 40 MPa, that means a reference of 0.1 % or better at the same pressure — which is a deadweight tester or a precision digital gauge with a current certificate, not a workshop gauge.</p>
+<p>Two practical notes. The reference's own range should be close to the test points, not four times larger: a 100 MPa reference used at 10 MPa carries its error at the bottom of its scale. And the reference needs a calibration certificate whose traceability chain is recorded, not merely a sticker.</p>
+
+<h2>Zero and Span on a Sealed Gauge</h2>
+<p>A sealed gauge instrument references a sealed chamber, and its zero is factory-set against that chamber. Field zero adjustment shifts the output without changing the reference, which is legitimate for an offset that has a known cause and wrong for an offset that indicates a physical change.</p>
+<p>On a hydraulic system the distinction matters: a zero that has moved because the diaphragm was overpressured will move again, and adjusting it hides the event. A zero that has moved because the electronics drifted can legitimately be trimmed.</p>
+
+<h2>Interval by Duty Cycle, Not Calendar</h2>
+<p>A hydraulic instrument on a press that cycles a thousand times a shift sees more pressure cycles in a week than one on a static holding circuit sees in a year. The interval should follow the cycles, or at least acknowledge them.</p>
+<p>A workable way to set it: start annual, record the as-found error at each verification, and extend or shorten based on two consecutive results. An instrument that has been within a quarter of its tolerance for two years can go to two years; one that has drifted to half its tolerance should go to six months.</p>
+
+<h2>Records That Survive an Audit</h2>
+<p>Per instrument: the as-found reading at each test point, the as-left reading after any adjustment, the reference used with its certificate number, the ambient temperature, and the isolation and venting steps actually performed.</p>
+<p>The as-found column is the one that carries the information. Without it, a calibration record proves that someone was there, not that the instrument was ever out of tolerance — and an audit question about a period of suspect measurements cannot be answered.</p>
+
+<h2>Specifications: SHC30</h2>
+<p>The <a href="/product/shc30-industrial-pressure-transmitter/">SHC30 Industrial Pressure Transmitter</a> covers hydraulic duty up to 100 MPa, with 1.5× overload and 2× for ranges below 1 MPa — which is the number that matters on a circuit where a pressure spike is normal.</p>
+<table class="xp-spec">
+<caption>What to confirm before calibrating</caption>
+<tbody>
+<tr><th scope="row">Range and type</th><td>Gauge or sealed gauge as installed; the type must match before any zero trim</td></tr>
+<tr><th scope="row">Overload</th><td>1.5× rated; 2× for ranges below 1 MPa</td></tr>
+<tr><th scope="row">Stability</th><td>+/-0.2 %FS/year, which sets the shortest sensible interval</td></tr>
+<tr><th scope="row">Reference ratio</th><td>Four to one against the instrument's accuracy class, at the test pressure</td></tr>
+</tbody>
+</table>
+<p>Where the hydraulic circuit is part of a differential measurement — a filter, a proportional valve — the <a href="/product/shc1151-3051-capacitance-smart-transmitter/">SHC1151/3051</a> is calibrated with both ports at the same static pressure first, so that the static error is separated from the differential error.</p>
+
+<h2>Frequently Asked Questions</h2>
+<h3>Can I calibrate in place with a hand pump?</h3>
+<p>On a low-pressure circuit, with a suitable reference in the line. At 20 MPa and above a hand pump is not stable enough to be a reference, and the instrument should come off.</p>
+<h3>Is it safe to remove an instrument after the pump stops?</h3>
+<p>Only after the accumulator is isolated and bled and the test point is confirmed at zero. A stopped pump is not a depressurised circuit.</p>
+<h3>Should I re-zero a hydraulic instrument in the field?</h3>
+<p>Only if you know why the zero moved. A zero that moved because of an overpressure event will move again, and trimming it hides the evidence.</p>
+<h3>How often should a hydraulic instrument be calibrated?</h3>
+<p>Base it on pressure cycles and on the as-found history. Annual is a starting point, not an answer, for a press that cycles continuously.</p>
+
+<h2>Fault Finding When the Calibration Itself Is Wrong</h2>
+<table>
+<caption>Symptom to cause in the calibration, not the instrument</caption>
+<tbody>
+<tr><th scope="row">Instrument passes on the bench, reads wrong in service</th><td>Installation effect: elevation head, trapped pressure, or temperature</td><td>Verify at the process connection with the line isolated</td></tr>
+<tr><th scope="row">Hysteresis above tolerance, span correct</th><td>Diaphragm set or fill-fluid change from an overpressure</td><td>Replace; do not adjust</td></tr>
+<tr><th scope="row">Reference and instrument agree at 50 %, disagree at 100 %</th><td>Reference at the top of its own range</td><td>Use a reference sized for the test point</td></tr>
+<tr><th scope="row">Every instrument in the area drifts the same way</th><td>Ambient temperature or a common reference error</td><td>Check the reference and the ambient, not the instruments</td></tr>
+<tr><th scope="row">Zero will not settle after venting</th><td>Trapped pressure or a blocked vent path</td><td>Re-vent at the highest point; confirm with a second gauge</td></tr>
+</tbody>
+</table>
+
+<h2>Models for this service</h2>
 <ul>
-<li><a href="/product/shc30-industrial-pressure-transmitter/">SHC30 Industrial Pressure Transmitter</a></li>
-<li><a href="/product/shc16-flush-diaphragm-pressure-transmitter/">SHC16 Flush Diaphragm Pressure Transmitter</a></li>
-<li><a href="/product/shc1151-3051-capacitance-smart-transmitter/">SHC1151/3051 Capacitance Smart Transmitter</a></li>
-</ul></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>
+<li><a href="/product/shc30-industrial-pressure-transmitter/">SHC30 Industrial Pressure Transmitter</a> — hydraulic pressures to 100 MPa with overload margin for spike-prone circuits.</li>
+<li><a href="/product/shc1151-3051-capacitance-smart-transmitter/">SHC1151/3051 Capacitance Smart Transmitter</a> — differential duties on filters and valves, calibrated with static pressure first.</li>
+</ul>
+<p>The installation side of the same systems is in <a href="/articles/how-to-specify-a-pressure-transmitter-for-hydraulic-systems/">how to specify a pressure transmitter for hydraulic systems</a>, and the calibration logic for a hotter, dirtier plant in <a href="/articles/calibration-and-verification-of-pressure-transmitters-in-metallurgy/">calibration in metallurgy and heavy industry</a>. Full range under <a href="/product-category/pressure-measurement/">pressure measurement</a>.</p></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>

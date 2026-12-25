@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How to Specify a Pressure Transmitter for Hydraulic Systems — XASHC</title><meta name="description" content="Specification for Hydraulic Systems is less about the datasheet headline range and more about the four or five conditions that will decide whether the instrumen"><link rel="canonical" href="https://shcsensors.com/articles/how-to-specify-a-pressure-transmitter-for-hydraulic-systems/"><style>body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2933;line-height:1.65;background:#fff}
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How to Specify a Pressure Transmitter for Hydraulic Systems — XASHC</title><meta name="description" content="Hydraulic pressure measurement fails for one reason more often than all others combined: the transmitter was selected on steady working pressure and then destro"><link rel="canonical" href="https://shcsensors.com/articles/how-to-specify-a-pressure-transmitter-for-hydraulic-systems/"><style>body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2933;line-height:1.65;background:#fff}
 .wrap{max-width:900px;margin:0 auto;padding:0 20px}
 header{border-bottom:1px solid #e3e7ec;padding:18px 0;margin-bottom:8px}
 header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
@@ -20,47 +20,187 @@ footer{margin-top:56px;border-top:1px solid #e3e7ec;padding:24px 0 40px;font-siz
 .faq dt{font-weight:600;font-size:15px;margin:16px 0 6px;color:#0f1c2b}
 .faq dd{margin:0;font-size:14.5px;color:#3d4a58}
 a{color:#0b5cad}
-</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-24.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / How to Specify a Pressure Transmitter for Hydraulic Systems</p><h1>How to Specify a Pressure Transmitter for Hydraulic Systems</h1><p class="meta">Published 2026-12-23</p><article><p class="xp-lead">Specification for Hydraulic Systems is less about the datasheet headline range and more about the four or five conditions that will decide whether the instrument survives its first year in service.</p>
+</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-25.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / How to Specify a Pressure Transmitter for Hydraulic Systems</p><h1>How to Specify a Pressure Transmitter for Hydraulic Systems</h1><p class="meta">Published 2026-12-23</p><article><p class="xp-lead">Hydraulic pressure measurement fails for one reason more often than all others combined: the transmitter was selected on steady working pressure and then destroyed by the transient that follows a valve closure.</p>
 <h2>Process Conditions in Hydraulic Systems</h2>
-<p>Working pressure in hydraulic circuits commonly sits between 16 and 35 MPa, with pressure peaks several times the steady-state value during valve shifting. Oil temperature and viscosity change with load, so the transmitter has to hold accuracy across a wide ambient and media temperature band.</p>
-<p>Pressure spikes from fast-closing valves exceed the nominal range by a large margin and are the leading cause of sensor failure in hydraulic service. Particle contamination in hydraulic oil can block a small process port and slow the response until the reading lags the actual pressure.</p>
-<h2>Start From the Process, Not the Datasheet</h2>
-<p>The range printed on a datasheet is a measurement capability, not a recommendation for the application. The working point of the process, its normal fluctuation band and its worst-case excursion together define what the transmitter actually has to do.</p>
-<p>A useful rule is to place the normal operating pressure in the middle third of the selected range. That keeps resolution usable at the low end and leaves headroom for the peaks that every process produces but few drawings record.</p>
-<p>Overpressure capability deserves separate attention. A transmitter that is accurate at nominal pressure but permanently shifted after a single spike is not suitable, however good its steady-state specification looks.</p>
-<h2>Range, Overpressure and the Cost of Headroom</h2>
-<p>Selecting a range that is too wide degrades resolution and makes a small but real pressure change invisible. Selecting one that is too tight trades that resolution for a shorter service life.</p>
-<p>Where the process includes pump start-up, valve closure or thermal expansion, the peak pressure rather than the steady pressure should drive the range decision. A safety factor of 1.5 on the peak is a practical starting point for most liquid systems.</p>
-<p>The same consideration applies to spare instruments held in the warehouse, which are often specified once and reused for a different duty later.</p>
-<h2>What Fails in Practice</h2>
-<p>Pressure spikes from fast-closing valves exceed the nominal range by a large margin and are the leading cause of sensor failure in hydraulic service. Particle contamination in hydraulic oil can block a small process port and slow the response until the reading lags the actual pressure. Water hammer on long return lines produces oscillating readings that look like electrical noise but are purely hydraulic.</p>
-<p>Select a range with at least 1.5 times headroom above the highest expected peak, not the nominal working pressure. Fit a snubber or a restrictor at the process port to damp spikes without introducing a long lag. Use a stainless diaphragm and a robust process connection where oil cleanliness cannot be guaranteed.</p>
-<h2>Wetted Materials and the Process Connection</h2>
-<p>The diaphragm and the process connection see the medium first. Material selection follows the chemistry of the process, its temperature and its concentration, in that order of importance.</p>
-<p>Thread type affects both sealing reliability and maintenance time. A connection that needs a specific sealant or a precise torque is a recurring source of leaks in plants where maintenance staff rotate.</p>
-<p>Where two departments share the same measurement, agreeing who owns the calibration record avoids disputes later.</p>
-<h2>Output, Supply and Electrical Environment</h2>
-<p>The output signal should match what the control system already accepts. Adding a signal converter to accommodate an unusual output adds a failure point and a calibration step.</p>
-<p>Supply voltage tolerance matters in plants with long cable runs, where the voltage at the transmitter can be noticeably lower than at the panel.</p>
-<p>Spare parts availability over a ten-year horizon is a legitimate selection criterion and is often ignored until the first failure.</p>
-<h2>A Practical Specification Checklist</h2>
-<p>Write down the medium, the normal and maximum pressure, the temperature at the diaphragm, the required accuracy, the output signal, the supply, the process connection, the electrical connection and the area classification.</p>
-<p>If any of those nine items is unknown, the specification is not finished. Filling them in before ordering is cheaper than correcting them after commissioning.</p>
-<p>The instrument is usually the cheapest part of the measurement; the piping, cabling and labour around it cost more.</p>
-<h2>Specifications of the Instrument Discussed</h2>
-<table class="xp-spec"><caption>Key specifications, SHC20/21 Explosion-proof Pressure Transmitter</caption><tbody><tr><th scope="row">Measuring range</th><td>-100 kPa ... 0~20 kPa ... 100 MPa</td></tr><tr><th scope="row">Pressure type</th><td>Gauge, absolute, sealed gauge</td></tr><tr><th scope="row">Supply voltage</th><td>24 VDC, 12 VDC</td></tr><tr><th scope="row">Output signal</th><td>4-20 mA, 1-5 V, 0-5 V, 0-10 V</td></tr><tr><th scope="row">Accuracy</th><td>0.1, 0.25, 0.5 %FS optional</td></tr><tr><th scope="row">Compensation temperature</th><td>-10 ~ 70 degC</td></tr><tr><th scope="row">Working temperature</th><td>-20 ~ 85 degC</td></tr><tr><th scope="row">Process connection</th><td>C1 M20x1.5 / C2 G1/2 / C3 NPT1/2</td></tr><tr><th scope="row">Protection class</th><td>IP68</td></tr><tr><th scope="row">Wetted material</th><td>304 SS thread, 316L SS sensor</td></tr><tr><th scope="row">Long-term stability</th><td>+/-0.2 %FS/year</td></tr><tr><th scope="row">Overload capacity</th><td>150 %FS</td></tr></tbody></table>
-<p>The alternative considered here is the SHC10 General Purpose Pressure Transmitter, which is often specified alongside the SHC20/21 Explosion-proof Pressure Transmitter where the duty spans two different protection concepts or two different pressure ranges.</p>
-<table class="xp-spec"><caption>Key specifications, SHC10 General Purpose Pressure Transmitter</caption><tbody><tr><th scope="row">Measuring range</th><td>-100 kPa ... 0~1 kPa ... 100 MPa</td></tr><tr><th scope="row">Pressure type</th><td>Gauge, absolute, sealed gauge</td></tr><tr><th scope="row">Supply voltage</th><td>24 VDC, 12 VDC</td></tr><tr><th scope="row">Output signal</th><td>4-20 mA, 1-5 V, 0-5 V, 0-10 V</td></tr><tr><th scope="row">Accuracy</th><td>0.1, 0.25, 0.5 %FS optional</td></tr><tr><th scope="row">Compensation temperature</th><td>-10 ~ 70 degC</td></tr><tr><th scope="row">Working temperature</th><td>-20 ~ 85 degC</td></tr><tr><th scope="row">Process connection</th><td>C1 M20x1.5 / C2 G1/2 / C3 NPT1/2</td></tr><tr><th scope="row">Protection class</th><td>IP65</td></tr><tr><th scope="row">Wetted material</th><td>304 SS thread, 316L SS sensor</td></tr><tr><th scope="row">Long-term stability</th><td>+/-0.2 %FS/year</td></tr><tr><th scope="row">Overload capacity</th><td>150 %FS</td></tr></tbody></table>
-<h2>Where This Measurement Is Used</h2>
-<p>Typical installation points include press circuits, hydraulic power units, accumulator banks, test benches. The same instrument type is usually specified across all of them within one plant, which keeps spares and calibration procedures consistent.</p>
-<h2>Selection Criteria at a Glance</h2>
-<table class="xp-spec"><caption>Decision points for SHC20/21 Explosion-proof Pressure Transmitter</caption><tbody><tr><th scope="row">Process risk</th><td>Pressure spikes from fast-closing valves exceed the nominal range by a large margin and are the leading cause of sensor failure in hydraulic service.</td></tr><tr><th scope="row">Mitigation</th><td>Select a range with at least 1.5 times headroom above the highest expected peak, not the nominal working pressure.</td></tr><tr><th scope="row">Recommended range</th><td>Working pressure in the middle third of span, with 1.5x headroom on the highest repeatable peak</td></tr><tr><th scope="row">Wetted parts</th><td>304 SS thread, 316L SS sensor</td></tr><tr><th scope="row">Electrical protection</th><td>IP68</td></tr></tbody></table>
+<p>Working pressure in hydraulic circuits commonly sits between 16 and 35 MPa, with peaks several times the steady value during valve shifting. Oil temperature and viscosity change with load, so the transmitter has to hold accuracy across a wide ambient and media temperature band, and the same instrument may see 20 degC at start-up and 70 degC after an hour of work.</p>
+<p>Two conditions separate hydraulic duty from a general liquid application. The pressure is high enough that a diaphragm failure releases oil at speed, and the circuit is closed, so any contamination or air stays in the system and keeps affecting the measurement.</p>
+<h2>Sizing for Pressure Peaks, Not Steady Pressure</h2>
+<p>A hydraulic circuit running at 25 MPa can produce a 60 to 80 MPa transient when a directional valve closes against moving oil. The steady figure is what the gauge on the panel shows; the transient is what the diaphragm sees, and only one of the two decides the service life.</p>
+<p>Size the range on the highest repeatable peak, then check that the normal working point still falls in the middle third of the span. Where the ratio between peak and working pressure is too wide for one instrument, the answer is a higher overpressure rating or a snubber, not a wider range that costs resolution on every reading.</p>
+<p>A 100 MPa range covers most mobile and industrial hydraulic duty up to the relief valve setting. Above that, the question is usually not the transmitter but whether the measurement point should be moved upstream of the valve that generates the spike.</p>
+<h2>Snubbers, Restrictors and Response Lag</h2>
+<p>A snubber or a restrictor at the process port damps the transient before it reaches the diaphragm, and it is the cheapest protection available. The trade-off is response time: a restrictor fine enough to absorb a 70 MPa spike will also delay the reading by enough to matter on a fast control loop.</p>
+<p>The practical rule is to fit the snubber and then measure the response, not to assume it. On a pressure-holding circuit a lag of a second or two is irrelevant; on a servo or a fast clamping sequence it is the difference between a working machine and a scrapped part.</p>
+<p>Where the loop needs both speed and protection, the snubber belongs at the manifold and the transmitter should be mounted on a short, rigid nipple rather than a long flexible hose, so the damped volume stays small.</p>
+<h2>Oil Cleanliness and Port Blockage</h2>
+<p>A hydraulic transmitter often has a process port of only 1 to 2 mm, and that port is the smallest passage in the circuit. Particle contamination that the filter tolerates will collect there and slow the response until the reading lags the actual pressure.</p>
+<p>A lagging reading on a hydraulic system is easy to misdiagnose as an electrical fault, because the signal is stable and plausible; it is simply late. The check is a comparison against a test gauge on the same port, taken while the machine is cycling.</p>
+<p>Where cleanliness cannot be guaranteed, a larger port and a flush diaphragm trade a little response for a much lower chance of blockage, and a port that can be cleaned without draining the circuit is worth specifying at the design stage.</p>
+<h2>Accumulators, Test Benches and Pulsating Flow</h2>
+<p>An accumulator bank holds pressure after the pump stops, which means the transmitter may be under load with the machine switched off. Isolation valves on the instrument port are not optional here: anyone who removes a transmitter from a charged accumulator is opening a pressure vessel.</p>
+<p>Test benches are the opposite duty. They cycle fast, they often run at several set points in a minute, and they are expected to hold accuracy through that. A bench transmitter that is sized on the highest test pressure and fitted with a snubber will read the set point rather than the pump ripple.</p>
+<p>Pulsating flow from a piston pump produces a pressure oscillation at the pump frequency. A transmitter with a fast response will report that oscillation faithfully, and an operator will read it as instability. Damping in the transmitter, not a change of instrument, is the correct answer.</p>
+<h2>What Fails in Hydraulic Service</h2>
+<p>Pressure spikes from fast-closing valves are the leading cause of sensor failure in this service, and they usually leave a trace: the zero point shifts permanently while the span stays correct. A transmitter that reads 0.5 MPa with the circuit at rest is a spike victim, not a calibration problem, and confirming that before ordering a replacement follows the routine in <a href="/articles/calibration-and-verification-of-pressure-transmitters-in-hydraulic/">this article on calibration and verification in hydraulic systems</a>.</p>
+<p>Water hammer on long return lines produces oscillating readings that look like electrical noise but are purely hydraulic. The check is to close the isolation valve and watch whether the oscillation stops; if it does, the cause is in the piping.</p>
+<p>Seal migration is the third common failure, and it is a maintenance problem rather than an instrument problem. A connection that needs a specific sealant or a precise torque becomes a recurring leak in a workshop where different fitters work on the same machine.</p>
+<h2>Materials, Seals and High-pressure Connections</h2>
+<p>For mineral hydraulic oil, 316L on a stainless diaphragm is adequate and the material question is settled. The wider trade-offs between 316L, Hastelloy and coated faces are set out in <a href="/articles/wetted-material-and-diaphragm-selection-for-oil-gas-and/">this article on wetted material and diaphragm selection</a>. The parts that actually decide service life are the seal and the thread: a seal that swells in the oil, or a thread that cannot hold torque at 35 MPa, fails long before the diaphragm does.</p>
+<p>Where the circuit uses a fire-resistant hydraulic fluid such as a phosphate ester, the standard seals are wrong and the fluid will attack them. That is a specification question to settle before ordering, because a seal change on a commissioned machine means draining the circuit.</p>
+<p>M20x1.5, G1/2 and NPT1/2 all hold at hydraulic pressure when correctly torqued. What matters is that the same thread is used across the plant, so that a spare instrument can replace any of them without an adapter, and that the torque value is written on the machine rather than kept in one fitter's memory.</p>
+<h2>Signals, Supply and the Electrical Environment on Mobile Plant</h2>
+<p>The output should match what the controller already accepts. On mobile plant the controller is often a CAN-based unit with an analogue input card, and a transmitter with 4-20 mA two-wire output drops straight in.</p>
+<p>Supply voltage tolerance matters more here than in a fixed plant. A 12 VDC system on a machine with a long harness can deliver well under 12 V at the transmitter under load, and a two-wire loop needs a minimum voltage to regulate. A transmitter that works on the bench can be unreliable at the far end of the machine.</p>
+<p>Where the measurement point falls inside a hazardous area, the enclosure and the certification decide the choice rather than the sensor. The SHC20/21 is certified flameproof Exd IIC T6 and rated IP68, which covers washdown and the wet conditions common on mobile equipment. The certification categories and what each one actually permits are compared in <a href="/articles/explosion-protection-and-ingress-ratings-for-oil-gas-and/">this article on explosion protection and ingress ratings</a>.</p>
+<p>Vibration is the electrical environment nobody specifies. A transmitter mounted directly on a pump body will fatigue its cable gland; a short bracket that moves the body off the pump costs almost nothing and removes most of the failure modes that follow.</p>
+<h2>SHC20/21 and SHC10 Specifications</h2>
+<table class="xp-spec">
+<caption>Key specifications, SHC20/21 Explosion-proof Pressure Transmitter</caption>
+<tbody>
+<tr>
+<th scope="row">Measuring range</th>
+<td>-100 kPa &#8230; 0~20 kPa &#8230; 100 MPa</td>
+</tr>
+<tr>
+<th scope="row">Pressure type</th>
+<td>Gauge, absolute, sealed gauge</td>
+</tr>
+<tr>
+<th scope="row">Supply voltage</th>
+<td>24 VDC, 12 VDC</td>
+</tr>
+<tr>
+<th scope="row">Output signal</th>
+<td>4-20 mA, 1-5 V, 0-5 V, 0-10 V</td>
+</tr>
+<tr>
+<th scope="row">Accuracy</th>
+<td>0.1, 0.25, 0.5 %FS optional</td>
+</tr>
+<tr>
+<th scope="row">Compensation temperature</th>
+<td>-10 ~ 70 degC</td>
+</tr>
+<tr>
+<th scope="row">Working temperature</th>
+<td>-20 ~ 85 degC</td>
+</tr>
+<tr>
+<th scope="row">Process connection</th>
+<td>C1 M20x1.5 / C2 G1/2 / C3 NPT1/2</td>
+</tr>
+<tr>
+<th scope="row">Protection class</th>
+<td>IP68</td>
+</tr>
+<tr>
+<th scope="row">Wetted material</th>
+<td>304 SS thread, 316L SS sensor</td>
+</tr>
+<tr>
+<th scope="row">Long-term stability</th>
+<td>+/-0.2 %FS/year</td>
+</tr>
+<tr>
+<th scope="row">Overload capacity</th>
+<td>150 %FS</td>
+</tr>
+</tbody>
+</table>
+<p>The SHC10 general purpose transmitter is used on the non-hazardous side of the same circuit: return line filters, accumulator charging panels and test benches, where no flameproof enclosure is required and the shorter body fits inside the manifold.</p>
+<table class="xp-spec">
+<caption>Key specifications, SHC10 General Purpose Pressure Transmitter</caption>
+<tbody>
+<tr>
+<th scope="row">Measuring range</th>
+<td>-100 kPa &#8230; 0~1 kPa &#8230; 100 MPa</td>
+</tr>
+<tr>
+<th scope="row">Pressure type</th>
+<td>Gauge, absolute, sealed gauge</td>
+</tr>
+<tr>
+<th scope="row">Supply voltage</th>
+<td>24 VDC, 12 VDC</td>
+</tr>
+<tr>
+<th scope="row">Output signal</th>
+<td>4-20 mA, 1-5 V, 0-5 V, 0-10 V</td>
+</tr>
+<tr>
+<th scope="row">Accuracy</th>
+<td>0.1, 0.25, 0.5 %FS optional</td>
+</tr>
+<tr>
+<th scope="row">Compensation temperature</th>
+<td>-10 ~ 70 degC</td>
+</tr>
+<tr>
+<th scope="row">Working temperature</th>
+<td>-20 ~ 85 degC</td>
+</tr>
+<tr>
+<th scope="row">Process connection</th>
+<td>C1 M20x1.5 / C2 G1/2 / C3 NPT1/2</td>
+</tr>
+<tr>
+<th scope="row">Protection class</th>
+<td>IP65</td>
+</tr>
+<tr>
+<th scope="row">Wetted material</th>
+<td>304 SS thread, 316L SS sensor</td>
+</tr>
+<tr>
+<th scope="row">Long-term stability</th>
+<td>+/-0.2 %FS/year</td>
+</tr>
+<tr>
+<th scope="row">Overload capacity</th>
+<td>150 %FS</td>
+</tr>
+</tbody>
+</table>
 <h2>Frequently Asked Questions</h2>
-<h3>What range should I choose if the working pressure fluctuates widely?</h3><p>Size the range on the highest repeatable peak, then confirm that the normal operating point still falls within the middle third of the span. If both conditions cannot be met, a transmitter with a wider turndown or a higher overpressure rating is the better answer than a compromise on either end.</p>
-<h3>Is a higher accuracy class always worth the extra cost?</h3><p>Only where the measured pressure is used for control or billing. For indication and alarm duty, long-term stability usually matters more than the accuracy figure printed on the certificate.</p>
-<h3>Should I specify the process connection before or after the diaphragm material?</h3><p>Material first. The connection can often be adapted with a fitting, but a diaphragm that is chemically wrong cannot be corrected without replacing the instrument.</p>
-<h2>Related Products</h2><ul class="xp-related">
+<h3>Should I size the transmitter on working pressure or on the relief valve setting?</h3>
+<p>On the highest repeatable peak, which is usually above working pressure and below the relief setting. Sizing on the relief valve leaves a range so wide that normal changes disappear; sizing on working pressure leaves no margin for the transient that arrives every time a valve closes.</p>
+<h3>Does a snubber reduce the accuracy of the transmitter?</h3>
+<p>No. It reduces the response speed. Accuracy at a steady pressure is unchanged, and the damping is often what makes a pulsating reading usable. The cost is lag, which only matters on fast control loops.</p>
+<h3>Why did my transmitter read zero correctly but the span shift?</h3>
+<p>It usually did not shift the span. A permanent zero offset with a correct span is the signature of an overpressure event that yielded the diaphragm. Re-zeroing it hides the damage and the next spike will do the same thing again.</p>
+<h3>Can an IP65 transmitter be used on a hydraulic power unit?</h3>
+<p>Only if the unit is dry, indoors and never washed down. On mobile plant, in a wash bay, or anywhere oil mist and water collect, IP68 is the practical minimum, and the cable gland is the part that fails first.</p>
+<h3>Does the transmitter need to be flameproof on a hydraulic system?</h3>
+<p>Only where the installation is classified as a hazardous area. Hydraulic oil itself is not the deciding factor; the surrounding atmosphere is. Where the area is classified, the certificate must match the zone, which is why the SHC20/21 carries Exd IIC T6.</p>
+<h2>Fault Finding in Hydraulic Service</h2>
+<table class="xp-spec">
+<caption>Fault finding, hydraulic service</caption>
+<tbody>
+<tr>
+<th scope="row">Reading lags the machine</th>
+<td>Blocked or undersized process port, or a restrictor that is too fine. Compare against a test gauge on the same port while cycling.</td>
+</tr>
+<tr>
+<th scope="row">Zero offset, span unchanged</th>
+<td>Diaphragm yielded by an overpressure event. Fit a snubber and size on the peak before fitting a replacement.</td>
+</tr>
+<tr>
+<th scope="row">Reading oscillates like electrical noise</th>
+<td>Water hammer or pump pulsation, not an electrical fault. Close the isolation valve; if the oscillation stops, the cause is in the piping.</td>
+</tr>
+<tr>
+<th scope="row">Recurring leak at the thread</th>
+<td>Sealant or torque not controlled. Specify one thread across the plant and put the torque value on the machine.</td>
+</tr>
+<tr>
+<th scope="row">Signal jumps when a solenoid fires</th>
+<td>Induced noise on the loop from a nearby valve coil. Check screen continuity and separate the signal cable from the coil feed.</td>
+</tr>
+</tbody>
+</table>
+<h2>Models for this service</h2>
+<ul class="xp-related">
 <li><a href="/product/shc20-21-explosion-proof-pressure-transmitter/">SHC20/21 Explosion-proof Pressure Transmitter</a> &mdash; The SHC20/21 explosion-proof pressure transmitter is designed for hazardous areas. The one-piece all-welded stainless steel body is certified as flameproof Exd IIC T6.</li>
 <li><a href="/product/shc10-general-purpose-pressure-transmitter/">SHC10 General Purpose Pressure Transmitter</a> &mdash; The SHC10 general purpose pressure transmitter uses a diffused silicon piezoresistive sensor inside a fully welded stainless steel body. The built-in circuit converts.</li>
 </ul>
-<p>For technical selection assistance, contact XASHC at <a href="mailto:shc-sensor@foxmail.com">shc-sensor@foxmail.com</a> or +86 155 2928 3736.</p></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>
+<p>For the wider installation context, see <a href="/articles/installing-pressure-transmitters-by-industry/">installing pressure transmitters by industry</a>. For technical selection assistance, contact XASHC at <a href="mailto:shc-sensor@foxmail.com">shc-sensor@foxmail.com</a> or +86 155 2928 3736.</p></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>

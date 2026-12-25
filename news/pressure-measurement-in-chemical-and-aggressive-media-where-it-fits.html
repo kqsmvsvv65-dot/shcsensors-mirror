@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pressure Measurement in Chemical and Aggressive Media: Where It Fits and What It Protects — XASHC</title><meta name="description" content="In Chemical and Aggressive Media, pressure measurement rarely exists for its own sake. It exists because some downstream decision, an alarm, a control loop or a"><link rel="canonical" href="https://shcsensors.com/articles/pressure-measurement-in-chemical-and-aggressive-media-where-it-fits/"><style>body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2933;line-height:1.65;background:#fff}
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pressure Measurement in Chemical and Aggressive Media: Where It Fits and What It Protects — XASHC</title><meta name="description" content="In a chemical plant, pressure measurement is not spread evenly across the process. It clusters at three kinds of position, and outside them it is often a habit "><link rel="canonical" href="https://shcsensors.com/articles/pressure-measurement-in-chemical-and-aggressive-media-where-it-fits/"><style>body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2933;line-height:1.65;background:#fff}
 .wrap{max-width:900px;margin:0 auto;padding:0 20px}
 header{border-bottom:1px solid #e3e7ec;padding:18px 0;margin-bottom:8px}
 header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
@@ -20,64 +20,93 @@ footer{margin-top:56px;border-top:1px solid #e3e7ec;padding:24px 0 40px;font-siz
 .faq dt{font-weight:600;font-size:15px;margin:16px 0 6px;color:#0f1c2b}
 .faq dd{margin:0;font-size:14.5px;color:#3d4a58}
 a{color:#0b5cad}
-</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-24.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / Pressure Measurement in Chemical and Aggressive Media: Where It Fits and What It Protects</p><h1>Pressure Measurement in Chemical and Aggressive Media: Where It Fits and What It Protects</h1><p class="meta">Published 2026-12-21</p><article><p class="xp-lead">In Chemical and Aggressive Media, pressure measurement rarely exists for its own sake. It exists because some downstream decision, an alarm, a control loop or a protection interlock, depends on it being right.</p>
-<h2>Process Conditions in Chemical and Aggressive Media</h2>
-<p>Aggressive media attack the wetted parts long before they affect the electronics, so material selection dominates service life. Many chemical processes run at elevated temperature where corrosion rates rise sharply with every additional ten degrees.</p>
-<p>Chloride stress corrosion cracking in stainless wetted parts is a hidden failure that appears as a sudden leak. Crystallising media block the process port and freeze the reading at its last value.</p>
-<h2>What the Measurement Is Actually Protecting</h2>
-<p>Every pressure point in a plant answers a question. It may be protecting a vessel from overpressure, holding a process within a recipe window, or confirming that a pump is developing the head it should.</p>
-<p>Naming that question explicitly changes the specification. A protection function demands different reliability and proof-testing than a trend indication used for optimisation.</p>
-<p>If the process is likely to change within a few years, a slightly wider range costs little now and avoids a replacement later.</p>
-<h2>Measurement Points That Carry the Most Risk</h2>
-<p>The points that matter most are usually those where a wrong reading is plausible rather than obviously broken. A reading stuck at its last value looks normal on a trend screen and is far more dangerous than a reading that fails to zero.</p>
-<p>Blocked impulse lines, closed isolation valves left closed after maintenance and frozen reference legs all produce plausible but wrong values.</p>
-<p>Documenting the as-found condition at commissioning is the single most useful habit for later fault diagnosis.</p>
-<h2>What Fails in Practice</h2>
-<p>A diaphragm that is chemically correct at ambient temperature can fail quickly at process temperature. Chloride stress corrosion cracking in stainless wetted parts is a hidden failure that appears as a sudden leak. Crystallising media block the process port and freeze the reading at its last value.</p>
-<p>Select an anticorrosion level transmitter with a PTFE or equivalent faced diaphragm for strong acids and oxidisers. Verify material compatibility at the actual operating temperature, not at ambient. Provide a flush connection or a diaphragm seal where the medium can crystallise or polymerise.</p>
-<h2>Consequences of a Wrong Reading</h2>
-<p>The cost of an incorrect pressure measurement depends on what it feeds. A control loop absorbs a small error; a trip or a relief decision does not.</p>
-<p>Where the measurement feeds a safety function, the instrument and its installation become part of the safety case and must be treated as such in maintenance planning.</p>
-<p>The cost of getting this wrong is rarely the instrument itself; it is the production time lost while the correct one is sourced.</p>
-<h2>Integrating With the Control System</h2>
-<p>The signal type, the scaling and the fault behaviour all need to be agreed with the control system designer before the instrument is ordered.</p>
-<p>A transmitter that drives its output low on failure and one that drives it high are not interchangeable, even when their measuring specifications are identical.</p>
-<p>This is worth verifying against the actual installation drawing before ordering, because the drawing usually contains conditions the specification sheet does not.</p>
-<h2>Retrofit and Life Extension</h2>
-<p>Most installations are retrofits. The existing tapping point, the existing cable route and the existing panel input constrain the choice more than the datasheet does.</p>
-<p>Matching the new instrument to those constraints usually delivers more value than a marginal improvement in accuracy class.</p>
-<p>Where two departments share the same measurement, agreeing who owns the calibration record avoids disputes later.</p>
-<h2>Specifications of the Instrument Discussed</h2>
-<table class="xp-spec"><caption>Key specifications, HC-303 Anti-corrosion Level Transmitter</caption><tbody><tr><th scope="row">Measuring range</th><td>0 ~ 1 m ... 10 m H2O</td></tr><tr><th scope="row">Pressure type</th><td>Gauge</td></tr><tr><th scope="row">Supply voltage</th><td>24 VDC, 12 VDC</td></tr><tr><th scope="row">Output signal</th><td>4-20 mA, 1-5 V, 0-5 V, 0-10 V</td></tr><tr><th scope="row">Accuracy</th><td>0.5 %FS</td></tr><tr><th scope="row">Compensation temperature</th><td>0 ~ 70 degC</td></tr><tr><th scope="row">Protection class</th><td>IP68</td></tr><tr><th scope="row">Wetted material</th><td>PTFE probe, ceramic sensor diaphragm</td></tr><tr><th scope="row">Long-term stability</th><td>+/-0.2 %FS/year</td></tr><tr><th scope="row">Overload capacity</th><td>150 %FS</td></tr></tbody></table>
-<p>The alternative considered here is the SHC16 Flush Diaphragm Pressure Transmitter, which is often specified alongside the HC-303 Anti-corrosion Level Transmitter where the duty spans two different protection concepts or two different pressure ranges.</p>
-<table class="xp-spec"><caption>Key specifications, SHC16 Flush Diaphragm Pressure Transmitter</caption><tbody><tr><th scope="row">Measuring range</th><td>-100 kPa ... 0~20 kPa ... 20 MPa</td></tr><tr><th scope="row">Pressure type</th><td>Gauge, absolute, sealed gauge</td></tr><tr><th scope="row">Supply voltage</th><td>24 VDC, 12 VDC</td></tr><tr><th scope="row">Output signal</th><td>4-20 mA, 1-5 V, 0-5 V, 0-10 V</td></tr><tr><th scope="row">Accuracy</th><td>0.1, 0.25, 0.5 %FS optional</td></tr><tr><th scope="row">Compensation temperature</th><td>-10 ~ 70 degC</td></tr><tr><th scope="row">Working temperature</th><td>-20 ~ 85 degC (standard); 0 ~ 150 degC or 0 ~ 300 degC (high temperature)</td></tr><tr><th scope="row">Process connection</th><td>C1 M20x1.5 / C2 G1/2 / C3 2 inch clamp / C4 2.5 inch clamp</td></tr><tr><th scope="row">Protection class</th><td>IP65</td></tr><tr><th scope="row">Wetted material</th><td>304 SS thread and clamp, 316L SS diaphragm</td></tr><tr><th scope="row">Long-term stability</th><td>+/-0.2 %FS/year</td></tr><tr><th scope="row">Overload capacity</th><td>150 %FS</td></tr></tbody></table>
-<h2>Where This Measurement Is Used</h2>
-<p>Typical installation points include reactor pressure, acid dosing lines, solvent recovery, effluent neutralisation. The same instrument type is usually specified across all of them within one plant, which keeps spares and calibration procedures consistent.</p>
-<h2>Selection Criteria at a Glance</h2>
-<table class="xp-spec"><caption>Decision points for HC-303 Anti-corrosion Level Transmitter</caption><tbody><tr><th scope="row">Process risk</th><td>A diaphragm that is chemically correct at ambient temperature can fail quickly at process temperature.</td></tr><tr><th scope="row">Mitigation</th><td>Select an anticorrosion level transmitter with a PTFE or equivalent faced diaphragm for strong acids and oxidisers.</td></tr><tr><th scope="row">Recommended range</th><td>Working pressure in the middle third of span, with 1.5x headroom on the highest repeatable peak</td></tr><tr><th scope="row">Wetted parts</th><td>PTFE probe, ceramic sensor diaphragm</td></tr><tr><th scope="row">Electrical protection</th><td>IP68</td></tr></tbody></table>
-<h2>Frequently Asked Questions</h2>
-<h3>How do I know which pressure points are safety-critical?</h3><p>Look at what the signal drives. If it can initiate a trip, open a relief path or block a start sequence, treat it as safety-related and apply the corresponding proof-test regime.</p>
-<h3>Can a failed transmitter be detected automatically?</h3><p>Partially. A 4-20 mA loop can be configured to drive outside the normal band on failure, which most control systems can detect. A blocked impulse line, however, produces a valid signal and is not detectable without a second reference.</p>
-<h3>Is it worth upgrading an existing transmitter for better accuracy?</h3><p>Only if the accuracy actually limits the process decision. In many retrofits, improving the impulse line has a larger effect than changing the instrument.</p>
-<h2>Related Products</h2><ul class="xp-related">
-<li><a href="/product/hc-303-anticorrosion-level-transmitter/">HC-303 Anti-corrosion Level Transmitter</a> &mdash; The HC-303 anti-corrosion level transmitter pairs a ceramic capacitive sensor with a PTFE probe, so every surface in contact with the liquid is chemically inert. It is.</li>
-<li><a href="/product/shc16-flush-diaphragm-pressure-transmitter/">SHC16 Flush Diaphragm Pressure Transmitter</a> &mdash; The SHC16 flush diaphragm pressure transmitter measures pressure directly through a flush-mounted diaphragm. Silicone or vegetable oil transfers the pressure to a.</li>
-</ul>
-<p>For technical selection assistance, contact XASHC at <a href="mailto:shc-sensor@foxmail.com">shc-sensor@foxmail.com</a> or +86 155 2928 3736.</p>
-<h2>Fault finding quick reference</h2>
+</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-25.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / Pressure Measurement in Chemical and Aggressive Media: Where It Fits and What It Protects</p><h1>Pressure Measurement in Chemical and Aggressive Media: Where It Fits and What It Protects</h1><p class="meta">Published 2026-12-21</p><article><p class="xp-lead">In a chemical plant, pressure measurement is not spread evenly across the process. It clusters at three kinds of position, and outside them it is often a habit rather than a decision. Knowing which positions earn a pressure point — and which are better served by a level, a differential or a weighing — is what determines whether a plant ends up with forty instruments that matter or eighty that mostly generate work orders.</p>
+
+<h2>Where Pressure Is the Right Measurement</h2>
+<p>A pressure point is justified when the pressure itself is the controlled or protected variable: a vessel that must not exceed its design pressure, a pump that must not run dry, a column whose separation depends on the pressure at a specific tray. In those cases nothing else measures the same thing.</p>
+<p>It is not justified when pressure is being used as a proxy for something else — level in a tank, inventory in a reactor, flow in a line. Those proxies work until the density or the temperature changes, and then they are wrong in a way that looks like a sensor fault.</p>
+
+<h2>The Three Positions That Decide Everything</h2>
 <table>
-<thead><tr><th>Symptom</th><th>Most likely cause</th><th>First check</th></tr></thead>
+<caption>Where pressure points cluster, and why</caption>
 <tbody>
-<tr><td>Zero drifts but span is correct</td><td>Fill fluid partly vaporised or diaphragm stressed</td><td>Check diaphragm temperature against the fill-fluid limit</td></tr>
-<tr><td>Reading spikes when a pump starts</td><td>Air in the impulse line, or a loose cable entry</td><td>Bleed the lines, check the connector and strain relief</td></tr>
-<tr><td>Reading reads low and moves slowly</td><td>Impulse line partly blocked by process deposit</td><td>Open the root valve, purge the tapping, check the slope</td></tr>
-<tr><td>Differential zero shifts after a steam shutdown</td><td>Condensate levels unequal in the two legs</td><td>Refill both legs, verify pots are at the same height</td></tr>
-<tr><td>Output pinned at 3.6 mA or 21 mA</td><td>Loop supply, wiring or a saturated range</td><td>Measure loop voltage at the transmitter terminals</td></tr>
+<tr><th scope="row">Vessel and reactor headspace</th><td>The pressure is the process variable: reaction rate, boiling point, blanket integrity, relief sizing. Gauge pressure, usually with a diaphragm seal on aggressive vapour.</td></tr>
+<tr><th scope="row">Column, separator and filter</th><td>The interesting quantity is the difference between two points. Differential, not two gauges subtracted in the control system.</td></tr>
+<tr><th scope="row">Pump suction and discharge</th><td>The pressure protects the pump. A low suction reading prevents cavitation; a high discharge reading detects a blocked line or a closed valve.</td></tr>
 </tbody>
 </table>
-<h2>Models used in this application</h2>
+<p>Everything else in the plant is a variation on one of these three, and treating a fourth category as if it were one of them is where most misapplied instruments come from.</p>
+
+<h2>Reactor and Vessel Headspace</h2>
+<p>The headspace measurement is a gauge pressure against the vessel's own atmosphere, and it is almost always paired with a relief device and an interlock. Three details decide whether it works:</p>
 <ul>
-<li><a href="/product/shc30-industrial-pressure-transmitter/">SHC30 Industrial Pressure Transmitter</a></li>
-<li><a href="/product/shc16-flush-diaphragm-pressure-transmitter/">SHC16 Flush Diaphragm Pressure Transmitter</a></li>
-<li><a href="/product/shc1151-3051-capacitance-smart-transmitter/">SHC1151/3051 Capacitance Smart Transmitter</a></li>
-</ul></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>
+<li>The diaphragm has to tolerate the vapour, which is often the more aggressive phase, not the liquid.</li>
+<li>Crystallising or polymerising media will block a recessed port; a flush face or a purged connection is mandatory, not optional.</li>
+<li>The tapping has to be above the maximum liquid level, or the instrument reads hydrostatic head plus pressure and the two cannot be separated.</li>
+</ul>
+<p>Where the vapour is condensable, a small condensing leg is deliberate: it keeps the diaphragm at the condensing temperature instead of at the reactor temperature.</p>
+
+<h2>Column and Separator: Differential, Not Gauge</h2>
+<p>A distillation column's pressure drop across a section tells you about flooding; the pressure at one point tells you almost nothing on its own. The same is true of a separator, a filter and a demister.</p>
+<p>Two separate gauges subtracted in the control system seem equivalent and are not. Each carries its own reference error, and at a differential of a few kilopascals against a static pressure of megapascals, the errors are larger than the signal. A differential transmitter with a common static rating solves this by construction.</p>
+
+<h2>Pump Discharge: the Point That Protects the Pump</h2>
+<p>The discharge gauge is there to detect a closed valve, a blocked line or a worn impeller. Its accuracy requirement is modest; its reliability requirement is not, because a failed instrument that reads normal is worse than no instrument at all.</p>
+<p>Two design points follow. The instrument should be on a tapping that does not see the pump's own pressure pulsation directly, and it should have a local indication so that an operator can confirm the reading without the control system.</p>
+
+<h2>Transfer Lines: Where Pressure Says Little</h2>
+<p>On a transfer line between two vessels at similar pressure, a pressure point mostly measures the elevation difference and the friction loss. Neither is usually the variable anyone cares about.</p>
+<p>Where the question is "is the line flowing", a flow measurement or a differential across an orifice answers it directly. Where the question is "is the line blocked", a differential across a strainer or a rise in pump discharge pressure answers it. A single gauge on the line answers neither.</p>
+
+<h2>Storage and Unloading: Level by Hydrostatic Pressure</h2>
+<p>A tank level can be inferred from the hydrostatic head at the bottom, and in a chemical plant this is one of the few legitimate proxy uses of a pressure instrument — with one condition: the density must be known and stable.</p>
+<p>Where density varies with temperature, concentration or batch, the hydrostatic reading is a level multiplied by an unknown. The honest solutions are a differential with a reference leg, a radar or ultrasonic device, or a weighing system on the vessel. A gauge pressure with an assumed density is the option that fails quietly.</p>
+
+<h2>Utilities: Steam, Cooling Water, Nitrogen Blanket</h2>
+<p>Utility points are numerous, cheap and individually unimportant, which is exactly why they consume maintenance hours out of proportion to their value. The useful discipline is to standardise them: one range, one model, one connection, and a replacement that needs no thought.</p>
+<p>The nitrogen blanket is the exception. Its pressure is a safety function on many vessels, and it deserves the same treatment as a process point rather than a utility one.</p>
+
+<h2>Media That Rule Out a Diaphragm Altogether</h2>
+<p>Some media make a pressure point a liability regardless of material choice: monomer that polymerises in a dead volume, slurry that settles in any horizontal run, melt that solidifies below 60 degC, and anything containing suspended catalyst that abrades a thin face.</p>
+<p>In those cases the correct answer is often to measure something else — a differential across the vessel, a radar level, a load cell on the support — rather than to specify a more exotic diaphragm. The instrument is not the problem; the measurement principle is.</p>
+
+<h2>Specifications: SHC16 and SHC20/21</h2>
+<table class="xp-spec">
+<caption>Key specifications, SHC16 Flush Diaphragm Pressure Transmitter</caption>
+<tbody>
+<tr><th scope="row">Diaphragm</th><td>316L flush, hastelloy and ceramic facings available for aggressive or abrasive media</td></tr>
+<tr><th scope="row">Connection</th><td>Clamp or welded flush connection; no recessed cavity at the process boundary</td></tr>
+<tr><th scope="row">Measuring range</th><td>-100 kPa … 0~20 kPa … 20 MPa</td></tr>
+<tr><th scope="row">Working temperature</th><td>0~150 degC standard; 0~300 degC and remote-seal variants</td></tr>
+</tbody>
+</table>
+<p>Vessel headspace in a classified area is the explosion-proof <a href="/product/shc20-21-explosion-proof-pressure-transmitter/">SHC20/21</a>, with the certificate scope confirmed for the zone rather than assumed. Column and filter differentials belong to the <a href="/product/shc1151-3051-capacitance-smart-transmitter/">SHC1151/3051</a>, whose static rating is the reason it is there.</p>
+
+<h2>Frequently Asked Questions</h2>
+<h3>Can I use one gauge pressure to infer tank level?</h3>
+<p>Only where the density is known and stable. With a varying concentration or temperature the reading is level multiplied by an unknown, and the error looks like instrument drift.</p>
+<h3>Why not two gauges instead of a differential transmitter?</h3>
+<p>Because each gauge carries its own reference error. At a small differential against a high static pressure, the two errors exceed the signal.</p>
+<h3>Where should the headspace tapping be?</h3>
+<p>Above the maximum liquid level, always. Below it, the instrument reads hydrostatic head plus pressure and the two cannot be separated afterwards.</p>
+<h3>Is a flush diaphragm worth the cost on a clean medium?</h3>
+<p>Not always. It is worth it where the medium can crystallise, polymerise or settle — which in chemical service is more often than the data sheet implies.</p>
+
+<h2>Fault Finding When the Point Is Wrong</h2>
+<table>
+<caption>The reading is fine; the measurement position is not</caption>
+<tbody>
+<tr><th scope="row">Level reading drifts with batch, not with time</th><td>Density varies; pressure used as a level proxy</td><td>Use a differential with a reference leg, radar, or weighing</td></tr>
+<tr><th scope="row">Headspace reading equals liquid head plus pressure</th><td>Tapping below the maximum level</td><td>Relocate above the high-level mark; do not compensate numerically</td></tr>
+<tr><th scope="row">Differential computed from two gauges is noisy</th><td>Reference errors larger than the signal</td><td>Replace with a differential transmitter</td></tr>
+<tr><th scope="row">Line gauge reads the same at all flows</th><td>Pressure is not the flow variable at that point</td><td>Measure flow, or differential across a restriction</td></tr>
+<tr><th scope="row">Port blocks within days of cleaning</th><td>Medium crystallises or polymerises in the cavity</td><td>Flush face or purged connection; consider another principle</td></tr>
+</tbody>
+</table>
+
+<h2>Models for this service</h2>
+<ul>
+<li><a href="/product/shc16-flush-diaphragm-pressure-transmitter/">SHC16 Flush Diaphragm Pressure Transmitter</a> — vessel headspace and lines where the medium can block a recessed port.</li>
+<li><a href="/product/shc20-21-explosion-proof-pressure-transmitter/">SHC20/21 Explosion-proof Pressure Transmitter</a> — classified areas, with certified construction for the zone.</li>
+</ul>
+<p>Where a pressure point is the wrong instrument altogether is set out in <a href="/articles/pressure-measurement-in-chemical-and-aggressive-media-where-it-fits-2/">the alternative-measurement view of the same process</a>, and the material reasoning in <a href="/articles/wetted-material-and-diaphragm-selection-for-chemical-and-aggressive/">wetted material and diaphragm selection for chemical service</a>. The differential side of columns and filters is covered in <a href="/articles/gauge-absolute-or-differential-choosing-the-reference-for-hvac-and/">gauge, absolute or differential</a>. Full range under <a href="/product-category/pressure-measurement/">pressure measurement</a>. Send the P&amp;ID and media list to <a href="mailto:shc-sensor@foxmail.com">shc-sensor@foxmail.com</a> for a point-by-point review.</p></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>

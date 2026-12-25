@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Diagnosing Transmitter Faults in Pharmaceutical and Bioprocess Service: Zero Drift, Spikes and Blocked Ports — XASHC</title><meta name="description" content="A wrong reading in Pharmaceutical and Bioprocess Service has three possible owners: the process, the installation and the instrument. The diagnostic order matte"><link rel="canonical" href="https://shcsensors.com/articles/diagnosing-transmitter-faults-in-pharmaceutical-and-bioprocess/"><style>body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2933;line-height:1.65;background:#fff}
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Diagnosing Transmitter Faults in Pharmaceutical and Bioprocess Service: Zero Drift, Spikes and Blocked Ports — XASHC</title><meta name="description" content="In a bioprocess plant a transmitter is judged twice: once by whether the reading is right, and once by whether the evidence says it was right during the batch. "><link rel="canonical" href="https://shcsensors.com/articles/diagnosing-transmitter-faults-in-pharmaceutical-and-bioprocess/"><style>body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2933;line-height:1.65;background:#fff}
 .wrap{max-width:900px;margin:0 auto;padding:0 20px}
 header{border-bottom:1px solid #e3e7ec;padding:18px 0;margin-bottom:8px}
 header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
@@ -20,47 +20,83 @@ footer{margin-top:56px;border-top:1px solid #e3e7ec;padding:24px 0 40px;font-siz
 .faq dt{font-weight:600;font-size:15px;margin:16px 0 6px;color:#0f1c2b}
 .faq dd{margin:0;font-size:14.5px;color:#3d4a58}
 a{color:#0b5cad}
-</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-24.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / Diagnosing Transmitter Faults in Pharmaceutical and Bioprocess Service: Zero Drift, Spikes and Blocked Ports</p><h1>Diagnosing Transmitter Faults in Pharmaceutical and Bioprocess Service: Zero Drift, Spikes and Blocked Ports</h1><p class="meta">Published 2026-12-23</p><article><p class="xp-lead">A wrong reading in Pharmaceutical and Bioprocess Service has three possible owners: the process, the installation and the instrument. The diagnostic order matters, because replacing a transmitter that was never at fault is the most expensive way to solve a piping problem.</p>
-<h2>Process Conditions in Pharmaceutical and Bioprocess Service</h2>
-<p>Clean-in-place and steam-in-place cycles expose the instrument to alternating hot caustic, acid and saturated steam within a single production day. The measurement point is part of a validated process, so any change to the instrument or its installation triggers a documented change control procedure.</p>
-<p>A crevice at the process connection harbours residue that survives cleaning, which becomes a contamination risk during the next batch. Repeated SIP cycles harden elastomer seals until they crack and leak into the electronics housing.</p>
-<h2>Separate the Process From the Instrument</h2>
-<p>Close the isolation valve and observe the reading. A transmitter that holds a stable value against a closed valve is electrically healthy, which moves the investigation to the impulse line and the process.</p>
-<p>If the reading continues to move with the valve closed, the problem is in the loop: wiring, supply, grounding or the instrument itself.</p>
-<p>The instrument is usually the cheapest part of the measurement; the piping, cabling and labour around it cost more.</p>
-<h2>Zero Drift and What It Usually Means</h2>
-<p>Slow zero drift is commonly a thermal or mechanical effect at the diaphragm rather than an electronics failure. Seal creep, overpressure history and temperature cycling all produce it.</p>
-<p>A zero that jumps rather than drifts points to a connection problem, moisture in the terminal compartment or a failing cable gland.</p>
-<p>Documenting the as-found condition at commissioning is the single most useful habit for later fault diagnosis.</p>
-<h2>What Fails in Practice</h2>
-<p>A crevice at the process connection harbours residue that survives cleaning, which becomes a contamination risk during the next batch. Repeated SIP cycles harden elastomer seals until they crack and leak into the electronics housing. Replacing an instrument without matching the original range and output invalidates the validation package and forces a requalification.</p>
-<p>Use a flush diaphragm with a hygienic clamped connection that presents no dead volume to the process. Specify seals rated for the actual SIP temperature and cycle count rather than for the process temperature alone. Keep range, output and connection identical to the validated specification when replacing a failed unit, and record the serial number.</p>
-<h2>Spikes, Noise and Intermittent Readings</h2>
-<p>Fast spikes that appear only when a pump or valve operates are process-generated. Spikes that appear when a nearby drive starts are electrical. The timing of the event usually identifies the source.</p>
-<p>Intermittent readings that clear without intervention are almost always connection-related: a loose terminal, a partially broken conductor or a damaged gland.</p>
-<p>Where two departments share the same measurement, agreeing who owns the calibration record avoids disputes later.</p>
-<h2>Blocked or Restricted Sensing Ports</h2>
-<p>A reading that becomes progressively slower to respond, while remaining plausible, is the signature of a partially blocked port. Sediment, scale and crystallised product all produce it.</p>
-<p>Confirm by isolating and venting the line. A port that clears with a flush was blocked; one that does not was not.</p>
-<p>If the process is likely to change within a few years, a slightly wider range costs little now and avoids a replacement later.</p>
-<h2>When Replacement Is the Right Answer</h2>
-<p>Replace when the transmitter fails a calibration check after the impulse line and wiring have been verified, or when the diaphragm shows visible deformation or corrosion.</p>
-<p>Document the failure mode. A repeated failure in the same location is a design signal, not bad luck.</p>
-<p>If the process is likely to change within a few years, a slightly wider range costs little now and avoids a replacement later.</p>
-<h2>Specifications of the Instrument Discussed</h2>
-<table class="xp-spec"><caption>Key specifications, HC-302 Lightning Protected Level Transmitter</caption><tbody><tr><th scope="row">Measuring range</th><td>0 ~ 0.5 m ... 200 m H2O</td></tr><tr><th scope="row">Pressure type</th><td>Gauge, absolute</td></tr><tr><th scope="row">Supply voltage</th><td>24 VDC, 12 VDC</td></tr><tr><th scope="row">Output signal</th><td>4-20 mA, 1-5 V, 0-5 V, 0-10 V</td></tr><tr><th scope="row">Accuracy</th><td>0.1, 0.25, 0.5 %FS optional</td></tr><tr><th scope="row">Compensation temperature</th><td>0 ~ 70 degC</td></tr><tr><th scope="row">Protection class</th><td>IP68</td></tr><tr><th scope="row">Long-term stability</th><td>+/-0.2 %FS/year</td></tr><tr><th scope="row">Overload capacity</th><td>150 %FS</td></tr></tbody></table>
-<p>The alternative considered here is the SHC30 Industrial Pressure Transmitter, which is often specified alongside the HC-302 Lightning Protected Level Transmitter where the duty spans two different protection concepts or two different pressure ranges.</p>
-<table class="xp-spec"><caption>Key specifications, SHC30 Industrial Pressure Transmitter</caption><tbody><tr><th scope="row">Measuring range</th><td>-100 kPa ... 0~1 kPa ... 100 MPa</td></tr><tr><th scope="row">Pressure type</th><td>Gauge, absolute, sealed gauge</td></tr><tr><th scope="row">Supply voltage</th><td>24 VDC, 12 VDC</td></tr><tr><th scope="row">Output signal</th><td>4-20 mA, 1-5 V, 0-5 V, 0-10 V</td></tr><tr><th scope="row">Accuracy</th><td>0.1, 0.25, 0.5 %FS optional</td></tr><tr><th scope="row">Compensation temperature</th><td>-10 ~ 70 degC</td></tr><tr><th scope="row">Working temperature</th><td>-20 ~ 85 degC</td></tr><tr><th scope="row">Process connection</th><td>C1 M20x1.5 / C2 G1/2 / C3 NPT1/2</td></tr><tr><th scope="row">Protection class</th><td>IP65</td></tr><tr><th scope="row">Housing material</th><td>Die-cast aluminium, low copper</td></tr><tr><th scope="row">Wetted material</th><td>304 SS thread, 316L SS sensor</td></tr><tr><th scope="row">Long-term stability</th><td>+/-0.2 %FS/year</td></tr></tbody></table>
-<h2>Where This Measurement Is Used</h2>
-<p>Typical installation points include fermenters and bioreactors, CIP and SIP circuits, purified water loops, filtration skids. The same instrument type is usually specified across all of them within one plant, which keeps spares and calibration procedures consistent.</p>
-<h2>Selection Criteria at a Glance</h2>
-<table class="xp-spec"><caption>Decision points for HC-302 Lightning Protected Level Transmitter</caption><tbody><tr><th scope="row">Process risk</th><td>A crevice at the process connection harbours residue that survives cleaning, which becomes a contamination risk during the next batch.</td></tr><tr><th scope="row">Mitigation</th><td>Use a flush diaphragm with a hygienic clamped connection that presents no dead volume to the process.</td></tr><tr><th scope="row">Recommended range</th><td>Working pressure in the middle third of span, with 1.5x headroom on the highest repeatable peak</td></tr><tr><th scope="row">Wetted parts</th><td>Stainless steel wetted parts; confirm against medium</td></tr><tr><th scope="row">Electrical protection</th><td>IP68</td></tr></tbody></table>
-<h2>Frequently Asked Questions</h2>
-<h3>The reading is stable but wrong. Is the transmitter faulty?</h3><p>Not necessarily. A stable but offset reading is more often a calibration or installation issue than an electronic failure. Verify against a known pressure before replacing anything.</p>
-<h3>Why does the reading spike when a pump starts?</h3><p>Pump start-up produces a pressure transient that the transmitter is correctly measuring. A snubber or a restrictor at the process port, or a slightly wider range, usually resolves it.</p>
-<h3>How often should the transmitter be recalibrated?</h3><p>Base the interval on observed drift in your own plant rather than a fixed calendar period. Start at twelve months, then extend or shorten it according to the recorded results.</p>
-<h2>Related Products</h2><ul class="xp-related">
-<li><a href="/product/hc-302-lightning-protected-level-transmitter/">HC-302 Lightning Protected Level Transmitter</a> &mdash; The HC-302 submersible level transmitter adds three-stage lightning protection to the standard drop-in design, so it survives the induced surges common on outdoor well,.</li>
-<li><a href="/product/shc30-industrial-pressure-transmitter/">SHC30 Industrial Pressure Transmitter</a> &mdash; The SHC30 industrial pressure transmitter uses a high-performance, high-stability pressure sensor as its measuring element, temperature compensated across a wide range..</li>
+</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-25.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / Diagnosing Transmitter Faults in Pharmaceutical and Bioprocess Service: Zero Drift, Spikes and Blocked Ports</p><h1>Diagnosing Transmitter Faults in Pharmaceutical and Bioprocess Service: Zero Drift, Spikes and Blocked Ports</h1><p class="meta">Published 2026-12-23</p><article><p class="xp-lead">In a bioprocess plant a transmitter is judged twice: once by whether the reading is right, and once by whether the evidence says it was right during the batch. A drift that would be a nuisance in a water plant is a deviation here, and the investigation asks for records rather than for a plausible explanation.</p>
+
+<h2>A Sterile Process Punishes Different Faults</h2>
+<p>Four conditions define the environment, and they push the failure modes away from the ones seen in ordinary chemical service:</p>
+<ul>
+<li><strong>Repeated steam sterilisation.</strong> The diaphragm and the seal see 121 to 134 degC at pressure, then cool, on a schedule.</li>
+<li><strong>Cleaning in place.</strong> Hot caustic and acid circulate through the same connection, at temperatures that exceed normal process conditions.</li>
+<li><strong>No crevice allowed.</strong> Any geometry that traps residue is a contamination risk, not only a measurement error.</li>
+<li><strong>Documented state.</strong> The instrument must be shown to have been in calibration and clean at the time of the batch.</li>
 </ul>
-<p>For technical selection assistance, contact XASHC at <a href="mailto:shc-sensor@foxmail.com">shc-sensor@foxmail.com</a> or +86 155 2928 3736.</p></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>
+<p>The consequence is that a fault which is only an accuracy problem elsewhere becomes a quality event here, and the diagnostic record has to be good enough to distinguish the two.</p>
+
+<h2>Drift After Steam-in-Place</h2>
+<p>A SIP cycle takes the diaphragm to sterilisation temperature and back. If the zero moves after the cycle and returns over the next few hours, the cause is thermal, not electronic: unequal expansion between the diaphragm, the fill fluid and the housing, and in a differential instrument, unequal leg temperatures during the cycle.</p>
+<p>If the zero moves and does not return, one of two things has happened. The fill fluid has exceeded its limit and changed volume permanently, or the diaphragm has taken a set because the differential pressure across it during the cycle was larger than expected — typically when one leg is vented and the other is still under steam pressure.</p>
+<p>The practical check is a comparison of the as-found zero before the cycle and the zero 24 hours after, at the same process temperature. A difference that persists at constant temperature is an instrument issue; a difference that disappears is a thermal effect to be handled by waiting, not by adjusting.</p>
+
+<h2>Residue, Crevices and the Reading That Will Not Clean</h2>
+<p>A transmitter that reads correctly after cleaning and drifts during the batch is usually not failing — it is holding residue in a place the cleaning fluid does not reach. A threaded connection with a gasket face, a recessed diaphragm, or a port with a step all create a volume where product sits.</p>
+<p>The geometry that avoids it: a flush diaphragm with a hygienic clamp connection, a weld with no step at the bore, and a mounting that drains. Where the connection cannot be changed, the residue accumulates in the same place every time and the drift has a consistent magnitude and direction, which is itself diagnostic.</p>
+
+<h2>Zero Shift After a CIP Cycle</h2>
+<p>Caustic at 80 degC followed by acid at a similar temperature stresses the seal far more than the process does. Two outcomes are common: the seal swells and then relaxes, producing a small zero shift that settles within a shift; or the seal takes a permanent compression set and the shift becomes stable.</p>
+<p>The first is normal and should be documented as expected behaviour rather than investigated as a fault. The second needs a seal material review against the actual cleaning chemistry — EPDM against caustic, and the correct grade against the acid — and it is worth checking whether the cleaning temperature has increased since the instrument was specified.</p>
+
+<h2>When the Fault Is the Fill Fluid</h2>
+<p>An oil-filled transmitter puts a fill fluid behind the diaphragm. In a bioprocess plant that fluid is a contamination risk if the diaphragm is breached, and a temperature risk if the fluid is taken above its limit during SIP.</p>
+<p>Two symptoms point at the fill fluid rather than the sensor: a response that becomes sluggish after a sterilisation cycle, and a reading that is low at the top of the range while correct at the bottom. Both indicate that part of the applied pressure is being absorbed by a changed fluid volume rather than deflecting the diaphragm.</p>
+<p>Where the process cannot tolerate an oil fill at all, the specification has to avoid it from the start. That is a material decision, not a maintenance one.</p>
+
+<h2>Calibration in a Validated Environment</h2>
+<p>Calibration here is a documented activity with a before and after: the as-found result, the adjustment if any, and the as-left result, each with the reference instrument identified and its own traceability recorded.</p>
+<p>The part that gets skipped is the as-found record. Without it, a drift cannot be shown to have started at a particular batch, and the investigation defaults to "no evidence of impact" — which is a weaker position than it needs to be.</p>
+<p>Where the instrument cannot be removed without breaking sterility, a verification against a calibrated reference at the process connection, at two points, is the practical compromise, and it must be defined in the validation documentation before it is needed.</p>
+
+<h2>What the Batch Record Must Show</h2>
+<p>For each critical measurement: instrument identifier and range, the last calibration date with its as-left result, the verification date if a between-calibration check is used, the cleaning status, and any deviation recorded during the batch with its disposition.</p>
+<p>Two of those entries are commonly missing and commonly asked for: the range actually configured (not the range on the data sheet) and the verification date. Both are recoverable if the loop sheet is maintained, and neither is recoverable afterwards if it is not.</p>
+
+<h2>Specifications: SHC16</h2>
+<table class="xp-spec">
+<caption>Key specifications, SHC16 Flush Diaphragm Pressure Transmitter</caption>
+<tbody>
+<tr><th scope="row">Diaphragm</th><td>316L flush with hygienic clamp connection; no crevice at the process boundary</td></tr>
+<tr><th scope="row">Working temperature</th><td>0~150 degC standard, 0~300 degC variant for continuous hot duty</td></tr>
+<tr><th scope="row">Measuring range</th><td>-100 kPa … 0~20 kPa … 20 MPa</td></tr>
+<tr><th scope="row">Surface</th><td>Flush face at the bore, cleanable in place; no recessed cavity</td></tr>
+<tr><th scope="row">Output</th><td>4-20 mA, 1-5 V, 0-5 V, 0-10 V</td></tr>
+</tbody>
+</table>
+<p>Utility points outside the sterile boundary — plant steam, chilled water, compressed air — are usually the general-duty <a href="/product/shc30-industrial-pressure-transmitter/">SHC30</a>, where the hygiene requirement does not apply and the cost difference is real.</p>
+
+<h2>Frequently Asked Questions</h2>
+<h3>The zero moves after every SIP cycle. Is the instrument failing?</h3>
+<p>Only if it fails to return. A shift that recovers within a shift at constant temperature is thermal expansion and is expected. A shift that persists at constant temperature indicates a fill-fluid change or a diaphragm set.</p>
+<h3>Can I calibrate a transmitter without removing it from a sterile line?</h3>
+<p>A two-point verification against a calibrated reference at the process connection is the usual compromise, and it has to be defined in the validation documentation in advance. It verifies rather than calibrates, and the distinction matters in a deviation investigation.</p>
+<h3>Why does the reading drift during the batch but not after cleaning?</h3>
+<p>Residue held in a crevice that the cleaning fluid does not reach. The drift magnitude and direction repeat, which is the signature. The fix is geometry — flush face, clamp connection, no step at the bore.</p>
+<h3>Is a hygienic clamp connection enough on its own?</h3>
+<p>No. The clamp removes the crevice at the joint, but a recessed diaphragm behind it still traps product. The face has to be flush with the bore, not merely connected by a clamp.</p>
+
+<h2>Fault Finding in a Bioprocess Plant</h2>
+<table>
+<caption>Symptom to cause in pharmaceutical and bioprocess service</caption>
+<tbody>
+<tr><th scope="row">Zero shifts after SIP and returns within hours</th><td>Thermal expansion of diaphragm and fill fluid</td><td>Compare as-found and 24-hour zero at constant process temperature</td></tr>
+<tr><th scope="row">Zero shifts after SIP and stays</th><td>Fill fluid changed volume, or diaphragm took a set</td><td>Step response test; review the differential pressure during the cycle</td></tr>
+<tr><th scope="row">Drift during batch, correct after cleaning</th><td>Residue in a crevice or a recessed face</td><td>Inspect the face and the bore step; confirm flush geometry</td></tr>
+<tr><th scope="row">Sluggish response after sterilisation</th><td>Fill fluid at or beyond its temperature limit</td><td>Step response; check the SIP temperature against the fill-fluid rating</td></tr>
+<tr><th scope="row">Small stable offset after a CIP cycle</th><td>Seal compression set from hot caustic and acid</td><td>Review seal material against the cleaning chemistry and temperature</td></tr>
+</tbody>
+</table>
+
+<h2>Models for this service</h2>
+<ul>
+<li><a href="/product/shc16-flush-diaphragm-pressure-transmitter/">SHC16 Flush Diaphragm Pressure Transmitter</a> — hygienic clamp connection, flush 316L face, 150 or 300 degC variants for SIP duty.</li>
+<li><a href="/product/shc30-industrial-pressure-transmitter/">SHC30 Industrial Pressure Transmitter</a> — utility and SIP-supply points outside the sterile boundary.</li>
+</ul>
+<p>How the same instrument is installed in a hygienic plant is in <a href="/articles/pressure-measurement-in-hygienic-processing-where-it-fits-and-what/">pressure measurement in hygienic processing</a>, and the material reasoning behind the diaphragm and seal choice in <a href="/articles/wetted-material-and-diaphragm-selection-for-chemical-and-aggressive/">wetted material and diaphragm selection</a>. The same diagnostic discipline in a steam plant is in <a href="/articles/diagnosing-transmitter-faults-in-steam-and-high-temperature-service/">diagnosing transmitter faults in steam service</a>. Full range under <a href="/product-category/pressure-measurement/">pressure measurement</a>. Send the SIP and CIP conditions, connection standard and range to <a href="mailto:shc-sensor@foxmail.com">shc-sensor@foxmail.com</a>.</p></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>

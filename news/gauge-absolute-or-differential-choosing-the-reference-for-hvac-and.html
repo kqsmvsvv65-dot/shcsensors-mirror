@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gauge, Absolute or Differential: Choosing the Reference for HVAC and Chilled Water Systems — XASHC</title><meta name="description" content="The reference against which a pressure is measured decides what the reading means. In HVAC and Chilled Water Systems, choosing the wrong reference produces an i"><link rel="canonical" href="https://shcsensors.com/articles/gauge-absolute-or-differential-choosing-the-reference-for-hvac-and/"><style>body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2933;line-height:1.65;background:#fff}
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gauge, Absolute or Differential: Choosing the Reference for HVAC and Chilled Water Systems — XASHC</title><meta name="description" content="In a building services plant almost everything worth measuring is a difference: across a filter, across a coil, across a fan, between a clean room and a corrido"><link rel="canonical" href="https://shcsensors.com/articles/gauge-absolute-or-differential-choosing-the-reference-for-hvac-and/"><style>body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2933;line-height:1.65;background:#fff}
 .wrap{max-width:900px;margin:0 auto;padding:0 20px}
 header{border-bottom:1px solid #e3e7ec;padding:18px 0;margin-bottom:8px}
 header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
@@ -20,43 +20,72 @@ footer{margin-top:56px;border-top:1px solid #e3e7ec;padding:24px 0 40px;font-siz
 .faq dt{font-weight:600;font-size:15px;margin:16px 0 6px;color:#0f1c2b}
 .faq dd{margin:0;font-size:14.5px;color:#3d4a58}
 a{color:#0b5cad}
-</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-24.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / Gauge, Absolute or Differential: Choosing the Reference for HVAC and Chilled Water Systems</p><h1>Gauge, Absolute or Differential: Choosing the Reference for HVAC and Chilled Water Systems</h1><p class="meta">Published 2026-12-23</p><article><p class="xp-lead">The reference against which a pressure is measured decides what the reading means. In HVAC and Chilled Water Systems, choosing the wrong reference produces an instrument that is accurate and still answers the wrong question.</p>
-<h2>Process Conditions in HVAC and Chilled Water Systems</h2>
-<p>Most HVAC pressure measurements run in the low hundreds of kilopascals, where a transmitter with a wide range wastes almost all of its resolution on pressures the loop will never reach. Differential pressure across filters and coils is often only a few kilopascals, which places the measurement close to the noise floor of a general-purpose industrial transmitter.</p>
-<p>Air trapped in a wet leg produces a slowly changing offset that looks like sensor drift and is frequently misdiagnosed as a failed instrument. Glycol mixtures and corrosion inhibitors attack unsuitable elastomer seals, producing a slow leak at the process connection rather than a sudden failure.</p>
-<h2>What Each Reference Actually Measures</h2>
-<p>A gauge transmitter measures against local atmospheric pressure. An absolute transmitter measures against a sealed vacuum reference. A differential transmitter measures the difference between two process pressures.</p>
-<p>The distinction matters wherever atmospheric pressure varies, or wherever the quantity of interest is a difference rather than an absolute value.</p>
-<p>Any measurement that operators have learned to distrust will be ignored regardless of its accuracy specification.</p>
-<h2>Where Gauge Measurement Is Enough</h2>
-<p>Gauge measurement is appropriate when the process is open to atmosphere or when the absolute value of atmospheric pressure is not relevant to the decision being made.</p>
-<p>It is also the simplest arrangement to install, since no reference leg or vent line is required.</p>
-<p>The cost of getting this wrong is rarely the instrument itself; it is the production time lost while the correct one is sourced.</p>
-<h2>What Fails in Practice</h2>
-<p>Oversized ranges make a genuine filter loading trend invisible until the coil is already fouled. Air trapped in a wet leg produces a slowly changing offset that looks like sensor drift and is frequently misdiagnosed as a failed instrument. Glycol mixtures and corrosion inhibitors attack unsuitable elastomer seals, producing a slow leak at the process connection rather than a sudden failure.</p>
-<p>Select a low-range transmitter or a dedicated differential unit sized to the actual operating band, not to the piping pressure rating. Fit proper vent and drain valves on both legs so commissioning can remove air before the loop is closed. Confirm seal compatibility with the actual glycol concentration and inhibitor package used on site.</p>
-<h2>When Differential Is the Only Correct Choice</h2>
-<p>Differential measurement is required for flow across an orifice, for filter condition monitoring and for level in a closed tank, because in each case the useful quantity is a difference.</p>
-<p>A differential transmitter also resolves small pressure differences that a gauge instrument cannot see, which is why micro-differential designs exist for filter and cleanroom duty.</p>
-<p>Documenting the as-found condition at commissioning is the single most useful habit for later fault diagnosis.</p>
-<h2>Matching the Instrument to the Process</h2>
-<p>The reference type should be chosen before the range, because the reference determines which two pressures the range applies to.</p>
-<p>Once the reference is fixed, the wetted material, connection and electrical classification follow the process conditions in the usual order.</p>
-<p>Local ambient conditions inside an enclosure can differ substantially from the weather data used at the design stage.</p>
-<h2>Specifications of the Instrument Discussed</h2>
-<table class="xp-spec"><caption>Key specifications, SHC42 Micro Differential Pressure Transmitter</caption><tbody><tr><th scope="row">Measuring range</th><td>-100 kPa ... 0~0.5 kPa ... 600 kPa</td></tr><tr><th scope="row">Pressure type</th><td>Differential pressure</td></tr><tr><th scope="row">Supply voltage</th><td>24 VDC, 12 VDC</td></tr><tr><th scope="row">Output signal</th><td>4-20 mA, 1-5 V, 0-5 V, 0-10 V</td></tr><tr><th scope="row">Accuracy</th><td>0.5 %FS</td></tr><tr><th scope="row">Compensation temperature</th><td>0 ~ 50 degC</td></tr><tr><th scope="row">Working temperature</th><td>-10 ~ 60 degC</td></tr><tr><th scope="row">Process connection</th><td>C1 M10x1</td></tr><tr><th scope="row">Protection class</th><td>IP65</td></tr><tr><th scope="row">Housing material</th><td>Aluminium alloy</td></tr><tr><th scope="row">Long-term stability</th><td>+/-0.2 %FS/year</td></tr><tr><th scope="row">Overload capacity</th><td>150 %FS</td></tr></tbody></table>
-<p>The alternative considered here is the SHC1151/3051 Capacitance Smart Transmitter, which is often specified alongside the SHC42 Micro Differential Pressure Transmitter where the duty spans two different protection concepts or two different pressure ranges.</p>
-<table class="xp-spec"><caption>Key specifications, SHC1151/3051 Capacitance Smart Transmitter</caption><tbody><tr><th scope="row">Output signal</th><td>4-20 mA, 1-5 V, 4-20 mA + HART</td></tr><tr><th scope="row">Range codes</th><td>A1 0-1.3~7.5 kPa / A2 0-6.2~37.4 kPa / A3 0-31.1~186.8 kPa / A4 0-117~690 kPa / A5 0-345~2068 kPa / A6 0-1170~6890 kPa</td></tr><tr><th scope="row">Max working pressure</th><td>E1 4 MPa / E2 10 MPa / E3 14 MPa</td></tr><tr><th scope="row">Wetted materials</th><td>J1 316L all / J2 316L + Hastelloy C / J3 316L + Monel / J4 Hastelloy C all / J5 Hastelloy C + Tantalum / J6 Monel all</td></tr><tr><th scope="row">Process connection</th><td>NPT1/2 on the manifold</td></tr><tr><th scope="row">Electrical connection</th><td>M20x1.5</td></tr><tr><th scope="row">Housing</th><td>Low copper die-cast aluminium</td></tr><tr><th scope="row">Weight</th><td>Approx. 5 kg without accessories</td></tr><tr><th scope="row">Power influence</th><td>Less than 0.005 %/V of output span</td></tr><tr><th scope="row">Range</th><td>A1 to A6</td></tr></tbody></table>
-<h2>Where This Measurement Is Used</h2>
-<p>Typical installation points include chilled water loops, AHU coil circuits, boiler and chiller plant, district heating substations. The same instrument type is usually specified across all of them within one plant, which keeps spares and calibration procedures consistent.</p>
-<h2>Selection Criteria at a Glance</h2>
-<table class="xp-spec"><caption>Decision points for SHC42 Micro Differential Pressure Transmitter</caption><tbody><tr><th scope="row">Process risk</th><td>Oversized ranges make a genuine filter loading trend invisible until the coil is already fouled.</td></tr><tr><th scope="row">Mitigation</th><td>Select a low-range transmitter or a dedicated differential unit sized to the actual operating band, not to the piping pressure rating.</td></tr><tr><th scope="row">Recommended range</th><td>Working pressure in the middle third of span, with 1.5x headroom on the highest repeatable peak</td></tr><tr><th scope="row">Wetted parts</th><td>Aluminium alloy</td></tr><tr><th scope="row">Electrical protection</th><td>IP65</td></tr></tbody></table>
+</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-25.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / Gauge, Absolute or Differential: Choosing the Reference for HVAC and Chilled Water Systems</p><h1>Gauge, Absolute or Differential: Choosing the Reference for HVAC and Chilled Water Systems</h1><p class="meta">Published 2026-12-23</p><article><p class="xp-lead">In a building services plant almost everything worth measuring is a difference: across a filter, across a coil, across a fan, between a clean room and a corridor. That makes differential the default reference, not an alternative — and it moves the engineering onto the two things that ruin low-range differentials: zero stability and tap placement.</p>
+
+<h2>In HVAC, Almost Everything Is Differential</h2>
+<p>A filter's condition is its pressure drop. A coil's performance is the difference between supply and return. A clean room's containment is a few pascals against the adjacent space. None of those is a gauge pressure in any useful sense.</p>
+<p>The remaining measurements — duct static, pump discharge, chilled water header — are gauge, and they are the ones where a low-range gauge sensor is appropriate. Absolute is rare and appears only for refrigerant and for altitude compensation.</p>
+
+<h2>Filter Pressure Drop: the Reading That Schedules Maintenance</h2>
+<p>The differential across a filter rises from a clean value to a change-out value, and the useful signal is the trend rather than the absolute number. A filter that reads 80 Pa clean and 250 Pa dirty will behave the same way at any airflow — which is why the change-out point should be a pressure, not a date.</p>
+<p>Two practical points. The taps must be upstream and downstream of the same filter bank, not one either side of the whole AHU. And the instrument must be a true differential with both ports at the same static rating, not a gauge sensor with one port open to the plant room.</p>
+
+<h2>Fan and Duct Static Pressure: Gauge, at Low Range</h2>
+<p>Duct static pressure is a gauge measurement, usually in the range of a few hundred pascals to a couple of kilopascals, and it is what a VAV system controls on. The accuracy requirement is modest; the zero stability requirement is not, because a sensor that drifts by 20 Pa changes the fan setpoint and the energy consumption of the whole system.</p>
+<p>The reference for a duct static measurement is the space the duct serves, not the plant room. Where the duct runs through a pressurised corridor or a roof space, the difference matters and should be documented.</p>
+
+<h2>Chilled Water and Coil Differential</h2>
+<p>Across a coil or a control valve, the differential confirms flow and detects a fouled coil or a stuck valve. Across a chilled water pump, it confirms the pump is developing head.</p>
+<p>These are ordinary differential measurements, but they share a failure mode with the filter: a slowly drifting zero looks exactly like a slowly fouling coil. Recording the clean-coil differential at commissioning is what makes the later reading interpretable.</p>
+
+<h2>Room Pressure: a Difference of a Few Pascals</h2>
+<p>A clean room, an isolation room or a laboratory is held at a small differential against its neighbour, typically 5 to 15 Pa. The measurement is difficult for reasons that have nothing to do with the sensor: the difference is comparable to the pressure produced by a door opening, by a person walking past, or by the stack effect of a warm day.</p>
+<p>What works: a low-range differential sensor with high resolution, taps on the same wall at the same height, tubing kept short and equal in length, and a deliberate response time so that a door opening does not trigger an alarm. What does not work: a gauge sensor referenced to the corridor, or an instrument with a range twenty times the value being measured.</p>
+
+<h2>Low-Range Sensors and Zero Stability</h2>
+<p>At a full scale of 100 or 250 Pa, a zero drift of 1 % is one or two pascals — harmless on a filter, significant on a room pressure control loop. The specification that matters is zero stability over temperature, not the accuracy at reference conditions.</p>
+<p>Two habits keep it manageable: mount the instrument where the temperature is stable, and re-zero it at commissioning with both ports open to the same space, recorded so it can be repeated.</p>
+
+<h2>Where Absolute Is Needed</h2>
+<p>Refrigerant circuits are specified in absolute pressure because the saturation temperature depends on it, and a gauge reading would need a barometric correction at every site.</p>
+<p>Altitude compensation is the other case: a differential measured across a tall duct or a stairwell carries a stack-effect term that is proportional to air density, and at altitude the density is not the one the design assumed.</p>
+
+<h2>Specifications: SHC42 and CYDK-6D</h2>
+<table class="xp-spec">
+<caption>Low-range differential and switching</caption>
+<tbody>
+<tr><th scope="row">SHC42 micro differential</th><td>Low full scale for filter, room pressure and duct duty; two ports at the same static rating</td></tr>
+<tr><th scope="row">CYDK-6D differential switch</th><td>Threshold duty — filter change-out alarm, fan proving, high-pressure cut-out; set point adjustable, local indication</td></tr>
+<tr><th scope="row">Mounting</th><td>Stable temperature, short equal-length tubing, taps at the same height on the same face</td></tr>
+</tbody>
+</table>
+<p>For chilled water and coil differentials at higher static pressures, the <a href="/product/shc40-differential-pressure-transmitter/">SHC40</a> is the appropriate unit; the micro-differential range is wasted there and its static rating is the limiting factor.</p>
+
 <h2>Frequently Asked Questions</h2>
-<h3>Can a gauge transmitter be used for level measurement in a closed tank?</h3><p>Not directly, because the gas space pressure acts on both the surface and the reference. A differential transmitter, or a gauge unit with a compensated reference leg, is required.</p>
-<h3>What is a sealed gauge reference used for?</h3><p>It is used where the process must not be exposed to atmosphere through a vent, for example in some submersible and sanitary applications.</p>
-<h3>Is differential pressure suitable for flow measurement?</h3><p>Yes. Differential pressure across a restriction is the classical flow signal, and it requires a differential transmitter with a range matched to the expected pressure drop.</p>
-<h2>Related Products</h2><ul class="xp-related">
-<li><a href="/product/shc42-micro-differential-pressure-transmitter/">SHC42 Micro Differential Pressure Transmitter</a> &mdash; The SHC42 micro differential pressure transmitter is assembled from a diffused silicon differential pressure die. The housing is all aluminium alloy with two M10.</li>
-<li><a href="/product/shc1151-3051-capacitance-smart-transmitter/">SHC1151/3051 Capacitance Smart Transmitter</a> &mdash; The SHC1151/3051 capacitance smart transmitter adds communication, diagnostics and configuration on top of a proven analog platform. Digital signal processing and.</li>
+<h3>Why does the filter differential read high when the fan is off?</h3>
+<p>It should read zero. A non-zero reading with the fan stopped is a zero error, and it will be added to every running reading. Re-zero with both ports open to the same space.</p>
+<h3>Can one sensor serve several filters?</h3>
+<p>Only with a switching manifold and a clear procedure, and in practice the manifold leaks and the readings become ambiguous. One sensor per filter bank is cheaper over a season.</p>
+<h3>Why is the room pressure always unstable?</h3>
+<p>Usually because the range is too large and the response too fast, so the sensor reports door movements. A tighter range and a deliberate damping solve most of it.</p>
+<h3>Do I need absolute for refrigerant?</h3>
+<p>Yes, if the saturation temperature is what you are using the reading for. A gauge value requires a barometric correction that nobody applies consistently.</p>
+
+<h2>Fault Finding When the Reference Is Wrong</h2>
+<table>
+<caption>Symptom to reference-level cause</caption>
+<tbody>
+<tr><th scope="row">Filter differential non-zero with fan stopped</th><td>Zero error, or one port open to a different space</td><td>Re-zero with both ports commoned; check tap locations</td></tr>
+<tr><th scope="row">Room pressure alarms on every door movement</th><td>Range too large, response too fast, or gauge reference</td><td>Tighter range, damping, true differential against the adjacent space</td></tr>
+<tr><th scope="row">Coil differential falls over months</th><td>Fouling, or a drifting zero</td><td>Compare with the commissioning value; verify zero before cleaning</td></tr>
+<tr><th scope="row">Duct static setpoint drifts seasonally</th><td>Sensor zero stability over temperature, or reference space changed</td><td>Check mounting temperature; confirm what the reference port sees</td></tr>
+<tr><th scope="row">Refrigerant reading disagrees with the gauge manifold</th><td>Absolute versus gauge</td><td>Convert with the site barometric pressure before comparing</td></tr>
+</tbody>
+</table>
+
+<h2>Models for this service</h2>
+<ul>
+<li><a href="/product/shc42-micro-differential-pressure-transmitter/">SHC42 Micro Differential Pressure Transmitter</a> — filter banks, room pressure and duct duty at low full scale.</li>
+<li><a href="/product/cydk-6d-differential-pressure-switch/">CYDK-6D Differential Pressure Switch</a> — change-out alarms, fan proving and cut-outs where a threshold is the requirement.</li>
 </ul>
-<p>For technical selection assistance, contact XASHC at <a href="mailto:shc-sensor@foxmail.com">shc-sensor@foxmail.com</a> or +86 155 2928 3736.</p></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>
+<p>Selecting the instrument for a chilled water system is covered in <a href="/articles/how-to-specify-a-pressure-transmitter-for-hvac-and-chilled-water/">how to specify a pressure transmitter for HVAC</a>, and the same reference question in a power plant in <a href="/articles/gauge-absolute-or-differential-choosing-the-reference-for-power/">gauge, absolute or differential in power generation</a>. Full range under <a href="/product-category/pressure-measurement/">pressure measurement</a>.</p></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>

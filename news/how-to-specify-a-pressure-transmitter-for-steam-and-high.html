@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How to Specify a Pressure Transmitter for Steam and High-Temperature Service — XASHC</title><meta name="description" content="Specification for Steam and High-Temperature Service is less about the datasheet headline range and more about the four or five conditions that will decide whet"><link rel="canonical" href="https://shcsensors.com/articles/how-to-specify-a-pressure-transmitter-for-steam-and-high/"><style>body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2933;line-height:1.65;background:#fff}
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How to Specify a Pressure Transmitter for Steam and High-Temperature Service — XASHC</title><meta name="description" content="Steam does not destroy a transmitter through pressure. It destroys it through heat, and through the condensate that forms every time the line cools down and has"><link rel="canonical" href="https://shcsensors.com/articles/how-to-specify-a-pressure-transmitter-for-steam-and-high/"><style>body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2933;line-height:1.65;background:#fff}
 .wrap{max-width:900px;margin:0 auto;padding:0 20px}
 header{border-bottom:1px solid #e3e7ec;padding:18px 0;margin-bottom:8px}
 header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
@@ -20,73 +20,193 @@ footer{margin-top:56px;border-top:1px solid #e3e7ec;padding:24px 0 40px;font-siz
 .faq dt{font-weight:600;font-size:15px;margin:16px 0 6px;color:#0f1c2b}
 .faq dd{margin:0;font-size:14.5px;color:#3d4a58}
 a{color:#0b5cad}
-</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-24.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / How to Specify a Pressure Transmitter for Steam and High-Temperature Service</p><h1>How to Specify a Pressure Transmitter for Steam and High-Temperature Service</h1><p class="meta">Published 2026-12-20</p><article><p class="xp-lead">Specification for Steam and High-Temperature Service is less about the datasheet headline range and more about the four or five conditions that will decide whether the instrument survives its first year in service.</p>
+</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-25.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / How to Specify a Pressure Transmitter for Steam and High-Temperature Service</p><h1>How to Specify a Pressure Transmitter for Steam and High-Temperature Service</h1><p class="meta">Published 2026-12-20</p><article><p class="xp-lead">Steam does not destroy a transmitter through pressure. It destroys it through heat, and through the condensate that forms every time the line cools down and has to be pushed back through the impulse line at speed.</p>
 <h2>Process Conditions in Steam and High-Temperature Service</h2>
-<p>Saturated steam above 150 degC carries enough heat to raise the diaphragm temperature well beyond the compensated range of a standard transmitter. Pressure pulsation from control valves and trap discharge produces cyclic loading that shortens diaphragm life if the transmitter is mounted close to the source.</p>
-<p>Thermal cycling drives seal creep at the process connection, which shows up later as a slow zero drift rather than an immediate failure. Steam flashing in the impulse line causes a hydraulic shock that can permanently shift the zero point.</p>
-<h2>Start From the Process, Not the Datasheet</h2>
-<p>The range printed on a datasheet is a measurement capability, not a recommendation for the application. The working point of the process, its normal fluctuation band and its worst-case excursion together define what the transmitter actually has to do.</p>
-<p>A useful rule is to place the normal operating pressure in the middle third of the selected range. That keeps resolution usable at the low end and leaves headroom for the peaks that every process produces but few drawings record.</p>
-<p>Overpressure capability deserves separate attention. A transmitter that is accurate at nominal pressure but permanently shifted after a single spike is not suitable, however good its steady-state specification looks.</p>
-<h2>Range, Overpressure and the Cost of Headroom</h2>
-<p>Selecting a range that is too wide degrades resolution and makes a small but real pressure change invisible. Selecting one that is too tight trades that resolution for a shorter service life.</p>
-<p>Where the process includes pump start-up, valve closure or thermal expansion, the peak pressure rather than the steady pressure should drive the range decision. A safety factor of 1.5 on the peak is a practical starting point for most liquid systems.</p>
-<p>Documenting the as-found condition at commissioning is the single most useful habit for later fault diagnosis.</p>
-<h2>What Fails in Practice</h2>
-<p>Steam flashing in the impulse line causes a hydraulic shock that can permanently shift the zero point. Condensate slugs produce a pressure spike far above the nominal line pressure and can rupture a thin flush diaphragm. Thermal cycling drives seal creep at the process connection, which shows up later as a slow zero drift rather than an immediate failure.</p>
-<p>A pigtail siphon or a vertical condensing leg keeps live steam off the diaphragm and protects the sensor from the worst of the thermal load. Mounting the transmitter below the tapping point lets condensate collect in the line and act as a thermal barrier. For sanitary steam service, a flush diaphragm with a clamped connection allows CIP and SIP cycles without dismantling the instrument.</p>
-<h2>Wetted Materials and the Process Connection</h2>
-<p>The diaphragm and the process connection see the medium first. Material selection follows the chemistry of the process, its temperature and its concentration, in that order of importance.</p>
-<p>Thread type affects both sealing reliability and maintenance time. A connection that needs a specific sealant or a precise torque is a recurring source of leaks in plants where maintenance staff rotate.</p>
-<p>Documenting the as-found condition at commissioning is the single most useful habit for later fault diagnosis.</p>
-<h2>Output, Supply and Electrical Environment</h2>
-<p>The output signal should match what the control system already accepts. Adding a signal converter to accommodate an unusual output adds a failure point and a calibration step.</p>
-<p>Supply voltage tolerance matters in plants with long cable runs, where the voltage at the transmitter can be noticeably lower than at the panel.</p>
-<p>Documenting the as-found condition at commissioning is the single most useful habit for later fault diagnosis.</p>
-<h2>A Practical Specification Checklist</h2>
-<p>Write down the medium, the normal and maximum pressure, the temperature at the diaphragm, the required accuracy, the output signal, the supply, the process connection, the electrical connection and the area classification.</p>
-<p>If any of those nine items is unknown, the specification is not finished. Filling them in before ordering is cheaper than correcting them after commissioning.</p>
-<p>The cost of getting this wrong is rarely the instrument itself; it is the production time lost while the correct one is sourced.</p>
-<h2>Specifications of the Instrument Discussed</h2>
-<table class="xp-spec"><caption>Key specifications, SHC30 Industrial Pressure Transmitter</caption><tbody><tr><th scope="row">Measuring range</th><td>-100 kPa ... 0~1 kPa ... 100 MPa</td></tr><tr><th scope="row">Pressure type</th><td>Gauge, absolute, sealed gauge</td></tr><tr><th scope="row">Supply voltage</th><td>24 VDC, 12 VDC</td></tr><tr><th scope="row">Output signal</th><td>4-20 mA, 1-5 V, 0-5 V, 0-10 V</td></tr><tr><th scope="row">Accuracy</th><td>0.1, 0.25, 0.5 %FS optional</td></tr><tr><th scope="row">Compensation temperature</th><td>-10 ~ 70 degC</td></tr><tr><th scope="row">Working temperature</th><td>-20 ~ 85 degC</td></tr><tr><th scope="row">Process connection</th><td>C1 M20x1.5 / C2 G1/2 / C3 NPT1/2</td></tr><tr><th scope="row">Protection class</th><td>IP65</td></tr><tr><th scope="row">Housing material</th><td>Die-cast aluminium, low copper</td></tr><tr><th scope="row">Wetted material</th><td>304 SS thread, 316L SS sensor</td></tr><tr><th scope="row">Long-term stability</th><td>+/-0.2 %FS/year</td></tr></tbody></table>
-<p>The alternative considered here is the SHC16 Flush Diaphragm Pressure Transmitter, which is often specified alongside the SHC30 Industrial Pressure Transmitter where the duty spans two different protection concepts or two different pressure ranges.</p>
-<table class="xp-spec"><caption>Key specifications, SHC16 Flush Diaphragm Pressure Transmitter</caption><tbody><tr><th scope="row">Measuring range</th><td>-100 kPa ... 0~20 kPa ... 20 MPa</td></tr><tr><th scope="row">Pressure type</th><td>Gauge, absolute, sealed gauge</td></tr><tr><th scope="row">Supply voltage</th><td>24 VDC, 12 VDC</td></tr><tr><th scope="row">Output signal</th><td>4-20 mA, 1-5 V, 0-5 V, 0-10 V</td></tr><tr><th scope="row">Accuracy</th><td>0.1, 0.25, 0.5 %FS optional</td></tr><tr><th scope="row">Compensation temperature</th><td>-10 ~ 70 degC</td></tr><tr><th scope="row">Working temperature</th><td>-20 ~ 85 degC (standard); 0 ~ 150 degC or 0 ~ 300 degC (high temperature)</td></tr><tr><th scope="row">Process connection</th><td>C1 M20x1.5 / C2 G1/2 / C3 2 inch clamp / C4 2.5 inch clamp</td></tr><tr><th scope="row">Protection class</th><td>IP65</td></tr><tr><th scope="row">Wetted material</th><td>304 SS thread and clamp, 316L SS diaphragm</td></tr><tr><th scope="row">Long-term stability</th><td>+/-0.2 %FS/year</td></tr><tr><th scope="row">Overload capacity</th><td>150 %FS</td></tr></tbody></table>
-<h2>Where This Measurement Is Used</h2>
-<p>Typical installation points include boiler feedwater lines, steam headers, heat exchangers, sterilisation circuits. The same instrument type is usually specified across all of them within one plant, which keeps spares and calibration procedures consistent.</p>
-<h2>Selection Criteria at a Glance</h2>
-<table class="xp-spec"><caption>Decision points for SHC30 Industrial Pressure Transmitter</caption><tbody><tr><th scope="row">Process risk</th><td>Steam flashing in the impulse line causes a hydraulic shock that can permanently shift the zero point.</td></tr><tr><th scope="row">Mitigation</th><td>A pigtail siphon or a vertical condensing leg keeps live steam off the diaphragm and protects the sensor from the worst of the thermal load.</td></tr><tr><th scope="row">Recommended range</th><td>Working pressure in the middle third of span, with 1.5x headroom on the highest repeatable peak</td></tr><tr><th scope="row">Wetted parts</th><td>304 SS thread, 316L SS sensor</td></tr><tr><th scope="row">Electrical protection</th><td>IP65</td></tr></tbody></table>
-<h2>Frequently Asked Questions</h2>
-<h3>What range should I choose if the working pressure fluctuates widely?</h3><p>Size the range on the highest repeatable peak, then confirm that the normal operating point still falls within the middle third of the span. If both conditions cannot be met, a transmitter with a wider turndown or a higher overpressure rating is the better answer than a compromise on either end.</p>
-<h3>Is a higher accuracy class always worth the extra cost?</h3><p>Only where the measured pressure is used for control or billing. For indication and alarm duty, long-term stability usually matters more than the accuracy figure printed on the certificate.</p>
-<h3>Should I specify the process connection before or after the diaphragm material?</h3><p>Material first. The connection can often be adapted with a fitting, but a diaphragm that is chemically wrong cannot be corrected without replacing the instrument.</p>
-<h2>Products for this application</h2>
-<ul class="xp-related">
-<li><a href="/product/shc30-industrial-pressure-transmitter/">SHC30 Industrial Pressure Transmitter</a> &mdash; 2088-style die-cast aluminium housing, -100 kPa to 100 MPa, 4-20 mA output, IP65.</li>
-<li><a href="/product/shc20-21-explosion-proof-pressure-transmitter/">SHC20/21 Explosion-proof Pressure Transmitter</a> &mdash; All-welded stainless body, Exd IIC T6 and Exia IIC T6 certified, IP68, -100 kPa to 100 MPa.</li>
-<li><a href="/product/shc10-general-purpose-pressure-transmitter/">SHC10 General Purpose Pressure Transmitter</a> &mdash; All-stainless diffused silicon sensor, -100 kPa to 100 MPa, 4-20 mA or voltage output, IP65.</li>
-</ul>
-<p>Full range: <a href="/product-category/pressure-measurement/pressure-transmitters/">pressure transmitter range</a>.</p>
-<h2>Related reading</h2>
-<ul class="xp-related"><li><a href="/articles/installing-pressure-transmitters-in-steam-and-high-temperature/">Installing Pressure Transmitters in Steam and High-Temperature Service: Mounting, Impulse Lines and Grounding</a></li><li><a href="/articles/diagnosing-transmitter-faults-in-steam-and-high-temperature-service/">Diagnosing Transmitter Faults in Steam and High-Temperature Service: Zero Drift, Spikes and Blocked Ports</a></li></ul>
-<h2>Specify from your process conditions</h2>
-<p>Send the medium, measuring range, temperature, process connection, output signal and quantity. Our engineers return a model code, lead time and price within one business day (Mon-Sat, 08:30-18:00 GMT+8).</p>
-<p style="margin:18px 0 0"><a href="/contact-us/?model=SHC30%20Industrial%20Pressure%20Transmitter" style="display:inline-block;background:#0b2239;color:#fff;padding:13px 22px;border-radius:9px;text-decoration:none;font-weight:600;font-size:14px">Request a quotation</a>&nbsp;&nbsp;<a href="https://wa.me/8615529283736?text=Hello%20XASHC%2C%20I%20need%20a%20quotation%20for%20SHC30%20Industrial%20Pressure%20Transmitter" target="_blank" rel="noopener nofollow" style="display:inline-block;border:1px solid #0b2239;color:#0b2239;padding:12px 20px;border-radius:9px;text-decoration:none;font-weight:600;font-size:14px">WhatsApp</a></p>
-<p style="font-size:13px;color:#5b6674;margin-top:10px">Or email <a href="mailto:shc-sensor@foxmail.com">shc-sensor@foxmail.com</a> &middot; +86 155 2928 3736</p>
-
-<h2>Fault finding quick reference</h2>
-<table>
-<thead><tr><th>Symptom</th><th>Most likely cause</th><th>First check</th></tr></thead>
+<p>Saturated steam above 150 degC carries enough heat to raise the diaphragm temperature well beyond the compensated range of a standard transmitter, and a standard unit is compensated only to 70 degC. The medium temperature, not the ambient temperature, is the number that decides whether the instrument survives.</p>
+<p>Pressure pulsation from control valves and trap discharge produces cyclic loading that shortens diaphragm life if the transmitter is mounted close to the source. The same tapping point may see 0.5 MPa during steady running and a slug of condensate arriving at several metres per second when a trap opens.</p>
+<h2>Diaphragm Temperature and the Compensated Band</h2>
+<p>Every transmitter has two temperature figures that are easy to confuse. The working temperature is what the hardware can physically endure; the compensation temperature is the band over which the electronics correct for thermal error. A unit rated to 85 degC working temperature but compensated only to 70 degC will read correctly at 65 degC and drift at 80 degC, and nothing in the datasheet headline says so.</p>
+<p>The practical question is what temperature the diaphragm actually sees, which is rarely the steam temperature. With a siphon or a condensing leg the diaphragm sits behind a permanent water seal and sees 100 degC or less regardless of the steam condition; without one it sees the live medium.</p>
+<p>Where the medium genuinely reaches the diaphragm above the standard band, the high-temperature variant extends working temperature to 150 degC or 300 degC. That is a different instrument, not an accessory, and it should be specified from the start rather than discovered after the first summer.</p>
+<p>The reverse is just as common and just as expensive. On a condensate return line downstream of the trap, or on a flash vessel outlet, the medium is below 100 degC and at low pressure, and a general-purpose stainless unit such as the <a href="/product/shc10-general-purpose-pressure-transmitter/">SHC10</a> covers that duty with the same 4-20 mA output and no cooling element at all.</p>
+<h2>Siphons, Condensing Legs and Impulse Line Layout</h2>
+<p>A pigtail siphon or a vertical condensing leg does one job: it keeps live steam off the diaphragm and replaces it with a standing column of condensate. Both work, and the choice between them is about geometry rather than performance.</p>
+<p>A pigtail siphon is compact and suits a transmitter mounted close to the tapping point. A condensing leg needs vertical height and a transmitter mounted below the tapping, so the condensate collects in the line and acts as the thermal barrier. Where there is room for the leg, it is the more tolerant arrangement, because the volume of condensate is larger and a momentary steam breakthrough does not reach the diaphragm.</p>
+<p>Whichever is used, the line has to be filled and stable before the transmitter is zeroed. Commissioning with a dry leg produces a zero that shifts the first time the line fills, and the shift gets blamed on the instrument.</p>
+<h2>Steam Flashing, Water Hammer and Slug Impact</h2>
+<p>Condensate sitting in an impulse line is at line pressure and below saturation temperature. When a valve opens and the pressure drops, part of that condensate flashes to steam, expands by three orders of magnitude, and drives the remaining liquid down the line as a slug.</p>
+<p>The slug arrives at the diaphragm at speed and produces a pressure spike far above the nominal line pressure. It is the mechanism behind most of the "zero shifted overnight" reports in steam service, and it can rupture a thin flush diaphragm outright.</p>
+<p>Mitigation is layout, not specification. Keep the impulse line short and sloped, avoid pockets where condensate can pool, fit a trap or a drain at the low point, and open root valves slowly so the pressure drop happens gradually rather than in one step.</p>
+<h2>Hygienic and Sterile Steam Service</h2>
+<p>Clean steam for sterilisation and SIP is a different specification problem from plant steam. The instrument has to survive repeated 121 degC or 134 degC cycles, and it has to be cleanable without dismantling, which rules out a threaded connection with a crevice behind it.</p>
+<p>A flush diaphragm with a clamped connection is the practical answer: the 2 inch and 2.5 inch clamp ferrules are standard in hygienic service, and the diaphragm sits flush with the process so there is no pocket to trap condensate or biological residue.</p>
+<p>For this duty the <a href="/product/shc16-flush-diaphragm-pressure-transmitter/">SHC16 flush diaphragm transmitter</a> is available with 0 to 150 degC or 0 to 300 degC working temperature and clamp connections, which covers SIP and clean steam without a cooling element.</p>
+<h2>What Fails in Steam Service</h2>
+<p>Steam flashing in the impulse line causes a hydraulic shock that can permanently shift the zero point, and the shift is usually the only evidence: the span stays correct, the reading is plausible, and the error is only found when someone compares against a test gauge.</p>
+<p>Condensate slugs produce a pressure spike far above the nominal line pressure and can rupture a thin flush diaphragm. A diaphragm that has ruptured usually shows as a full-scale or open-circuit output rather than a drift.</p>
+<p>Thermal cycling drives seal creep at the process connection, which shows up later as a slow zero drift rather than an immediate failure. The thread is not leaking in the sense of a visible drip; it has relaxed, and the seal is no longer loaded the way it was at commissioning.</p>
+<p>The fourth failure is inside the housing. Steam migrating along the cable cores condenses in the terminal chamber, and the electronics fail weeks later in a way that looks like a random board fault. The tell is corrosion on the terminals rather than on the board.</p>
+<h2>Materials, Seals and Thermal Cycling</h2>
+<p>For plant steam, 316L on a stainless diaphragm is adequate and chloride stress corrosion is not usually the controlling risk, because boiler water chemistry is controlled. The controlling risks are thermal fatigue and seal relaxation.</p>
+<p>Graphite or high-temperature gaskets are the right choice at the process connection, and a standard PTFE or elastomer seal will creep under repeated cycling and then leak. Where the connection is clamped rather than threaded, the gasket is a consumable and should be treated as one in the maintenance plan.</p>
+<p>Thread choice at high temperature is about thermal expansion as much as sealing. Two dissimilar materials with different expansion rates will loosen a joint over a few hundred cycles, which is why the steam service connection is often specified with a graphite gasket and a defined re-torque interval rather than a sealant.</p>
+<h2>Signals, Supply and Heat in the Enclosure</h2>
+<p>The output should match what the control system already accepts, and in a boiler house that is usually a 4-20 mA input on a DCS or a PLC card. Adding a converter next to a steam line adds a device that will run hotter than the transmitter and fail first.</p>
+<p>Heat inside the enclosure is the electrical problem specific to this service. A transmitter mounted on an insulated steam line can sit in an ambient well above the plant room temperature, and the electronics derate before the diaphragm does. A standoff or a length of uninsulated impulse line that moves the housing away from the pipe is often the cheapest fix.</p>
+<p>Cable entry is the other weak point. A gland that is not sealed against vapour allows steam to migrate along the cores into the terminal chamber, where it condenses. IP65 protects against water from outside; it does not protect against vapour arriving from inside the cable.</p>
+<h2>SHC30 and SHC16 Specifications</h2>
+<table class="xp-spec">
+<caption>Key specifications, SHC30 Industrial Pressure Transmitter</caption>
 <tbody>
-<tr><td>Zero drifts but span is correct</td><td>Fill fluid partly vaporised or diaphragm stressed</td><td>Check diaphragm temperature against the fill-fluid limit</td></tr>
-<tr><td>Reading spikes when a pump starts</td><td>Air in the impulse line, or a loose cable entry</td><td>Bleed the lines, check the connector and strain relief</td></tr>
-<tr><td>Reading low and slow to respond</td><td>Impulse line partly blocked by process deposit</td><td>Open the root valve, purge the tapping, check the slope</td></tr>
-<tr><td>Differential zero shifts after shutdown</td><td>Condensate levels unequal in the two legs</td><td>Refill both legs, verify pots at the same height</td></tr>
-<tr><td>Output pinned at 3.6 mA or 21 mA</td><td>Loop supply, wiring or a saturated range</td><td>Measure loop voltage at the transmitter terminals</td></tr>
+<tr>
+<th scope="row">Measuring range</th>
+<td>-100 kPa &#8230; 0~1 kPa &#8230; 100 MPa</td>
+</tr>
+<tr>
+<th scope="row">Pressure type</th>
+<td>Gauge, absolute, sealed gauge</td>
+</tr>
+<tr>
+<th scope="row">Supply voltage</th>
+<td>24 VDC, 12 VDC</td>
+</tr>
+<tr>
+<th scope="row">Output signal</th>
+<td>4-20 mA, 1-5 V, 0-5 V, 0-10 V</td>
+</tr>
+<tr>
+<th scope="row">Accuracy</th>
+<td>0.1, 0.25, 0.5 %FS optional</td>
+</tr>
+<tr>
+<th scope="row">Compensation temperature</th>
+<td>-10 ~ 70 degC</td>
+</tr>
+<tr>
+<th scope="row">Working temperature</th>
+<td>-20 ~ 85 degC</td>
+</tr>
+<tr>
+<th scope="row">Process connection</th>
+<td>C1 M20x1.5 / C2 G1/2 / C3 NPT1/2</td>
+</tr>
+<tr>
+<th scope="row">Protection class</th>
+<td>IP65</td>
+</tr>
+<tr>
+<th scope="row">Housing material</th>
+<td>Die-cast aluminium, low copper</td>
+</tr>
+<tr>
+<th scope="row">Wetted material</th>
+<td>304 SS thread, 316L SS sensor</td>
+</tr>
+<tr>
+<th scope="row">Long-term stability</th>
+<td>+/-0.2 %FS/year</td>
+</tr>
 </tbody>
 </table>
-<h2>Models used in this application</h2>
-<ul>
-<li><a href="/product/shc30-industrial-pressure-transmitter/">SHC30 Industrial Pressure Transmitter</a></li>
-<li><a href="/product/shc16-flush-diaphragm-pressure-transmitter/">SHC16 Flush Diaphragm Pressure Transmitter</a></li>
-<li><a href="/product/shc1151-3051-capacitance-smart-transmitter/">SHC1151/3051 Capacitance Smart Transmitter</a></li>
-</ul></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>
+<p>The SHC16 flush diaphragm transmitter is the alternative where the tapping cannot be kept clean: direct mounting on a small steam header or on a viscous condensate line, with the diaphragm flush to the bore instead of recessed behind a cavity.</p>
+<table class="xp-spec">
+<caption>Key specifications, SHC16 Flush Diaphragm Pressure Transmitter</caption>
+<tbody>
+<tr>
+<th scope="row">Measuring range</th>
+<td>-100 kPa &#8230; 0~20 kPa &#8230; 20 MPa</td>
+</tr>
+<tr>
+<th scope="row">Pressure type</th>
+<td>Gauge, absolute, sealed gauge</td>
+</tr>
+<tr>
+<th scope="row">Supply voltage</th>
+<td>24 VDC, 12 VDC</td>
+</tr>
+<tr>
+<th scope="row">Output signal</th>
+<td>4-20 mA, 1-5 V, 0-5 V, 0-10 V</td>
+</tr>
+<tr>
+<th scope="row">Accuracy</th>
+<td>0.1, 0.25, 0.5 %FS optional</td>
+</tr>
+<tr>
+<th scope="row">Compensation temperature</th>
+<td>-10 ~ 70 degC</td>
+</tr>
+<tr>
+<th scope="row">Working temperature</th>
+<td>-20 ~ 85 degC (standard); 0 ~ 150 degC or 0 ~ 300 degC (high temperature)</td>
+</tr>
+<tr>
+<th scope="row">Process connection</th>
+<td>C1 M20x1.5 / C2 G1/2 / C3 2 inch clamp / C4 2.5 inch clamp</td>
+</tr>
+<tr>
+<th scope="row">Protection class</th>
+<td>IP65</td>
+</tr>
+<tr>
+<th scope="row">Wetted material</th>
+<td>304 SS thread and clamp, 316L SS diaphragm</td>
+</tr>
+<tr>
+<th scope="row">Long-term stability</th>
+<td>+/-0.2 %FS/year</td>
+</tr>
+<tr>
+<th scope="row">Overload capacity</th>
+<td>150 %FS</td>
+</tr>
+</tbody>
+</table>
+<h2>Frequently Asked Questions</h2>
+<h3>Pigtail siphon or condensing leg, which one should I use?</h3>
+<p>Whichever the geometry allows. The siphon suits a compact installation close to the tapping; the leg needs vertical height and a transmitter mounted below the tapping, but it holds more condensate and tolerates a steam breakthrough better. Both need the line filled before the transmitter is zeroed.</p>
+<h3>Do I need the 150 degC or the 300 degC high-temperature version?</h3>
+<p>Only if the diaphragm itself reaches above the standard band. With a working siphon or a filled condensing leg the diaphragm usually sits near 100 degC and the standard unit is enough. Specify the high-temperature variant where the line is short, the siphon is missing, or the medium is superheated.</p>
+<h3>Can I use a standard threaded connection on clean steam for SIP?</h3>
+<p>Not if the connection has to be cleanable in place. A thread leaves a crevice behind the gasket that cannot be cleaned without dismantling. The clamped flush connection exists for exactly this reason and is the normal choice for 121 degC and 134 degC cycles.</p>
+<h3>Why did the zero shift overnight with no alarm?</h3>
+<p>Almost certainly a condensate slug or a flashing event during a valve operation. The span stays correct, which is why nothing alarms; only a comparison against a test gauge finds it. Fit or fix the siphon and open root valves slowly before blaming the instrument.</p>
+<h3>Why do the electronics fail when the diaphragm is still fine?</h3>
+<p>Heat in the enclosure or vapour travelling along the cable cores. A standoff moves the housing away from the pipe; a properly sealed gland stops the vapour path. IP65 sealing protects against water from outside, not steam from inside the cable.</p>
+<h2>Fault Finding in Steam and High-Temperature Service</h2>
+<table class="xp-spec">
+<caption>Fault finding, steam and high-temperature service</caption>
+<tbody>
+<tr>
+<th scope="row">Zero shifted, span still correct</th>
+<td>Condensate slug or flashing event during a valve operation. Check the siphon or leg, fill and re-zero, and open root valves slowly in future.</td>
+</tr>
+<tr>
+<th scope="row">Output full scale or open circuit</th>
+<td>Ruptured flush diaphragm after a slug impact. Do not re-zero; the diaphragm has failed and the instrument needs replacement.</td>
+</tr>
+<tr>
+<th scope="row">Slow zero drift over weeks</th>
+<td>Seal creep at the process connection under thermal cycling. Re-torque to the specified value with a graphite gasket, or replace the gasket as a consumable.</td>
+</tr>
+<tr>
+<th scope="row">Reading low and slow to respond</th>
+<td>Impulse line partly blocked or holding too much condensate. Open the root valve, drain the low point, and check the line slope.</td>
+</tr>
+<tr>
+<th scope="row">Electronics fail with the diaphragm intact</th>
+<td>Heat in the enclosure, or steam vapour migrating along the cable cores. Fit a standoff and reseal the gland rather than replacing the board.</td>
+</tr>
+<tr>
+<th scope="row">Output pinned at 3.6 mA or 21 mA</th>
+<td>Loop supply, wiring or a saturated range. Measure loop voltage at the terminals before replacing anything.</td>
+</tr>
+</tbody>
+</table>
+<h2>Models for this service</h2>
+<ul class="xp-related">
+<li><a href="/product/shc30-industrial-pressure-transmitter/">SHC30 Industrial Pressure Transmitter</a> &mdash; 2088-style die-cast aluminium housing, -100 kPa to 100 MPa, 4-20 mA output, IP65.</li>
+<li><a href="/product/shc16-flush-diaphragm-pressure-transmitter/">SHC16 Flush Diaphragm Pressure Transmitter</a> &mdash; Flush diaphragm, clamp connections, high-temperature variants to 150 degC or 300 degC.</li>
+<li><a href="/product/shc10-general-purpose-pressure-transmitter/">SHC10 General Purpose Pressure Transmitter</a> &mdash; All-stainless diffused silicon sensor, -100 kPa to 100 MPa, 4-20 mA or voltage output, IP65.</li>
+</ul>
+<p>Impulse line layout for this duty is covered in <a href="/articles/installing-pressure-transmitters-in-steam-and-high-temperature/">installing pressure transmitters in steam and high-temperature service</a>, the fault patterns in <a href="/articles/diagnosing-transmitter-faults-in-steam-and-high-temperature-service/">diagnosing transmitter faults in steam service</a>, and the maintenance interval in <a href="/articles/service-life-drift-and-maintenance-planning-for-steam-and-high/">service life, drift and maintenance planning for steam service</a>. For technical selection assistance, contact XASHC at <a href="mailto:shc-sensor@foxmail.com">shc-sensor@foxmail.com</a> or +86 155 2928 3736.</p></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>

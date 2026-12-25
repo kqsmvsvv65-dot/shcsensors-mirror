@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How to Specify a Pressure Transmitter for HVAC and Chilled Water Systems — XASHC</title><meta name="description" content="Specification for HVAC and Chilled Water Systems is less about the datasheet headline range and more about the four or five conditions that will decide whether "><link rel="canonical" href="https://shcsensors.com/articles/how-to-specify-a-pressure-transmitter-for-hvac-and-chilled-water/"><style>body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2933;line-height:1.65;background:#fff}
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How to Specify a Pressure Transmitter for HVAC and Chilled Water Systems — XASHC</title><meta name="description" content="A chilled water loop rarely runs above a few hundred kilopascals. The measurement that actually matters is usually a few kilopascals of differential across a fi"><link rel="canonical" href="https://shcsensors.com/articles/how-to-specify-a-pressure-transmitter-for-hvac-and-chilled-water/"><style>body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2933;line-height:1.65;background:#fff}
 .wrap{max-width:900px;margin:0 auto;padding:0 20px}
 header{border-bottom:1px solid #e3e7ec;padding:18px 0;margin-bottom:8px}
 header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
@@ -20,72 +20,197 @@ footer{margin-top:56px;border-top:1px solid #e3e7ec;padding:24px 0 40px;font-siz
 .faq dt{font-weight:600;font-size:15px;margin:16px 0 6px;color:#0f1c2b}
 .faq dd{margin:0;font-size:14.5px;color:#3d4a58}
 a{color:#0b5cad}
-</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-24.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / How to Specify a Pressure Transmitter for HVAC and Chilled Water Systems</p><h1>How to Specify a Pressure Transmitter for HVAC and Chilled Water Systems</h1><p class="meta">Published 2026-12-20</p><article><p class="xp-lead">Specification for HVAC and Chilled Water Systems is less about the datasheet headline range and more about the four or five conditions that will decide whether the instrument survives its first year in service.</p>
+</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-25.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / How to Specify a Pressure Transmitter for HVAC and Chilled Water Systems</p><h1>How to Specify a Pressure Transmitter for HVAC and Chilled Water Systems</h1><p class="meta">Published 2026-12-20</p><article><p class="xp-lead">A chilled water loop rarely runs above a few hundred kilopascals. The measurement that actually matters is usually a few kilopascals of differential across a filter or a coil, and that sits close to the floor of what a general-purpose industrial transmitter can resolve.</p>
 <h2>Process Conditions in HVAC and Chilled Water Systems</h2>
 <p>Most HVAC pressure measurements run in the low hundreds of kilopascals, where a transmitter with a wide range wastes almost all of its resolution on pressures the loop will never reach. Differential pressure across filters and coils is often only a few kilopascals, which places the measurement close to the noise floor of a general-purpose industrial transmitter.</p>
-<p>Air trapped in a wet leg produces a slowly changing offset that looks like sensor drift and is frequently misdiagnosed as a failed instrument. Glycol mixtures and corrosion inhibitors attack unsuitable elastomer seals, producing a slow leak at the process connection rather than a sudden failure.</p>
-<h2>Start From the Process, Not the Datasheet</h2>
-<p>The range printed on a datasheet is a measurement capability, not a recommendation for the application. The working point of the process, its normal fluctuation band and its worst-case excursion together define what the transmitter actually has to do.</p>
-<p>A useful rule is to place the normal operating pressure in the middle third of the selected range. That keeps resolution usable at the low end and leaves headroom for the peaks that every process produces but few drawings record.</p>
-<p>Overpressure capability deserves separate attention. A transmitter that is accurate at nominal pressure but permanently shifted after a single spike is not suitable, however good its steady-state specification looks.</p>
-<h2>Range, Overpressure and the Cost of Headroom</h2>
-<p>Selecting a range that is too wide degrades resolution and makes a small but real pressure change invisible. Selecting one that is too tight trades that resolution for a shorter service life.</p>
-<p>Where the process includes pump start-up, valve closure or thermal expansion, the peak pressure rather than the steady pressure should drive the range decision. A safety factor of 1.5 on the peak is a practical starting point for most liquid systems.</p>
-<p>The same consideration applies to spare instruments held in the warehouse, which are often specified once and reused for a different duty later.</p>
-<h2>What Fails in Practice</h2>
-<p>Oversized ranges make a genuine filter loading trend invisible until the coil is already fouled. Air trapped in a wet leg produces a slowly changing offset that looks like sensor drift and is frequently misdiagnosed as a failed instrument. Glycol mixtures and corrosion inhibitors attack unsuitable elastomer seals, producing a slow leak at the process connection rather than a sudden failure.</p>
-<p>Select a low-range transmitter or a dedicated differential unit sized to the actual operating band, not to the piping pressure rating. Fit proper vent and drain valves on both legs so commissioning can remove air before the loop is closed. Confirm seal compatibility with the actual glycol concentration and inhibitor package used on site.</p>
-<h2>Wetted Materials and the Process Connection</h2>
-<p>The diaphragm and the process connection see the medium first. Material selection follows the chemistry of the process, its temperature and its concentration, in that order of importance.</p>
-<p>Thread type affects both sealing reliability and maintenance time. A connection that needs a specific sealant or a precise torque is a recurring source of leaks in plants where maintenance staff rotate.</p>
-<p>The same consideration applies to spare instruments held in the warehouse, which are often specified once and reused for a different duty later.</p>
-<h2>Output, Supply and Electrical Environment</h2>
-<p>The output signal should match what the control system already accepts. Adding a signal converter to accommodate an unusual output adds a failure point and a calibration step.</p>
-<p>Supply voltage tolerance matters in plants with long cable runs, where the voltage at the transmitter can be noticeably lower than at the panel.</p>
-<p>Instrument selection in this area is usually reviewed once every few years, so the decision tends to outlive the person who made it.</p>
-<h2>A Practical Specification Checklist</h2>
-<p>Write down the medium, the normal and maximum pressure, the temperature at the diaphragm, the required accuracy, the output signal, the supply, the process connection, the electrical connection and the area classification.</p>
-<p>If any of those nine items is unknown, the specification is not finished. Filling them in before ordering is cheaper than correcting them after commissioning.</p>
-<p>Local ambient conditions inside an enclosure can differ substantially from the weather data used at the design stage.</p>
-<h2>Specifications of the Instrument Discussed</h2>
-<table class="xp-spec"><caption>Key specifications, SHC40 Differential Pressure Transmitter</caption><tbody><tr><th scope="row">Measuring range</th><td>0 ~ 20 kPa ... 5 MPa</td></tr><tr><th scope="row">Pressure type</th><td>Differential pressure</td></tr><tr><th scope="row">Supply voltage</th><td>24 VDC, 12 VDC</td></tr><tr><th scope="row">Output signal</th><td>4-20 mA, 1-5 V, 0-5 V, 0-10 V</td></tr><tr><th scope="row">Accuracy</th><td>0.1, 0.25, 0.5 %FS optional</td></tr><tr><th scope="row">Compensation temperature</th><td>-10 ~ 70 degC</td></tr><tr><th scope="row">Working temperature</th><td>-20 ~ 85 degC</td></tr><tr><th scope="row">Process connection</th><td>C1 M20x1.5 / C2 G1/2 / C3 NPT1/2</td></tr><tr><th scope="row">Protection class</th><td>IP65</td></tr><tr><th scope="row">Wetted material</th><td>304 SS thread, 316L SS sensor</td></tr><tr><th scope="row">Long-term stability</th><td>+/-0.2 %FS/year</td></tr><tr><th scope="row">Overload capacity</th><td>150 %FS</td></tr></tbody></table>
-<p>The alternative considered here is the SHC10D Miniature Pressure Transmitter, which is often specified alongside the SHC40 Differential Pressure Transmitter where the duty spans two different protection concepts or two different pressure ranges.</p>
-<table class="xp-spec"><caption>Key specifications, SHC10D Miniature Pressure Transmitter</caption><tbody><tr><th scope="row">Measuring range</th><td>-100 kPa ... 0~100 kPa ... 100 MPa</td></tr><tr><th scope="row">Pressure type</th><td>Gauge, absolute, sealed gauge</td></tr><tr><th scope="row">Supply voltage</th><td>24 VDC, 12 VDC</td></tr><tr><th scope="row">Output signal</th><td>4-20 mA, 1-5 V, 0-5 V, 0-10 V, 0.5-4.5 V</td></tr><tr><th scope="row">Accuracy</th><td>0.1, 0.25, 0.5 %FS optional</td></tr><tr><th scope="row">Compensation temperature</th><td>-10 ~ 70 degC</td></tr><tr><th scope="row">Working temperature</th><td>-20 ~ 85 degC</td></tr><tr><th scope="row">Process connection</th><td>C1 G1/4 / C2 NPT1/4 / C3 PT1/4 / C4 M12x1.5 / C5 7/16-20UNF</td></tr><tr><th scope="row">Protection class</th><td>IP65, IP67</td></tr><tr><th scope="row">Wetted material</th><td>304 SS thread, 316L SS sensor</td></tr><tr><th scope="row">Long-term stability</th><td>+/-0.2 %FS/year</td></tr><tr><th scope="row">Overload capacity</th><td>150 %FS</td></tr></tbody></table>
-<h2>Where This Measurement Is Used</h2>
-<p>Typical installation points include chilled water loops, AHU coil circuits, boiler and chiller plant, district heating substations. The same instrument type is usually specified across all of them within one plant, which keeps spares and calibration procedures consistent.</p>
-<h2>Selection Criteria at a Glance</h2>
-<table class="xp-spec"><caption>Decision points for SHC40 Differential Pressure Transmitter</caption><tbody><tr><th scope="row">Process risk</th><td>Oversized ranges make a genuine filter loading trend invisible until the coil is already fouled.</td></tr><tr><th scope="row">Mitigation</th><td>Select a low-range transmitter or a dedicated differential unit sized to the actual operating band, not to the piping pressure rating.</td></tr><tr><th scope="row">Recommended range</th><td>Working pressure in the middle third of span, with 1.5x headroom on the highest repeatable peak</td></tr><tr><th scope="row">Wetted parts</th><td>304 SS thread, 316L SS sensor</td></tr><tr><th scope="row">Electrical protection</th><td>IP65</td></tr></tbody></table>
-<h2>Frequently Asked Questions</h2>
-<h3>What range should I choose if the working pressure fluctuates widely?</h3><p>Size the range on the highest repeatable peak, then confirm that the normal operating point still falls within the middle third of the span. If both conditions cannot be met, a transmitter with a wider turndown or a higher overpressure rating is the better answer than a compromise on either end.</p>
-<h3>Is a higher accuracy class always worth the extra cost?</h3><p>Only where the measured pressure is used for control or billing. For indication and alarm duty, long-term stability usually matters more than the accuracy figure printed on the certificate.</p>
-<h3>Should I specify the process connection before or after the diaphragm material?</h3><p>Material first. The connection can often be adapted with a fitting, but a diaphragm that is chemically wrong cannot be corrected without replacing the instrument.</p>
-<h2>Products for this application</h2>
-<ul class="xp-related">
-<li><a href="/product/shc42-micro-differential-pressure-transmitter/">SHC42 Micro Differential Pressure Transmitter</a> &mdash; Aluminium alloy body, -100 kPa to 600 kPa, M10 ports, IP65.</li>
-<li><a href="/product/shc40-differential-pressure-transmitter/">SHC40 Differential Pressure Transmitter</a> &mdash; All-stainless, 0-20 kPa to 5 MPa, 20 MPa static pressure, 4-20 mA.</li>
-<li><a href="/product/cydk-6d-differential-pressure-switch/">CYDK-6D Differential Pressure Switch</a> &mdash; Setpoint contact output for filter and flow alarm duty, adjustable switching point.</li>
-</ul>
-<p>Full range: <a href="/product-category/pressure-measurement/differential-pressure/">differential pressure range</a>.</p>
-<h2>Related reading</h2>
-<ul class="xp-related"><li><a href="/articles/installing-pressure-transmitters-in-power-generation-mounting/">Installing Pressure Transmitters in Power Generation: Mounting, Impulse Lines and Grounding</a></li><li><a href="/articles/installing-pressure-transmitters-in-pharmaceutical-and-bioprocess/">Installing Pressure Transmitters in Pharmaceutical and Bioprocess Service: Mounting, Impulse Lines and Grounding</a></li></ul>
-<h2>Specify from your process conditions</h2>
-<p>Send the medium, measuring range, temperature, process connection, output signal and quantity. Our engineers return a model code, lead time and price within one business day (Mon-Sat, 08:30-18:00 GMT+8).</p>
-<p style="margin:18px 0 0"><a href="/contact-us/?model=SHC42%20Micro%20Differential%20Pressure%20Transmitter" style="display:inline-block;background:#0b2239;color:#fff;padding:13px 22px;border-radius:9px;text-decoration:none;font-weight:600;font-size:14px">Request a quotation</a>&nbsp;&nbsp;<a href="https://wa.me/8615529283736?text=Hello%20XASHC%2C%20I%20need%20a%20quotation%20for%20SHC42%20Micro%20Differential%20Pressure%20Transmitter" target="_blank" rel="noopener nofollow" style="display:inline-block;border:1px solid #0b2239;color:#0b2239;padding:12px 20px;border-radius:9px;text-decoration:none;font-weight:600;font-size:14px">WhatsApp</a></p>
-<p style="font-size:13px;color:#5b6674;margin-top:10px">Or email <a href="mailto:shc-sensor@foxmail.com">shc-sensor@foxmail.com</a> &middot; +86 155 2928 3736</p>
-<h2>Fault finding quick reference</h2>
-<table>
-<thead><tr><th>Symptom</th><th>Most likely cause</th><th>First check</th></tr></thead>
+<p>The medium is usually treated water or a glycol mixture at 4 to 12 degC, so high temperature is not the problem. The problems are air, glycol and a building that is occupied while the work is being done.</p>
+<h2>Ranging for Kilopascals, Not for Piping Rating</h2>
+<p>The commonest HVAC specification error is a transmitter ranged to the piping pressure rating. A 1.6 MPa rated line running at 350 kPa rarely needs more than a 600 kPa range, and a filter drop of 8 kPa on a 1 MPa span is a fraction of a percent of full scale, which is below what most instruments resolve repeatably.</p>
+<p>Start from the smallest pressure the loop has to detect, not the largest it could survive. On a filter application with a 5 to 25 kPa working band, a 100 kPa differential range gives usable resolution and still tolerates a blocked filter or a pump dead-head.</p>
+<p>Overpressure does matter on the static side, where a chiller start or a valve closure can push both legs well above the operating point. A differential transmitter with a high static pressure rating and a low differential range handles both conditions at once, which is why the range and the static rating have to be specified separately.</p>
+<h2>Filter and Coil Differential Pressure</h2>
+<p>Filter differential pressure is the one HVAC measurement that pays for itself, because it tells you when to change a filter instead of on a calendar. The signal is small, it changes slowly over weeks, and the whole value of the measurement is in resolving a trend of a few kilopascals.</p>
+<p>A <a href="/product/shc42-micro-differential-pressure-transmitter/">micro-differential transmitter</a> ranged at a few hundred kilopascals or below is the right instrument for this duty, because its full scale is close to the band of interest. A standard process transmitter with a 1 MPa range will show a filter change as a number that barely moves.</p>
+<p>Coil differential pressure is the same measurement with a different purpose: a rising drop across a coil means fouling or air, and a falling drop means a bypass or a valve that is not opening. Both are trends, and both need the low range.</p>
+<p>Where the signal only has to trip an alarm, a <a href="/product/cydk-6d-differential-pressure-switch/">differential pressure switch</a> with an adjustable setpoint does the job for a fraction of the cost of a transmitter plus a controller input.</p>
+<h2>Air in Wet Legs and How to Vent It</h2>
+<p>A wet leg is a vertical impulse line full of water, and it works only while it stays full. Air entering one leg changes the static head on that side and produces a differential offset that drifts slowly, looks exactly like sensor drift, and gets diagnosed as a failed instrument more often than any other HVAC fault.</p>
+<p>The fix is mechanical, not electronic. Fit vent and drain valves on both legs at the highest point, and commission the loop by filling and venting before the transmitter is zeroed. A transmitter zeroed with air in one leg will read wrong from the day it is commissioned.</p>
+<p>After any drain-down, filter change or pump service, the legs have to be refilled and vented again, and the zero checked. That step is the one most often skipped, and it accounts for most of the differential readings that are quietly wrong for months.</p>
+<h2>Chilled Water, Glycol and Seal Compatibility</h2>
+<p>316L on a stainless diaphragm handles treated water and glycol without difficulty. The part that fails is the elastomer seal, and it fails slowly: glycol mixtures with corrosion inhibitors attack an unsuitable seal until it weeps at the process connection, and the leak is small enough to be ignored until it stains the insulation.</p>
+<p>Confirm seal compatibility against the actual glycol concentration and inhibitor package used on site, not against the generic "water" column of a compatibility table. A 30 percent propylene glycol loop with a nitrite inhibitor is a different chemical environment from plain chilled water.</p>
+<p>Thread choice matters here for a mundane reason: HVAC work is done in plant rooms where access is poor and the fitter is often working overhead. A connection that needs a precise torque in that position is a leak waiting to happen, and the flat-face or O-ring sealed variants are easier to get right.</p>
+<h2>District Heating Substations and Boiler Plant</h2>
+<p>A district heating substation is where the HVAC range assumption breaks. Primary side pressure can reach 1.6 MPa at 110 degC or more, and the secondary side stays at a few hundred kilopascals, so one instrument type cannot cover both.</p>
+<p>On the primary side the transmitter needs the pressure range and the temperature at the diaphragm checked separately, because a standard compensation band of -10 to 70 degC is exceeded by the medium even when the ambient is cool. A cooling coil or a standoff on the impulse line solves it more cheaply than a high-temperature transmitter.</p>
+<p>Boiler plant is closer to HVAC duty, but the feedwater line carries the same trap as the steam side of a plant: a transmitter that is correct in winter can drift in summer when the load drops and the line temperature falls out of the compensated band.</p>
+<p>On the primary side the 1.6 MPa static requirement is outside what a low-range HVAC differential will carry, so that loop is normally a <a href="/product/shc1151-3051-capacitance-smart-transmitter/">SHC1151/3051 capacitance transmitter</a>. The secondary side stays on the low-range differential, and the two are not interchangeable.</p>
+<h2>What Fails in HVAC Service</h2>
+<p>Oversized ranges make a genuine filter loading trend invisible until the coil is already fouled. That is not an instrument failure at all, but it is the most expensive failure in the list, because the fouled coil shows up as a comfort complaint in a building instead of as a maintenance ticket.</p>
+<p>Air trapped in a wet leg produces a slowly changing offset that looks like sensor drift and is frequently misdiagnosed as a failed instrument. The check is a physical one: vent both legs, refill, and see whether the zero returns.</p>
+<p>Glycol mixtures and corrosion inhibitors attack unsuitable elastomer seals, producing a slow leak at the process connection rather than a sudden failure. The tell is a damp thread or a crust of dried inhibitor, not an error code.</p>
+<p>The fourth common fault is a zero that will not hold after a chiller shutdown, which is almost always unequal condensate or unequal water levels in the two legs rather than anything inside the transmitter.</p>
+<h2>Static Pressure, Supply and the BMS Interface</h2>
+<p>The output should match what the building management system already accepts. In HVAC the controller is often a BMS input card expecting 0-10 V or 4-20 mA, and adding a converter in a plant room adds a device that nobody will maintain.</p>
+<p>Where the controller is a small packaged unit or a VAV terminal, a <a href="/product/shc10d-miniature-pressure-transmitter/">miniature transmitter</a> with a 0.5-4.5 V ratiometric output and a G1/4 or NPT1/4 connection fits the space and the input card without adapters.</p>
+<p>Supply voltage tolerance matters more than it looks in a plant room. A 24 VDC loop run across a building can arrive at the transmitter well below 24 V, and a two-wire transmitter that is marginal at the panel will be unreliable at the far end of the riser.</p>
+<p>Enclosure rating is usually IP65 and that is adequate for a plant room. It is not adequate on a cooling tower deck or anywhere a hose is used, where IP67 or better is the practical minimum.</p>
+<h2>SHC40 and SHC10D Specifications</h2>
+<table class="xp-spec">
+<caption>Key specifications, SHC40 Differential Pressure Transmitter</caption>
 <tbody>
-<tr><td>Zero drifts but span is correct</td><td>Fill fluid partly vaporised or diaphragm stressed</td><td>Check diaphragm temperature against the fill-fluid limit</td></tr>
-<tr><td>Reading spikes when a pump starts</td><td>Air in the impulse line, or a loose cable entry</td><td>Bleed the lines, check the connector and strain relief</td></tr>
-<tr><td>Reading reads low and moves slowly</td><td>Impulse line partly blocked by process deposit</td><td>Open the root valve, purge the tapping, check the slope</td></tr>
-<tr><td>Differential zero shifts after a steam shutdown</td><td>Condensate levels unequal in the two legs</td><td>Refill both legs, verify pots are at the same height</td></tr>
-<tr><td>Output pinned at 3.6 mA or 21 mA</td><td>Loop supply, wiring or a saturated range</td><td>Measure loop voltage at the transmitter terminals</td></tr>
+<tr>
+<th scope="row">Measuring range</th>
+<td>0 ~ 20 kPa &#8230; 5 MPa</td>
+</tr>
+<tr>
+<th scope="row">Pressure type</th>
+<td>Differential pressure</td>
+</tr>
+<tr>
+<th scope="row">Supply voltage</th>
+<td>24 VDC, 12 VDC</td>
+</tr>
+<tr>
+<th scope="row">Output signal</th>
+<td>4-20 mA, 1-5 V, 0-5 V, 0-10 V</td>
+</tr>
+<tr>
+<th scope="row">Accuracy</th>
+<td>0.1, 0.25, 0.5 %FS optional</td>
+</tr>
+<tr>
+<th scope="row">Compensation temperature</th>
+<td>-10 ~ 70 degC</td>
+</tr>
+<tr>
+<th scope="row">Working temperature</th>
+<td>-20 ~ 85 degC</td>
+</tr>
+<tr>
+<th scope="row">Process connection</th>
+<td>C1 M20x1.5 / C2 G1/2 / C3 NPT1/2</td>
+</tr>
+<tr>
+<th scope="row">Protection class</th>
+<td>IP65</td>
+</tr>
+<tr>
+<th scope="row">Wetted material</th>
+<td>304 SS thread, 316L SS sensor</td>
+</tr>
+<tr>
+<th scope="row">Long-term stability</th>
+<td>+/-0.2 %FS/year</td>
+</tr>
+<tr>
+<th scope="row">Overload capacity</th>
+<td>150 %FS</td>
+</tr>
 </tbody>
 </table>
-<h2>Models used in this application</h2>
-<ul>
-<li><a href="/product/shc30-industrial-pressure-transmitter/">SHC30 Industrial Pressure Transmitter</a></li>
-<li><a href="/product/shc16-flush-diaphragm-pressure-transmitter/">SHC16 Flush Diaphragm Pressure Transmitter</a></li>
-<li><a href="/product/shc1151-3051-capacitance-smart-transmitter/">SHC1151/3051 Capacitance Smart Transmitter</a></li>
-</ul></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>
+<p>The SHC10D miniature transmitter is used where the plant room leaves no space: coil and control valve differentials inside fan coil units, and static pressure across a filter bank where the two tapping points sit close together.</p>
+<table class="xp-spec">
+<caption>Key specifications, SHC10D Miniature Pressure Transmitter</caption>
+<tbody>
+<tr>
+<th scope="row">Measuring range</th>
+<td>-100 kPa &#8230; 0~100 kPa &#8230; 100 MPa</td>
+</tr>
+<tr>
+<th scope="row">Pressure type</th>
+<td>Gauge, absolute, sealed gauge</td>
+</tr>
+<tr>
+<th scope="row">Supply voltage</th>
+<td>24 VDC, 12 VDC</td>
+</tr>
+<tr>
+<th scope="row">Output signal</th>
+<td>4-20 mA, 1-5 V, 0-5 V, 0-10 V, 0.5-4.5 V</td>
+</tr>
+<tr>
+<th scope="row">Accuracy</th>
+<td>0.1, 0.25, 0.5 %FS optional</td>
+</tr>
+<tr>
+<th scope="row">Compensation temperature</th>
+<td>-10 ~ 70 degC</td>
+</tr>
+<tr>
+<th scope="row">Working temperature</th>
+<td>-20 ~ 85 degC</td>
+</tr>
+<tr>
+<th scope="row">Process connection</th>
+<td>C1 G1/4 / C2 NPT1/4 / C3 PT1/4 / C4 M12x1.5 / C5 7/16-20UNF</td>
+</tr>
+<tr>
+<th scope="row">Protection class</th>
+<td>IP65, IP67</td>
+</tr>
+<tr>
+<th scope="row">Wetted material</th>
+<td>304 SS thread, 316L SS sensor</td>
+</tr>
+<tr>
+<th scope="row">Long-term stability</th>
+<td>+/-0.2 %FS/year</td>
+</tr>
+<tr>
+<th scope="row">Overload capacity</th>
+<td>150 %FS</td>
+</tr>
+</tbody>
+</table>
+<h2>Frequently Asked Questions</h2>
+<h3>How low a differential range can I use before noise becomes a problem?</h3>
+<p>Judge it against the smallest change you need to see, not against the instrument. If a filter needs 2 kPa of trend resolution, a 100 kPa range with 0.5 percent accuracy resolves about 0.5 kPa, which is adequate. A 20 kPa range does the same job with more margin, provided the static rating still covers the loop.</p>
+<h3>Why does the differential reading not return to zero when the pump stops?</h3>
+<p>Almost always unequal water levels or trapped air in the two legs, because a differential transmitter zeroed with unequal legs keeps that offset forever. Vent, refill both legs to the same height, then re-zero. If the offset persists after that, the transmitter is the second suspect and not the first.</p>
+<h3>Is a higher accuracy class worth the extra cost for filter monitoring?</h3>
+<p>Not usually. Filter monitoring is a trend measurement, so repeatability and long-term stability matter more than the certificate figure. A 0.5 percent instrument with a low range and stable zero beats a 0.1 percent instrument with a range ten times too wide.</p>
+<h3>Should the process connection be specified before or after the seal material?</h3>
+<p>Seal material first where glycol is involved. A connection can be adapted with a fitting, but a seal that swells in the inhibitor package cannot be corrected without draining the loop.</p>
+<h3>Can one transmitter cover both the primary and secondary side of a substation?</h3>
+<p>Only if the primary pressure is low enough. Primary side pressure and temperature usually exceed the differential unit's static rating and compensated band, so the two sides are normally specified separately.</p>
+<h2>Fault Finding in HVAC and Chilled Water</h2>
+<table class="xp-spec">
+<caption>Fault finding, chilled water and HVAC service</caption>
+<tbody>
+<tr>
+<th scope="row">Differential zero will not hold after a shutdown</th>
+<td>Unequal water level or trapped air in the two legs. Vent, refill both legs to the same height, then re-zero before touching the instrument.</td>
+</tr>
+<tr>
+<th scope="row">Reading drifts slowly and looks like sensor drift</th>
+<td>Air in a wet leg changing the static head on one side. Check the highest vent point first; a genuine sensor drift is far rarer.</td>
+</tr>
+<tr>
+<th scope="row">Filter reading barely moves as the filter loads</th>
+<td>Range too wide for the band. A few kilopascals on a 1 MPa span is not a visible change. Replace with a low-range differential unit.</td>
+</tr>
+<tr>
+<th scope="row">Damp thread or white crust at the connection</th>
+<td>Inhibitor attacking the seal. Confirm seal compatibility against the actual glycol and inhibitor package, then reseal.</td>
+</tr>
+<tr>
+<th scope="row">Output pinned at 3.6 mA or 21 mA</th>
+<td>Loop supply, wiring, or a saturated range. Measure loop voltage at the terminals before replacing anything.</td>
+</tr>
+<tr>
+<th scope="row">Coil drop falls instead of rising</th>
+<td>Bypass open or a valve not opening, not a filter problem. Check the valve position before the instrument.</td>
+</tr>
+</tbody>
+</table>
+<h2>Models for this service</h2>
+<ul class="xp-related">
+<li><a href="/product/shc40-differential-pressure-transmitter/">SHC40 Differential Pressure Transmitter</a> &mdash; All-stainless, 0-20 kPa to 5 MPa, 20 MPa static pressure, 4-20 mA.</li>
+<li><a href="/product/shc42-micro-differential-pressure-transmitter/">SHC42 Micro Differential Pressure Transmitter</a> &mdash; Aluminium alloy body, -100 kPa to 600 kPa, M10 ports, IP65.</li>
+<li><a href="/product/shc10d-miniature-pressure-transmitter/">SHC10D Miniature Pressure Transmitter</a> &mdash; Compact body for packaged units and terminal boxes, G1/4 or NPT1/4, 0.5-4.5 V output option.</li>
+<li><a href="/product/cydk-6d-differential-pressure-switch/">CYDK-6D Differential Pressure Switch</a> &mdash; Setpoint contact output for filter and flow alarm duty, adjustable switching point.</li>
+<li><a href="/product/shc1151-3051-capacitance-smart-transmitter/">SHC1151/3051 Capacitance Smart Transmitter</a> &mdash; For substation and plant-level measurements where the static rating has to cover the primary side.</li>
+</ul>
+<p>The choice between a differential and a gauge reference for these loops is set out in <a href="/articles/gauge-absolute-or-differential-choosing-the-reference-for-hvac-and/">this article on choosing the reference for HVAC measurements</a>. For technical selection assistance, contact XASHC at <a href="mailto:shc-sensor@foxmail.com">shc-sensor@foxmail.com</a> or +86 155 2928 3736.</p></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>

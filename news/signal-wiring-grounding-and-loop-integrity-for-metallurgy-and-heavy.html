@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Signal Wiring, Grounding and Loop Integrity for Metallurgy and Heavy Industry — XASHC</title><meta name="description" content="Most intermittent readings in Metallurgy and Heavy Industry trace back to the loop rather than the sensor, and a few wiring decisions made at installation deter"><link rel="canonical" href="https://shcsensors.com/articles/signal-wiring-grounding-and-loop-integrity-for-metallurgy-and-heavy/"><style>body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2933;line-height:1.65;background:#fff}
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Signal Wiring, Grounding and Loop Integrity for Metallurgy and Heavy Industry — XASHC</title><meta name="description" content="In a steel mill the wiring problem is not the sea air, it is the 6 kV drives twenty metres away, the welding sets on the same tray, and the steel structure that"><link rel="canonical" href="https://shcsensors.com/articles/signal-wiring-grounding-and-loop-integrity-for-metallurgy-and-heavy/"><style>body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2933;line-height:1.65;background:#fff}
 .wrap{max-width:900px;margin:0 auto;padding:0 20px}
 header{border-bottom:1px solid #e3e7ec;padding:18px 0;margin-bottom:8px}
 header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
@@ -20,75 +20,92 @@ footer{margin-top:56px;border-top:1px solid #e3e7ec;padding:24px 0 40px;font-siz
 .faq dt{font-weight:600;font-size:15px;margin:16px 0 6px;color:#0f1c2b}
 .faq dd{margin:0;font-size:14.5px;color:#3d4a58}
 a{color:#0b5cad}
-</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-24.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / Signal Wiring, Grounding and Loop Integrity for Metallurgy and Heavy Industry</p><h1>Signal Wiring, Grounding and Loop Integrity for Metallurgy and Heavy Industry</h1><p class="meta">Published 2026-12-20</p><article><p class="xp-lead">Most intermittent readings in Metallurgy and Heavy Industry trace back to the loop rather than the sensor, and a few wiring decisions made at installation determine whether those faults appear in the first month or never.</p>
-<h2>Process Conditions in Metallurgy and Heavy Industry</h2>
-<p>Heavy industry combines high pressure, high ambient temperature, vibration and dust in one installation. Equipment is often repaired in place, so the transmitter must tolerate rough handling and a contaminated environment.</p>
-<p>Vibration fatigue cracks the weld at a rigid process connection. Dust ingress through a damaged cable gland causes intermittent short circuits that appear as random full-scale readings.</p>
-<h2>Two-Wire Loops and What They Tolerate</h2>
-<p>A standard 4-20 mA transmitter shares one pair of wires for power and signal, which means the loop voltage available at the transmitter depends on the supply, the loop resistance and the cable length.</p>
-<p>The minimum operating voltage of the transmitter plus the voltage dropped across the sense resistor must leave enough headroom at the instrument terminals. In a long run with a 250 ohm resistor this is rarely a problem, but it becomes one when an indicator and a recorder are wired in series.</p>
-<p>Checking the actual terminal voltage with the loop in service takes a minute at commissioning and prevents a class of faults that otherwise appear only when the plant is at full load.</p>
-<h2>Shielding, Grounding and the Single-Point Rule</h2>
-<p>The cable shield should be connected at one end only. Connecting both ends creates a ground loop, and the resulting current induces exactly the noise the shield was meant to exclude.</p>
-<p>Which end to ground depends on the installation. In most plants the shield is grounded at the control panel end and left floating at the transmitter, with the floating end insulated and taped.</p>
-<p>Where the transmitter is mounted on an earthed structure and the housing is internally connected to the shield terminal, the shield becomes grounded at both ends through the structure. That detail is worth checking on the actual instrument before assuming the panel-end convention applies.</p>
-<h2>What Fails in Practice</h2>
-<p>Vibration fatigue cracks the weld at a rigid process connection. Dust ingress through a damaged cable gland causes intermittent short circuits that appear as random full-scale readings. Cooling water scale insulates the diaphragm and slows the response until the reading no longer tracks the process.</p>
-<p>Mount with a vibration-isolating bracket and route the cable with a drip loop. Specify a robust die-cast housing with a sealed gland for dusty plant areas. For cooling water, plan a periodic flush of the sensing port as part of routine maintenance.</p>
-<h2>Segregating Signals From Power and Drives</h2>
-<p>Variable frequency drives and contactor coils are the two most common sources of induced noise on instrument cables in industrial plants.</p>
-<p>Signal cables should not share a tray with motor feeds, and where they must cross, they should cross at right angles rather than run parallel.</p>
-<p>A field-mounted transmitter with a local display is also an antenna for anything switching nearby, so a metal housing bonded to earth is worth more than an extra filter in the panel.</p>
-<p>Instrument selection in this area is usually reviewed once every few years, so the decision tends to outlive the person who made it.</p>
-<h2>Intrinsically Safe and Explosion-Proof Circuits</h2>
-<p>An intrinsically safe loop depends on the barrier, the cable parameters and the instrument being treated as a single system. Changing one element without checking the others invalidates the certification.</p>
-<p>Cable capacitance and inductance limits are not theoretical; long runs in a hazardous area can exceed them, and the installation then no longer matches the certificate.</p>
-<p>Explosion-proof installations follow different rules, where the integrity of the enclosure and the sealing of the conduit are the governing requirements rather than energy limitation.</p>
-<p>Spare parts availability over a ten-year horizon is a legitimate selection criterion and is often ignored until the first failure.</p>
-<h2>Commissioning Checks Worth Doing Once</h2>
-<p>Verify the loop current at zero, mid-scale and full-scale with a meter in series, not only by reading the control system display.</p>
-<p>Check the polarity of every connection and the continuity of the shield before the loop is energised. Most reversed-polarity events are found after the fact, when the reading sits at zero and the fault is blamed on the instrument.</p>
-<p>Record the as-left loop current at each point. It becomes the baseline for the next verification and turns a vague complaint about drifting readings into a measurable change.</p>
-<p>Instrument selection in this area is usually reviewed once every few years, so the decision tends to outlive the person who made it.</p>
-<h2>Specifications of the Instrument Discussed</h2>
-<table class="xp-spec"><caption>Key specifications, SHC30 Industrial Pressure Transmitter</caption><tbody><tr><th scope="row">Measuring range</th><td>-100 kPa ... 0~1 kPa ... 100 MPa</td></tr><tr><th scope="row">Pressure type</th><td>Gauge, absolute, sealed gauge</td></tr><tr><th scope="row">Supply voltage</th><td>24 VDC, 12 VDC</td></tr><tr><th scope="row">Output signal</th><td>4-20 mA, 1-5 V, 0-5 V, 0-10 V</td></tr><tr><th scope="row">Accuracy</th><td>0.1, 0.25, 0.5 %FS optional</td></tr><tr><th scope="row">Compensation temperature</th><td>-10 ~ 70 degC</td></tr><tr><th scope="row">Working temperature</th><td>-20 ~ 85 degC</td></tr><tr><th scope="row">Process connection</th><td>C1 M20x1.5 / C2 G1/2 / C3 NPT1/2</td></tr><tr><th scope="row">Protection class</th><td>IP65</td></tr><tr><th scope="row">Housing material</th><td>Die-cast aluminium, low copper</td></tr><tr><th scope="row">Wetted material</th><td>304 SS thread, 316L SS sensor</td></tr><tr><th scope="row">Long-term stability</th><td>+/-0.2 %FS/year</td></tr></tbody></table>
-<p>The alternative considered here is the SHC20/21 Explosion-proof Pressure Transmitter, which is often specified alongside the SHC30 Industrial Pressure Transmitter where the duty spans two different protection concepts or two different pressure ranges.</p>
-<table class="xp-spec"><caption>Key specifications, SHC20/21 Explosion-proof Pressure Transmitter</caption><tbody><tr><th scope="row">Measuring range</th><td>-100 kPa ... 0~20 kPa ... 100 MPa</td></tr><tr><th scope="row">Pressure type</th><td>Gauge, absolute, sealed gauge</td></tr><tr><th scope="row">Supply voltage</th><td>24 VDC, 12 VDC</td></tr><tr><th scope="row">Output signal</th><td>4-20 mA, 1-5 V, 0-5 V, 0-10 V</td></tr><tr><th scope="row">Accuracy</th><td>0.1, 0.25, 0.5 %FS optional</td></tr><tr><th scope="row">Compensation temperature</th><td>-10 ~ 70 degC</td></tr><tr><th scope="row">Working temperature</th><td>-20 ~ 85 degC</td></tr><tr><th scope="row">Process connection</th><td>C1 M20x1.5 / C2 G1/2 / C3 NPT1/2</td></tr><tr><th scope="row">Protection class</th><td>IP68</td></tr><tr><th scope="row">Wetted material</th><td>304 SS thread, 316L SS sensor</td></tr><tr><th scope="row">Long-term stability</th><td>+/-0.2 %FS/year</td></tr><tr><th scope="row">Overload capacity</th><td>150 %FS</td></tr></tbody></table>
-<h2>Where This Measurement Is Used</h2>
-<p>Typical installation points include rolling mill hydraulics, furnace cooling water, ladle handling, compressed air headers. The same instrument type is usually specified across all of them within one plant, which keeps spares and calibration procedures consistent.</p>
-<h2>Selection Criteria at a Glance</h2>
-<table class="xp-spec"><caption>Decision points for SHC30 Industrial Pressure Transmitter</caption><tbody><tr><th scope="row">Process risk</th><td>Vibration fatigue cracks the weld at a rigid process connection.</td></tr><tr><th scope="row">Mitigation</th><td>Mount with a vibration-isolating bracket and route the cable with a drip loop.</td></tr><tr><th scope="row">Recommended range</th><td>Working pressure in the middle third of span, with 1.5x headroom on the highest repeatable peak</td></tr><tr><th scope="row">Wetted parts</th><td>304 SS thread, 316L SS sensor</td></tr><tr><th scope="row">Electrical protection</th><td>IP65</td></tr></tbody></table>
-<h2>Frequently Asked Questions</h2>
-<h3>Should the cable shield be grounded at the transmitter or at the control panel?</h3><p>Ground it at one end only. In most plants that means the control panel end, with the transmitter end insulated, unless the instrument housing already bonds the shield to earth through its mounting.</p>
-<h3>Why does my 4-20 mA reading drop when the plant runs at full load?</h3><p>That pattern usually indicates insufficient loop voltage. Long cable runs, additional series loads or a supply at the low end of its tolerance reduce the voltage at the transmitter terminals below its minimum operating value.</p>
-<h3>Can I use the same cable tray for instrument and power cables?</h3><p>It is better not to. Where separation is impossible, use a metal divider or separate conduit, and cross power cables at right angles rather than running parallel to them.</p>
-<h2>Products for this application</h2>
-<ul class="xp-related">
-<li><a href="/product/shc20-21-explosion-proof-pressure-transmitter/">SHC20/21 Explosion-proof Pressure Transmitter</a> &mdash; All-welded stainless body, Exd IIC T6 and Exia IIC T6 certified, IP68, -100 kPa to 100 MPa.</li>
-<li><a href="/product/shc500-digital-pressure-gauge/">SHC500 Digital Pressure Gauge</a> &mdash; Battery-powered, -100 kPa to 100 MPa, 5-digit LCD, 3.6 V lithium battery, stainless steel port.</li>
-<li><a href="/product/shc10-general-purpose-pressure-transmitter/">SHC10 General Purpose Pressure Transmitter</a> &mdash; All-stainless diffused silicon sensor, -100 kPa to 100 MPa, 4-20 mA or voltage output, IP65.</li>
+</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-25.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / Signal Wiring, Grounding and Loop Integrity for Metallurgy and Heavy Industry</p><h1>Signal Wiring, Grounding and Loop Integrity for Metallurgy and Heavy Industry</h1><p class="meta">Published 2026-12-20</p><article><p class="xp-lead">In a steel mill the wiring problem is not the sea air, it is the 6 kV drives twenty metres away, the welding sets on the same tray, and the steel structure that makes every earth connection part of one enormous loop. A transmitter that is electrically correct on the bench becomes an antenna in the plant, and the fault shows up as a reading that is right at shift start and wrong when the mill is at full load.</p>
+
+<h2>The Electrical Environment Comes First</h2>
+<p>Before choosing a cable or a shield termination, describe the electrical environment around the loop: which drives share the tray, how far the run is, whether the structure between the transmitter and the panel carries welding return current, and whether the loop is single-ended or isolated.</p>
+<p>Most mill wiring faults that get blamed on the instrument are one of three things: a ground loop through the steel structure, capacitive coupling from a drive cable in a parallel run, or a loop voltage that was adequate before a second indicator was added. None of them is fixed by replacing the transmitter.</p>
+
+<h2>Ground Loops Through Steel Structures</h2>
+<p>In a mill, the transmitter bracket, the impulse piping, the cable tray and the panel are all welded or bolted into the same structure. When the shield is grounded at both ends, the potential difference between two points on that structure — a few tens of millivolts, more during a welding operation — drives a current through the shield.</p>
+<p>That current does not damage anything. It couples into the signal pair, and on a 4-20 mA loop where one display count is about 16 microamps, a few microamps of coupled noise is a visible fluctuation.</p>
+<p>The remedy is the single-point shield rule, plus a deliberate decision about which end. In a mill the panel end is usually the better choice, because the panel earth bar is a known reference and the field end is where the welding current flows.</p>
+
+<h2>Cable Routing Past Drives and Contactors</h2>
+<p>Three rules, and they are worth more than any filter:</p>
+<ul>
+<li>Signal cable does not share a tray with motor or drive output cable. Where there is no alternative, a steel divider between them is better than nothing.</li>
+<li>Cross at right angles. A parallel run of even two metres couples far more than a crossing at 90 degrees.</li>
+<li>Keep the loop pair twisted to the terminal, not just in the cable. An untwisted tail of 300 mm at the gland is enough to pick up switching transients from a contactor coil nearby.</li>
 </ul>
-<p>Full range: <a href="/product-category/pressure-measurement/pressure-transmitters/">pressure transmitter range</a>.</p>
-<h2>Related reading</h2>
-<ul class="xp-related"><li><a href="/articles/explosion-protection-and-ingress-ratings-for-metallurgy-and-heavy/">Explosion Protection and Ingress Ratings for Metallurgy and Heavy Industry Installations</a></li><li><a href="/articles/installing-pressure-transmitters-in-power-generation-mounting/">Installing Pressure Transmitters in Power Generation: Mounting, Impulse Lines and Grounding</a></li></ul>
-<h2>Specify from your process conditions</h2>
-<p>Send the medium, measuring range, temperature, process connection, output signal and quantity. Our engineers return a model code, lead time and price within one business day (Mon-Sat, 08:30-18:00 GMT+8).</p>
-<p style="margin:18px 0 0"><a href="/contact-us/?model=SHC20/21%20Explosion-proof%20Pressure%20Transmitter" style="display:inline-block;background:#0b2239;color:#fff;padding:13px 22px;border-radius:9px;text-decoration:none;font-weight:600;font-size:14px">Request a quotation</a>&nbsp;&nbsp;<a href="https://wa.me/8615529283736?text=Hello%20XASHC%2C%20I%20need%20a%20quotation%20for%20SHC20/21%20Explosion-proof%20Pressure%20Transmitter" target="_blank" rel="noopener nofollow" style="display:inline-block;border:1px solid #0b2239;color:#0b2239;padding:12px 20px;border-radius:9px;text-decoration:none;font-weight:600;font-size:14px">WhatsApp</a></p>
-<p style="font-size:13px;color:#5b6674;margin-top:10px">Or email <a href="mailto:shc-sensor@foxmail.com">shc-sensor@foxmail.com</a> &middot; +86 155 2928 3736</p>
-<h2>Fault finding quick reference</h2>
-<table>
-<thead><tr><th>Symptom</th><th>Most likely cause</th><th>First check</th></tr></thead>
+<p>Contactors and solenoid valves are the second source. A suppression RC or a diode across the coil is a five-minute job that removes a class of faults from the whole plant, not just from one loop.</p>
+
+<h2>When the Shield Must Be Grounded at Both Ends</h2>
+<p>There is a legitimate case for both-end grounding: where the cable run is long enough that the shield's own impedance at high frequency makes single-point grounding ineffective, and where the interference is radio frequency rather than low-frequency ground current. In a mill this applies to runs near large drives with high switching frequency.</p>
+<p>The engineering answer in that case is not to simply connect both ends. It is to use a shielded twisted pair with a drain wire, bond the shield to the enclosure at both ends through a proper gland or clamp, and ensure the two enclosures are already bonded by a low-impedance path so the shield carries no power-frequency current. If the two ends are not equipotential, both-end grounding is a fault, not a fix.</p>
+
+<h2>Thermal Limits on Cable and Terminal Block</h2>
+<p>Near a furnace, a caster or a hot slab run, the cable and the terminal block see radiant heat that the ambient temperature figure does not describe. Standard PVC cable softens and the terminal block creeps; the connection loosens slowly and the fault appears as an intermittent reading months later.</p>
+<p>Two measures: route the cable out of the radiation field, or use a high-temperature cable and a ceramic or thermoset terminal block. Where neither is practical, a length of flexible conduit with an air gap and a reflective wrap is a cheap and effective compromise.</p>
+
+<h2>Loop Resistance in Long Mill Runs</h2>
+<p>The arithmetic is the same as anywhere else but the distances are large: supply voltage minus the transmitter minimum minus the sense resistor must cover the cable drop at 20 mA. Copper at 1.0 mm² is about 18 ohm per kilometre per conductor; a 500 m run is therefore roughly 18 ohm in the loop, or 0.36 V at full scale — small.</p>
+<p>The failure comes from additions. A recorder in series adds 100 to 250 ohm. Two additions and the loop sits at the edge of its budget, and the symptom is a reading that is correct at mid-scale and clipped at the top. Measure the terminal voltage at 20 mA, not at 12 mA, and the cause is obvious in a minute.</p>
+
+<h2>Isolated Outputs and Signal Conditioners</h2>
+<p>Where a ground loop cannot be removed by routing, an isolated output or an isolator in the panel breaks the path electrically. That is a legitimate engineering answer, and it is also frequently used to hide a bonding problem that will reappear elsewhere.</p>
+<p>Use it deliberately: an isolator adds a device that needs power, calibration and maintenance, and in a hot electrical room it becomes the least reliable element in the loop. Prefer fixing the bonding and the routing first.</p>
+
+<h2>Testing a Loop While the Mill Is Running</h2>
+<p>Most mill loops cannot be shut down for testing, so the test procedure has to work live. In order: measure the terminal voltage at the transmitter with a meter that does not interrupt the loop; clamp a current meter around one conductor rather than breaking the circuit; compare the field reading against the control system value at two operating points; and only then consider injecting a signal.</p>
+<p>Recording those live readings as a baseline is what turns a later complaint about "drifting readings" into a measurable difference. Without a baseline, every argument about drift becomes an opinion.</p>
+
+<h2>Specifications: SHC30 and SHC1151/3051</h2>
+<table class="xp-spec">
+<caption>Key specifications, SHC30 Industrial Pressure Transmitter</caption>
 <tbody>
-<tr><td>Zero drifts but span is correct</td><td>Fill fluid partly vaporised or diaphragm stressed</td><td>Check diaphragm temperature against the fill-fluid limit</td></tr>
-<tr><td>Reading spikes when a pump starts</td><td>Air in the impulse line, or a loose cable entry</td><td>Bleed the lines, check the connector and strain relief</td></tr>
-<tr><td>Reading reads low and moves slowly</td><td>Impulse line partly blocked by process deposit</td><td>Open the root valve, purge the tapping, check the slope</td></tr>
-<tr><td>Differential zero shifts after a steam shutdown</td><td>Condensate levels unequal in the two legs</td><td>Refill both legs, verify pots are at the same height</td></tr>
-<tr><td>Output pinned at 3.6 mA or 21 mA</td><td>Loop supply, wiring or a saturated range</td><td>Measure loop voltage at the transmitter terminals</td></tr>
+<tr><th scope="row">Housing</th><td>Die-cast aluminium, low copper; IP65 with correct gland</td></tr>
+<tr><th scope="row">Wetted material</th><td>304 SS thread, 316L SS sensor</td></tr>
+<tr><th scope="row">Supply / output</th><td>24 VDC or 12 VDC; 4-20 mA, 1-5 V, 0-5 V, 0-10 V</td></tr>
+<tr><th scope="row">Accuracy</th><td>0.1, 0.25, 0.5 %FS optional</td></tr>
+<tr><th scope="row">Working temperature</th><td>-20~85 degC; compensation -10~70 degC</td></tr>
 </tbody>
 </table>
-<h2>Models used in this application</h2>
+<table class="xp-spec">
+<caption>Key specifications, SHC1151/3051 Capacitance Smart Transmitter</caption>
+<tbody>
+<tr><th scope="row">Measurement</th><td>Differential pressure; gauge by configuration</td></tr>
+<tr><th scope="row">Static rating</th><td>Selected to cover the high-side line pressure</td></tr>
+<tr><th scope="row">Output</th><td>4-20 mA with digital communication over the loop</td></tr>
+<tr><th scope="row">Duty</th><td>Cooling water and filter differentials, furnace and caster circuits</td></tr>
+</tbody>
+</table>
+
+<h2>Frequently Asked Questions</h2>
+<h3>Why does the reading fluctuate only when a particular drive runs?</h3>
+<p>Coupling from the drive output cable. The pair is picking up the switching transient, usually because the run is parallel for a few metres or because the tail at the gland is untwisted. Separation and crossing angle fix more cases than filtering.</p>
+<h3>Can I ground the shield at the transmitter because the housing is earthed anyway?</h3>
+<p>The housing being earthed is exactly why you should not also ground the shield there. The shield then carries the potential difference between the two earth points. Bond the housing, insulate the shield at that end.</p>
+<h3>Is an isolator the right answer to a noisy loop?</h3>
+<p>It is a valid answer when the run must pass through a bad electrical area and rerouting is impossible. It is the wrong first answer, because it adds a powered device to a hot electrical room and leaves the underlying bonding problem in place.</p>
+<h3>Why is the reading clipped at the top of the range?</h3>
+<p>Loop voltage at 20 mA. Either the supply is low, the cable is long, or a recorder was added in series. Measure the terminal voltage at full output and compare it with the transmitter minimum.</p>
+
+<h2>Fault Finding in a Mill Electrical Environment</h2>
+<table>
+<caption>Symptom to cause in metallurgy and heavy industry</caption>
+<tbody>
+<tr><th scope="row">Noise correlated with a specific drive</th><td>Capacitive coupling in a parallel cable run</td><td>Check tray separation and crossing; verify twisted pair to the terminal</td></tr>
+<tr><th scope="row">Offset that appears during welding nearby</th><td>Ground current through the shield from welding return</td><td>Verify single-point shield; check that welding return does not use the tray</td></tr>
+<tr><th scope="row">Intermittent drops in hot locations</th><td>Terminal creep or cable insulation softening</td><td>Inspect the block and conductor insulation; use high-temperature cable</td></tr>
+<tr><th scope="row">Reading correct at mid-scale, clipped at top</th><td>Insufficient loop voltage at 20 mA</td><td>Measure terminal voltage at full output; remove series loads or raise supply</td></tr>
+<tr><th scope="row">Reading changes with plant load, not with process</th><td>Common-mode shift from a shared earth path</td><td>Check equipotential bonding between panel and field; consider an isolated output</td></tr>
+</tbody>
+</table>
+
+<h2>Models for this service</h2>
 <ul>
-<li><a href="/product/shc30-industrial-pressure-transmitter/">SHC30 Industrial Pressure Transmitter</a></li>
-<li><a href="/product/shc16-flush-diaphragm-pressure-transmitter/">SHC16 Flush Diaphragm Pressure Transmitter</a></li>
-<li><a href="/product/shc1151-3051-capacitance-smart-transmitter/">SHC1151/3051 Capacitance Smart Transmitter</a></li>
-</ul></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>
+<li><a href="/product/shc30-industrial-pressure-transmitter/">SHC30 Industrial Pressure Transmitter</a> — die-cast aluminium body, IP65, 4-20 mA, the general mill-duty unit.</li>
+<li><a href="/product/shc1151-3051-capacitance-smart-transmitter/">SHC1151/3051 Capacitance Smart Transmitter</a> — differential duty on cooling water and filter circuits where the static rating must cover line pressure.</li>
+</ul>
+<p>Where the plant area is also classified, the enclosure side is in <a href="/articles/explosion-protection-and-ingress-ratings-for-metallurgy-and-heavy/">explosion protection and ingress ratings for metallurgy and heavy industry</a>. The same wiring logic offshore is in <a href="/articles/signal-wiring-grounding-and-loop-integrity-for-marine-and-offshore/">signal wiring for marine and offshore</a>, and in slurry plants in <a href="/articles/signal-wiring-grounding-and-loop-integrity-for-mining-and-slurry/">signal wiring in mining and slurry service</a>. Installation practice for the mechanical side is in <a href="/articles/installing-pressure-transmitters-by-industry/">installing pressure transmitters by industry</a>. Full range under <a href="/product-category/pressure-measurement/">pressure measurement</a>.</p></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>

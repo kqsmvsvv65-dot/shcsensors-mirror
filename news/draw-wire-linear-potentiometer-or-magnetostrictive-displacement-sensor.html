@@ -1,5 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Draw-Wire, Linear Potentiometer or Magnetostrictive: Choosing a Displacement Sensor — XASHC</title><meta name="description" content="Three sensor families cover most linear position work, and they differ in what they tolerate rather than in
-what they measure. Stroke, linearity, ingress protec"><link rel="canonical" href="https://shcsensors.com/articles/draw-wire-linear-potentiometer-or-magnetostrictive-displacement-sensor/"><style>body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2933;line-height:1.65;background:#fff}
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Draw-Wire, Linear Potentiometer or Magnetostrictive: Choosing a Displacement Sensor — XASHC</title><meta name="description" content="Three sensor families cover most linear position work, and they differ in what they tolerate rather than in what they measure. Stroke, linearity, ingress protec"><link rel="canonical" href="https://shcsensors.com/articles/draw-wire-linear-potentiometer-or-magnetostrictive-displacement-sensor/"><style>body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2933;line-height:1.65;background:#fff}
 .wrap{max-width:900px;margin:0 auto;padding:0 20px}
 header{border-bottom:1px solid #e3e7ec;padding:18px 0;margin-bottom:8px}
 header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
@@ -21,94 +20,90 @@ footer{margin-top:56px;border-top:1px solid #e3e7ec;padding:24px 0 40px;font-siz
 .faq dt{font-weight:600;font-size:15px;margin:16px 0 6px;color:#0f1c2b}
 .faq dd{margin:0;font-size:14.5px;color:#3d4a58}
 a{color:#0b5cad}
-</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-24.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / Draw-Wire, Linear Potentiometer or Magnetostrictive: Choosing a Displacement Sensor</p><h1>Draw-Wire, Linear Potentiometer or Magnetostrictive: Choosing a Displacement Sensor</h1><p class="meta">Published 2026-12-20</p><article><p class="xp-lead">Three sensor families cover most linear position work, and they differ in what they tolerate rather than in
-what they measure. Stroke, linearity, ingress protection, mounting attitude and the interface to the control system decide the
-choice. This note compares draw-wire, conductive-plastic potentiometer and magnetostrictive designs on those five points, using
-the ranges we build from 75 mm to 3000 mm.</p>
-
-<h2>Three principles, three failure modes</h2>
-<p>A draw-wire sensor pulls a stainless cable from a spring-loaded drum and reads drum rotation. It measures long strokes in a
-short body and tolerates large mounting offsets, but the cable is a wear item and must not be side-loaded across an edge.</p>
-<p>A conductive-plastic potentiometer - the rod or slider type - wipes a resistive film with a contact. Linearity is high, output
-is a simple ratiometric voltage, and there is no warm-up. The contact film wears with cycling, so life is quoted in strokes
-rather than years, and the film is the part that limits resolution in high-vibration service.</p>
-<p>A magnetostrictive sensor times a torsional pulse along a waveguide to a moving magnet. There is no contact between the
-sensing element and the position marker, so there is nothing to wear. Resolution and repeatability are the best of the three,
-the price is a supply requirement and a shorter maximum stroke.</p>
-
-<h2>Stroke and over-travel</h2>
-<p>Stroke is the usable measuring length; both rod-type potentiometers and draw-wire units we build add a 4 mm buffer at each
-end. That buffer is not measuring range - it is the mechanical allowance that stops the wiper or the cable from being driven
-against a hard stop when the machine over-travels. Size the sensor so the working stroke sits inside the electrical stroke with
-at least a few millimetres of margin at both ends.</p>
-<p>Available electrical strokes: 75 mm to 3000 mm on the SHCF slider type, 75 mm to 1250 mm on the SHCL rod type. Draw-wire units
-cover longer travels in a compact housing because the cable is stored on a drum.</p>
-
-<h2>Linearity: the number to read carefully</h2>
-<p>Linearity is quoted against full stroke, so the same percentage means different things at different lengths. The SHCF is
-0.05 % to 0.02 %FS; over a 3000 mm stroke, 0.02 %FS is 0.6 mm. The SHCL is 0.05 % to 0.04 %FS; over 1250 mm, 0.04 %FS is
-0.5 mm. The magnetostrictive SHCM-C is specified differently - linearity ≤0.05 %FS, repeatability ≤0.0005 %FS and resolution
-≤0.001 %FS - and it is the repeatability figure that matters for a closed-loop positioning axis, because the loop corrects
-absolute error but cannot correct scatter.</p>
-
-<h2>Ingress protection and mounting attitude</h2>
-<p>The SHCF is IP54 as supplied and reaches IP57 when mounted with the slider facing down, so condensate and wash water drain
-away from the film instead of pooling on it. The SHCL rod type is IP67 and needs no particular attitude. For outdoor or
-washdown machines, IP67 is the practical minimum; for a machine guard inside a dry enclosure, IP54 is sufficient and cheaper.</p>
-<p>Mechanical alignment is where installations fail. The SHCF accepts up to 10 mm of alignment error at the ball joint, which
-means the sensor does not have to be perfectly parallel to the motion. The SHCL requires the rod to be centred within 0.5 mm at
-the ball joint. A design that cannot hold half a millimetre should use the slider type or a draw-wire unit, not the rod.</p>
-
-<h2>Speed, cycling and life</h2>
-<p>Both potentiometer families are rated to 10 m/s maximum operating speed. In practice the limit is not the film but the
-mechanics of the connection: a fast-moving machine with a rigid coupling transmits shock into the wiper. Where the axis runs
-continuously - a servo press cycling every two seconds, a test rig - the contactless magnetostrictive design removes the wear
-question entirely, and the higher unit price is repaid in uptime.</p>
-
-<h2>Interface to the control system</h2>
-<p>Potentiometer output is a ratiometric voltage that follows the excitation, typically 0 to 10 V or 0 to 5 V, and is read
-directly by an analogue input. Magnetostrictive sensors are active: the SHCM-C runs from 15 to 24 VDC and offers 0 to 5 V,
-0 to 10 V, 0 to 20 mA, 4 to 20 mA or RS485. Choose 4 to 20 mA where the cable run is long or the input is a current loop, and
-RS485 where several axes report to one controller and the position is needed as a number rather than a voltage.</p>
-
+</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-25.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / Draw-Wire, Linear Potentiometer or Magnetostrictive: Choosing a Displacement Sensor</p><h1>Draw-Wire, Linear Potentiometer or Magnetostrictive: Choosing a Displacement Sensor</h1><p class="meta">Published 2026-12-20</p><article><p class="xp-lead">Three sensor families cover most linear position work, and they differ in what they tolerate rather than in what they measure. Stroke, linearity, ingress protection, mounting attitude and the interface to the control system decide the choice. This note compares draw-wire, conductive-plastic potentiometer and magnetostrictive designs on those five points, using the ranges we build from 75 mm to 3000 mm.</p>
+<h2>Three Principles, Three Failure Modes</h2>
+<p>A draw-wire sensor pulls a stainless cable from a spring-loaded drum and reads drum rotation. It measures long strokes in a short body and tolerates large mounting offsets, but the cable is a wear item and must not be side-loaded across an edge.</p>
+<p>A conductive-plastic potentiometer — the rod or slider type — wipes a resistive film with a contact. Linearity is high, output is a simple ratiometric voltage, and there is no warm-up. The contact film wears with cycling, so life is quoted in strokes rather than years, and the film is the part that limits resolution in high-vibration service.</p>
+<p>A magnetostrictive sensor times a torsional pulse along a waveguide to a moving magnet. There is no contact between the sensing element and the position marker, so there is nothing to wear. Resolution and repeatability are the best of the three, the price is a supply requirement and a shorter maximum stroke.</p>
+<h2>Stroke, Over-travel and the Buffer Nobody Uses</h2>
+<p>Stroke is the usable measuring length; both rod-type potentiometers and draw-wire units we build add a 4 mm buffer at each end. That buffer is not measuring range — it is the mechanical allowance that stops the wiper or the cable from being driven against a hard stop when the machine over-travels.</p>
+<p>Size the sensor so the working stroke sits inside the electrical stroke with at least a few millimetres of margin at both ends. A sensor installed to use its full electrical stroke has no margin left for a machine that overshoots once, and the damage is not covered by any accuracy figure.</p>
+<p>Available electrical strokes: 75 mm to 3000 mm on the <a href="/product/shcf-displacement-sensor/">SHCF slider type</a>, 75 mm to 1250 mm on the <a href="/product/shcl-displacement-sensor/">SHCL rod type</a>. Draw-wire units cover longer travels in a compact housing because the cable is stored on a drum.</p>
+<h2>Linearity: The Number to Read Carefully</h2>
+<p>Linearity is quoted against full stroke, so the same percentage means different things at different lengths. The SHCF is 0.05 % to 0.02 %FS; over a 3000 mm stroke, 0.02 %FS is 0.6 mm. The SHCL is 0.05 % to 0.04 %FS; over 1250 mm, 0.04 %FS is 0.5 mm.</p>
+<p>That is why the stroke length belongs in the accuracy conversation. A specification written as 0.05 %FS looks precise, and on a 75 mm sensor it is 0.04 mm, while on a 3000 mm sensor the same headline figure would be 1.5 mm. Ask for the figure in millimetres at the stroke you are buying.</p>
+<p>The <a href="/product/shcm-c-magnetostrictive-position-sensor/">SHCM-C magnetostrictive sensor</a> is specified differently: linearity ≤0.05 %FS, repeatability ≤0.0005 %FS and resolution ≤0.001 %FS. The separate repeatability figure is the one that matters on a closed-loop axis.</p>
+<h2>Repeatability Is What a Closed Loop Actually Needs</h2>
+<p>A closed loop corrects absolute error and cannot correct scatter. If the axis returns to a commanded position and the sensor reports a value that varies by 0.2 mm between identical approaches, the loop will hunt, and no amount of tuning removes a measurement that is not repeatable.</p>
+<p>Open-loop indication is the opposite case. A display that is 1 mm off in absolute terms but always the same 1 mm is perfectly usable for an operator who stops the machine by eye, and paying for 0.0005 %FS repeatability in that application buys nothing.</p>
+<p>So the question to ask first is not how accurate the sensor is but what the control system does with the number. Closed loop wants repeatability; open loop wants linearity; a trend or a limit switch wants neither.</p>
+<h2>Ingress Protection and Mounting Attitude</h2>
+<p>The SHCF is IP54 as supplied and reaches IP57 when mounted with the slider facing down, so condensate and wash water drain away from the film instead of pooling on it. The SHCL rod type is IP67 and needs no particular attitude. For outdoor or washdown machines, IP67 is the practical minimum; for a machine guard inside a dry enclosure, IP54 is sufficient and cheaper.</p>
+<p>The attitude requirement is a real constraint on the mechanical design, not a note in the manual. A slider sensor that must face down may not fit where the machine builder intended to put it, and discovering that at installation is how sensors end up mounted sideways with a splash guard that traps water.</p>
+<h2>Alignment: the Half-Millimetre Problem</h2>
+<p>Mechanical alignment is where installations fail. The SHCF accepts up to 10 mm of alignment error at the ball joint, which means the sensor does not have to be perfectly parallel to the motion. The SHCL requires the rod to be centred within 0.5 mm at the ball joint.</p>
+<p>Half a millimetre is achievable on a machined bracket and difficult on a welded frame that is stress-relieved by the sun. The honest engineering answer is to choose the sensor that matches the tolerance the machine can actually hold: a design that cannot hold half a millimetre should use the slider type or a draw-wire unit, not the rod.</p>
+<p>A draw-wire unit is the most forgiving of the three on alignment, because the cable can leave the housing at an angle. It is forgiving up to the point where the cable rubs the exit bushing, which is where its life is decided.</p>
+<h2>Speed, Cycling and Life</h2>
+<p>Both potentiometer families are rated to 10 m/s maximum operating speed. In practice the limit is not the film but the mechanics of the connection: a fast-moving machine with a rigid coupling transmits shock into the wiper.</p>
+<p>Where the axis runs continuously — a servo press cycling every two seconds, a test rig — the contactless magnetostrictive design removes the wear question entirely, and the higher unit price is repaid in uptime. Where the axis moves a few times a shift, a potentiometer will outlive the machine.</p>
+<p>The cycling argument is easy to get wrong in both directions. A plant that buys magnetostrictive sensors for every axis pays for capability it never uses; a plant that fits potentiometers to a two-second cycle replaces them on a schedule and calls it maintenance.</p>
+<h2>Cable Exit, Guide Pulleys and Draw-Wire Service Life</h2>
+<p>A draw-wire cable fails at the exit bushing, not in the middle. Every stroke drags the cable across the same point at the same angle, and abrasive dust collects there. The result is a frayed cable that eventually snaps, usually during a production run.</p>
+<p>A guide pulley that keeps the cable aligned with the travel direction extends life more than any other single change, and it is cheap compared with the downtime. Where the cable must run at an angle, the pulley is mandatory rather than optional.</p>
+<p>Two more habits matter: keep the cable out of the path of chips and coolant, and never let the cable retract freely — the spring is designed to keep tension, not to absorb a snap-back at full speed.</p>
+<h2>Interface to the Control System</h2>
+<p>Potentiometer output is a ratiometric voltage that follows the excitation, typically 0 to 10 V or 0 to 5 V, and is read directly by an analogue input. Ratiometric means the reading is a ratio of the excitation, so a stable supply removes the temperature error in the film before it reaches the controller.</p>
+<p>Magnetostrictive sensors are active: the SHCM-C runs from 15 to 24 VDC and offers 0 to 5 V, 0 to 10 V, 0 to 20 mA, 4 to 20 mA or RS485. Choose 4 to 20 mA where the cable run is long or the input is a current loop, and RS485 where several axes report to one controller and the position is needed as a number rather than a voltage.</p>
 <h2>Frequently Asked Questions</h2>
 <h3>Can a potentiometer sensor be used on a machine that vibrates?</h3>
-<p>Yes, if the mounting is rigid and the wiper is not asked to carry load. Vibration becomes a problem when the sensor body
-moves relative to the measured axis, which shows up as noise at the stroke ends. A contactless sensor removes the wiper wear
-but not the mounting problem.</p>
+<p>Yes, if the mounting is rigid and the wiper is not asked to carry load. Vibration becomes a problem when the sensor body moves relative to the measured axis, which shows up as noise at the stroke ends. A contactless sensor removes the wiper wear but not the mounting problem.</p>
 <h3>How long does a draw-wire cable last?</h3>
-<p>Life depends on stroke length, speed and how well the cable exits the housing. The failure mode is abrasion at the exit
-bushing, so a guide pulley that keeps the cable aligned with the travel direction extends life more than any other single
-change.</p>
+<p>Life depends on stroke length, speed and how well the cable exits the housing. The failure mode is abrasion at the exit bushing, so a guide pulley that keeps the cable aligned with the travel direction extends life more than any other single change.</p>
 <h3>Why is the magnetostrictive stroke limited?</h3>
-<p>The waveguide carries a timing pulse whose attenuation grows with length. Our SHCM-C covers the strokes used in hydraulic
-cylinder and press position feedback; beyond that, a draw-wire unit is the practical option.</p>
+<p>The waveguide carries a timing pulse whose attenuation grows with length. Our SHCM-C covers the strokes used in hydraulic cylinder and press position feedback; beyond that, a draw-wire unit is the practical option.</p>
 <h3>Which output should I choose for a PLC analogue card?</h3>
-<p>4 to 20 mA if the card accepts current, because it is immune to voltage drop in the cable and self-indicates a broken wire
-at 0 mA. Use 0 to 10 V only where the card has no current input.</p>
-
-<h2>Products for this application</h2>
-<ul class="xp-related"><li><a href="/product/shcf-displacement-sensor/">SHCF Displacement Sensor</a> &mdash; Slider type, 75 mm to 3000 mm stroke, 0.05 to 0.02 %FS linearity, IP54, IP57 slider down.</li><li><a href="/product/shcl-displacement-sensor/">SHCL Displacement Sensor</a> &mdash; Rod type, 75 mm to 1250 mm stroke, 0.05 to 0.04 %FS, IP67, 0.5 mm centring.</li><li><a href="/product/shcm-c-magnetostrictive-position-sensor/">SHCM-C Magnetostrictive Position Sensor</a> &mdash; Contactless, resolution 0.001 %FS, 15 to 24 VDC, 4-20 mA or RS485.</li></ul>
-<p>Full range: <a href="/product-category/motion-force/displacement-sensors/">displacement sensor range</a>.</p>
-<h2>Related reading</h2>
-<ul class="xp-related"><li><a href="/articles/load-cell-capacity-accuracy-and-mounting-in-weighing-systems/">Load Cells in Weighing Systems: Capacity, Accuracy Class and Mounting</a></li><li><a href="/articles/pt100-temperature-transmitters-two-wire-loops-and-exia-selection/">Pt100 Temperature Transmitters: Two-Wire Loops, Head Mounting and Ex ia Selection</a></li></ul>
-<h2>Specify from your process conditions</h2>
-<p>Send the medium, measuring range, temperature, process connection, output signal and quantity. Our engineers return a model code, lead time and price within one business day (Mon-Sat, 08:30-18:00 GMT+8).</p>
-<p style="margin:18px 0 0"><a href="/contact-us/?model=SHCF%20Displacement%20Sensor" style="display:inline-block;background:#0b2239;color:#fff;padding:13px 22px;border-radius:9px;text-decoration:none;font-weight:600;font-size:14px">Request a quotation</a>&nbsp;&nbsp;<a href="https://wa.me/8615529283736?text=Hello%20XASHC%2C%20I%20need%20a%20quotation%20for%20SHCF%20Displacement%20Sensor" target="_blank" rel="noopener nofollow" style="display:inline-block;border:1px solid #0b2239;color:#0b2239;padding:12px 20px;border-radius:9px;text-decoration:none;font-weight:600;font-size:14px">WhatsApp</a></p>
-<p style="font-size:13px;color:#5b6674;margin-top:10px">Or email <a href="mailto:shc-sensor@foxmail.com">shc-sensor@foxmail.com</a> &middot; +86 155 2928 3736</p>
-<h2>Fault finding quick reference</h2>
-<table>
-<thead><tr><th>Symptom</th><th>Most likely cause</th><th>First check</th></tr></thead>
+<p>4 to 20 mA if the card accepts current, because it is immune to voltage drop in the cable and self-indicates a broken wire at 0 mA. Use 0 to 10 V only where the card has no current input.</p>
+<h3>Does linearity tell me the positioning accuracy of the machine?</h3>
+<p>No. Machine accuracy combines the sensor, the mechanics and the control loop. The sensor contributes linearity and repeatability; backlash, compliance and thermal growth in the machine usually contribute more.</p>
+<h2>Fault Finding in Linear Position Measurement</h2>
+<table class="xp-spec">
+<caption>Fault finding, draw-wire, potentiometer and magnetostrictive position sensors</caption>
 <tbody>
-<tr><td>Zero drifts with temperature</td><td>Mounting torque or creep in the load path</td><td>Re-check mounting, re-calibrate at working temperature</td></tr>
-<tr><td>Reading low under load</td><td>Mechanical bypass through piping, cable or stops</td><td>Check that the load passes only through the cell</td></tr>
-<tr><td>Reading unstable at standstill</td><td>Flexible foundation or vibration</td><td>Check base stiffness and isolation</td></tr>
-<tr><td>Large hysteresis on unloading</td><td>Overload history or a damaged element</td><td>Review overload events, replace the cell</td></tr>
+<tr>
+<th scope="row">Reading noisy or jumping at the ends of the stroke</th>
+<td>Shock at the mechanical stop, or the sensor body moving relative to the axis. Check end buffers and mounting rigidity before the electronics.</td>
+</tr>
+<tr>
+<th scope="row">Reading drifts with temperature, span unchanged</th>
+<td>Potentiometer read as an absolute voltage instead of ratiometrically, or an unstable excitation supply. Read the ratio, not the voltage.</td>
+</tr>
+<tr>
+<th scope="row">Draw-wire cable frayed or broken near the housing</th>
+<td>Abrasion at the exit bushing, cable not aligned with travel. Fit a guide pulley and route the cable clear of chips and coolant.</td>
+</tr>
+<tr>
+<th scope="row">One band of the stroke reads erratically, rest is fine</th>
+<td>Local wear on the conductive film where the machine works most of the time. Move the working band, or change to a contactless sensor.</td>
+</tr>
+<tr>
+<th scope="row">Magnetostrictive reading drops out intermittently</th>
+<td>Supply below 15 VDC at the sensor, poor earthing, or the magnet outside the sensing band. Measure the supply at the sensor, not at the panel.</td>
+</tr>
+<tr>
+<th scope="row">Input reads a fixed value or zero regardless of position</th>
+<td>Broken 4-20 mA loop (0 mA), wrong range configured, or the analogue card set to voltage while the sensor outputs current.</td>
+</tr>
+<tr>
+<th scope="row">Axis hunts around the set point</th>
+<td>Repeatability, not accuracy, is the limit. Check coupling backlash and sensor mounting before retuning the loop.</td>
+</tr>
 </tbody>
 </table>
-<h2>Models used in this application</h2>
-<ul>
-<li><a href="/product/shc-6b-load-cell/">SHC-6B Bridge Load Cell (5-50 t)</a></li>
-<li><a href="/product/shc-w-load-cell/">SHC-W Miniature Load Cell (1-50 kg)</a></li>
-<li><a href="/product/tr700-weight-transmitter-for-din-rail/">TR700 Weight Transmitter for DIN Rail</a></li>
-</ul></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>
+<h2>Models for this service</h2>
+<ul class="xp-related">
+<li><a href="/product/shcf-displacement-sensor/">SHCF Displacement Sensor</a> &mdash; Slider type, 75 mm to 3000 mm stroke, 0.05 to 0.02 %FS linearity, IP54, IP57 with the slider facing down.</li>
+<li><a href="/product/shcl-displacement-sensor/">SHCL Displacement Sensor</a> &mdash; Rod type, 75 mm to 1250 mm stroke, 0.05 to 0.04 %FS, IP67, 0.5 mm centring at the ball joint.</li>
+<li><a href="/product/shcm-c-magnetostrictive-position-sensor/">SHCM-C Magnetostrictive Position Sensor</a> &mdash; Contactless, repeatability ≤0.0005 %FS, resolution ≤0.001 %FS, 15 to 24 VDC, 4-20 mA or RS485.</li>
+</ul>
+<p>The full range is listed under <a href="/product-category/motion-force/displacement-sensors/">displacement sensors</a>. Where the application measures force rather than position, the sizing logic is set out in <a href="/articles/load-cell-capacity-accuracy-and-mounting-in-weighing-systems/">load cells in weighing systems</a>. For a selection review, contact XASHC at <a href="mailto:shc-sensor@foxmail.com">shc-sensor@foxmail.com</a> or +86 155 2928 3736.</p></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>

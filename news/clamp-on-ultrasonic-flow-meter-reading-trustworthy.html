@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Clamp-On Ultrasonic Flow Meters: What Decides Whether the Reading Can Be Trusted — XASHC</title><meta name="description" content="A clamp-on ultrasonic meter is only as good as the pipe it is clamped to. Wall thickness, lining, coupling and a full pipe decide the result long before the ele"><link rel="canonical" href="https://shcsensors.com/articles/clamp-on-ultrasonic-flow-meter-reading-trustworthy/"><style>body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2933;line-height:1.65;background:#fff}
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Clamp-On Ultrasonic Flow Meters: What Decides Whether the Reading Can Be Trusted — XASHC</title><meta name="description" content="A clamp-on ultrasonic meter is the only flow instrument that can be installed without cutting the pipe, and that convenience is also the reason most of the bad "><link rel="canonical" href="https://shcsensors.com/articles/clamp-on-ultrasonic-flow-meter-reading-trustworthy/"><style>body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2933;line-height:1.65;background:#fff}
 .wrap{max-width:900px;margin:0 auto;padding:0 20px}
 header{border-bottom:1px solid #e3e7ec;padding:18px 0;margin-bottom:8px}
 header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
@@ -20,59 +20,87 @@ footer{margin-top:56px;border-top:1px solid #e3e7ec;padding:24px 0 40px;font-siz
 .faq dt{font-weight:600;font-size:15px;margin:16px 0 6px;color:#0f1c2b}
 .faq dd{margin:0;font-size:14.5px;color:#3d4a58}
 a{color:#0b5cad}
-</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-24.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / Clamp-On Ultrasonic Flow Meters: What Decides Whether the Reading Can Be Trusted</p><h1>Clamp-On Ultrasonic Flow Meters: What Decides Whether the Reading Can Be Trusted</h1><p class="meta">Published 2026-12-20</p><article><p class="xp-lead">A clamp-on ultrasonic meter is only as good as the pipe it is clamped to. Wall thickness, lining, coupling and a full pipe decide the result long before the electronics do.</p>
+</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-25.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / Clamp-On Ultrasonic Flow Meters: What Decides Whether the Reading Can Be Trusted</p><h1>Clamp-On Ultrasonic Flow Meters: What Decides Whether the Reading Can Be Trusted</h1><p class="meta">Published 2026-12-20</p><article><p class="xp-lead">A clamp-on ultrasonic meter is the only flow instrument that can be installed without cutting the pipe, and that convenience is also the reason most of the bad readings in the field come from it. The meter is measuring through the wall, so everything about the wall, the coupling and the profile becomes part of the measurement.</p>
 <h2>The Measurement Is a Time Difference</h2>
-<p>A transit-time meter sends a pulse diagonally across the pipe, once with the flow and once against it, and measures the difference in arrival time. That difference is proportional to the average velocity along the path. The technique is differential and balanced, which is why the accuracy figure is around ±1.0 % with linearity better than 0.5 % and repeatability better than 0.2 % on the better grades.</p>
-<p>Because the sound crosses the pipe wall twice, the meter must know the wall material and thickness, the lining material and thickness, and the fluid. Every one of those inputs is a place where a wrong number becomes a wrong flow rate.</p>
-
+<p>Two transducers sit on the outside of the pipe, one upstream and one downstream, and each fires a pulse through the wall and the liquid at the other. Sound travels faster with the flow than against it, and the difference in transit time is proportional to the average velocity along that path.</p>
+<p>The <a href="/product/tuf-f-fixed-clamp-on-ultrasonic-flow-meter/">TUF-F fixed clamp-on meter</a> works this way, with an accuracy of about ±1.0 %, linearity better than 0.5 % and repeatability better than 0.2 %. Repeatability is the figure that matters most in practice: a meter that repeats to 0.2 % but reads 2 % off can be corrected, whereas one that wanders cannot.</p>
+<p>Because the measurement is a time difference, it needs liquid in the path. Air, foam and solids scatter or block the signal, and the meter reports a fault rather than a wrong number, which is the better failure mode.</p>
 <h2>Pipe Data You Must Have Before Installing</h2>
-<p>Wall thickness is the most commonly guessed value and the most damaging. A DN100 steel pipe with 4 mm walls and one with 8 mm walls present very different acoustic paths; entering the wrong figure shifts the transducer spacing and biases the result. Measure it with an ultrasonic thickness gauge, or take it from the mill certificate.</p>
-<p>Lining matters just as much. Cement-lined ductile iron, epoxy-coated steel, rubber-lined pipes and plastic pipes all transmit sound differently, and some combinations make clamp-on measurement impractical. Where the lining is loose or unbonded, the signal is poor and no amount of gain will fix it.</p>
-
+<p>The meter calculates velocity from the transit time over a known path length inside a known bore. Get the bore wrong and every reading is wrong by the same proportion, silently.</p>
+<p>Four numbers go into the setup: outside diameter, wall thickness, liner thickness and liner material, plus the liquid's sound velocity. Wall thickness is where most installations go wrong, because it is entered from a drawing rather than measured. A pipe that has been in service for fifteen years is not the pipe on the drawing.</p>
+<p>Measure the wall with a gauge at the point where the transducers will sit. On a lined pipe, confirm whether the liner is bonded or loose: a loose liner blocks the signal entirely, and no amount of setup work will fix it.</p>
 <h2>Coupling, Spacing and Mounting Position</h2>
-<p>The transducers are coupled to the pipe surface with grease or a solid pad. Coupling quality changes with temperature and with time: a grease that works at 20 °C may run out of the joint at 60 °C. Solid couplants last longer but need a smoother surface.</p>
-<p>Spacing is set by the meter from the pipe data. The transducers must be on the same generatrix, at the calculated separation, with the pipe surface clean to bare metal. A corroded or painted surface adds an unknown layer to the acoustic path.</p>
-<p>Choose a location with a full pipe and at least ten diameters upstream and five downstream of any disturbance. Avoid the top of a horizontal line, where air collects, and avoid immediately downstream of a valve, strainer or pump.</p>
-
+<p>The transducers must be coupled to the pipe with grease, gel or a solid pad, and the coupling has to survive the pipe temperature. Couplant that dries out over a summer gives a reading that fades and then fails, which is often misdiagnosed as an electronics fault.</p>
+<p>Spacing between the two transducers is set by the meter from the pipe data. It has to be measured on the pipe, not estimated: an error of a few millimetres in spacing shows up as a percentage error in flow.</p>
+<p>Mount on the side of a horizontal pipe, roughly at three or four o'clock, so that the path stays in liquid and away from any gas pocket at the top and any sediment at the bottom. On a vertical pipe, upward flow is preferred, because a downward line may not run full.</p>
 <h2>Where Clamp-On Meters Fail</h2>
-<p>Air is the main enemy. Entrained bubbles scatter the signal, and a partially filled pipe may still produce a plausible reading at a fraction of the true flow. Vertical upward flow is the safest orientation; if the line must be horizontal, mount the transducers on the side rather than the top.</p>
-<p>Thick walls, high attenuation linings, and pipes larger than the specified range all reduce signal quality. Most meters report signal strength and signal-to-noise ratio, and those numbers should be recorded at commissioning and checked on every visit: a decline is the early warning of a failing coupling.</p>
-<p>Zero drift is the other silent error. With the pipe full and no flow, the meter should read zero; if it does not, the zero offset will be added to every reading.</p>
-
-<h2>Non-Invasive by Design, Not by Convenience</h2>
-<p>The real advantage of clamp-on measurement is that it can be installed on a live line with no shutdown and no wetted parts. That makes it the correct choice for verification work: comparing a permanently installed meter against a clamp-on reference, or measuring a temporary transfer without cutting the pipe.</p>
-<p>It is a weaker choice for custody transfer unless the installation is engineered — full pipe guaranteed, straight run available, wall thickness measured, and a proving method agreed. For permanent process control on a clean liquid in a known pipe, a full-bore meter usually delivers more stability per unit of cost.</p>
-
+<p>They fail at the wall, not in the electronics. Rust scale, thick paint, a rough casting surface and loose insulation all attenuate the signal. The installation manual calls for a clean, smooth band of bare metal, and the installations that disappoint are usually the ones where this was treated as a suggestion.</p>
+<p>They fail on lined and non-metallic pipes, where the liner or the pipe material itself does not carry sound the way the setup assumes. Plastic and composite pipe can work, but the sound velocity of the pipe material has to be entered correctly, and on some materials it is simply not practical.</p>
+<p>They fail on part-full pipes. A clamp-on meter cannot tell liquid from gas, so a line running at 60 % fill reads the velocity of whatever is in the path and reports a flow that is too high or too unstable to use. Gravity lines, pump suction headers and any line that can drain need a different technology.</p>
+<h2>Straight Run, Profile and the Limits of a Path Measurement</h2>
+<p>The transducers measure along one diagonal path, and the meter converts that path velocity into an average velocity using an assumption about the profile. That assumption is exactly what a short straight run destroys.</p>
+<p>Ten diameters upstream and five downstream is the usual requirement, and it is a requirement about the profile, not about the meter. After an elbow, a reducer or a half-closed valve, the fast fluid is on one side of the pipe and the slow fluid is on the other, and a single-path meter samples whichever side its transducers happen to be on.</p>
+<p>Rotating the transducer plane can help on a disturbed profile, and a two-path or multi-path meter averages across the pipe rather than sampling one chord. Both are worth considering on large pipe, where the straight run is expensive and the profile is never ideal.</p>
+<h2>Clamp-On, Insertion or Full Bore: What You Gain and Lose</h2>
+<p>Clamp-on buys installation without shutdown and costs accuracy and certainty. An insertion meter, such as the <a href="/product/lucb-flow-meter/">LUCB insertion turbine</a> at about ±2.5 %, still avoids a full spool piece but needs a tapping and a shut-down to fit, and it measures at one point in the profile just as a single-path ultrasonic does.</p>
+<p>A full-bore meter, such as a <a href="/product/lwgy-flow-meter/">turbine in the line</a>, puts the whole flow through the measuring element and is the most accurate of the three, at the cost of a spool piece, flanges and a shutdown.</p>
+<p>The honest ranking for a permanent installation is full bore first, insertion second, clamp-on third, with clamp-on winning outright wherever the pipe cannot be opened at all. For a survey, a verification or a temporary measurement, the ranking reverses: clamp-on is the only option that can be deployed in an hour.</p>
+<h2>Portable, Fixed and Verification Duty</h2>
+<p>The portable version exists for a different job than the fixed one. A portable clamp-on unit is carried between lines to check whether an installed meter is telling the truth, to balance flows across a plant, or to establish a baseline before a permanent instrument is bought.</p>
+<p>For that duty the requirement is not long-term stability but consistency: the same unit, the same pipe data and the same mounting position, used the same way each time. A portable meter used casually, with the wall thickness guessed and the spacing eyeballed, produces numbers that cannot be compared with anything.</p>
+<p>The fixed version is a permanent installation, and it needs what any permanent instrument needs: a stable mounting, protected cable routing, a power supply and a signal that goes somewhere. It also needs the coupling to be serviceable, because it will have to be renewed.</p>
 <h2>Open Channels Are a Different Problem</h2>
-<p>Flow in an open channel is derived from head, not from velocity. An ultrasonic level instrument measures the water surface in a flume or weir, and a conversion turns head into flow. The accuracy depends on the civil structure being intact and the approach flow being uniform; the instrument cannot detect a settled channel or a partly blocked flume.</p>
-
+<p>Flow in a partially filled channel is not a pipe measurement at all: the area of the flow changes with depth, so the instrument has to measure level and velocity, or level alone against a known flume geometry. A clamp-on pipe meter cannot do this, and a level-only instrument cannot do it either without the channel geometry.</p>
+<p>The <a href="/product/shccs-3-ultrasonic-open-channel-flow-meter/">SHCCS-3 open channel meter</a> is built for this case, combining level measurement with the flume or weir characteristic to give flow. It is a different instrument for a different question, and confusing the two is a common specification error on wastewater sites.</p>
+<h2>Non-Invasive by Design, Not by Convenience</h2>
+<p>The real argument for clamp-on is not that it is easy to install but that nothing touches the liquid. There is no wetted material to corrode, no port to leak, no obstruction to foul, and no interruption to production.</p>
+<p>That matters on aggressive chemicals, on hygienic lines where a break in the circuit means a cleaning and validation cycle, on fire water headers that must stay pressurised, and on large buried mains where a spool piece would mean excavation. In those cases a 1 % uncertainty is a good trade for a measurement that costs nothing to maintain.</p>
+<p>What it does not excuse is skipping the pipe survey. The same non-invasive design that avoids a shutdown will happily report a wrong number for years if the wall thickness was entered from a drawing.</p>
 <h2>Frequently Asked Questions</h2>
-<h3>Can a clamp-on meter measure through a plastic pipe?</h3><p>Usually yes, and often better than through lined metal, provided the pipe is full and the wall is uniform.</p>
-<h3>Why does the reading drop when the pump speeds up?</h3><p>Often air entrainment or cavitation at higher velocity, not a meter fault. Check for bubbles and for a partially empty pipe.</p>
-<h3>How often should the installation be checked?</h3><p>Record signal strength, gain and zero at commissioning, then compare at each maintenance visit. A falling signal means the coupling or the pipe surface has changed.</p>
-
-<h2>Products for this application</h2>
-<ul class="xp-related"><li><a href="/product/shccs-3-ultrasonic-open-channel-flow-meter/">SHCCS-3 Ultrasonic Open Channel Flow Meter</a> &mdash; Head-to-flow measurement in flumes and weirs with ultrasonic level sensing.</li><li><a href="/product/lucb-flow-meter/">LUCB Flow Meter</a> &mdash; Insertion turbine, about ±2.5 %, turndown 1:10 to 1:15, Exd IIB T6, for large pipes.</li><li><a href="/product/lwgy-flow-meter/">LWGY Flow Meter</a> &mdash; Turbine, ±1 %R, ±0.5 %R or ±0.2 %R, turndown 1:10 to 1:20, Exd IIB T6, IP65.</li></ul>
-<p>Full range: <a href="/product-category/flow-measurement/flow-meters/">flow meter range</a>.</p>
-<h2>Related reading</h2>
-<ul class="xp-related"><li><a href="/articles/turbine-vs-vortex-vs-oval-gear-flow-meter-selection/">Turbine vs Vortex vs Oval Gear: Selecting a Flow Meter for the Actual Duty</a></li><li><a href="/articles/flow-meter-installation-straight-runs-air-pockets-empty-pipe/">Flow Meter Installation: Straight Runs, Air Pockets and Empty-Pipe Alarms</a></li></ul>
-<h2>Specify from your process conditions</h2>
-<p>Send the medium, measuring range, temperature, process connection, output signal and quantity. Our engineers return a model code, lead time and price within one business day (Mon-Sat, 08:30-18:00 GMT+8).</p>
-<p style="margin:18px 0 0"><a href="/contact-us/?model=SHCCS-3%20Ultrasonic%20Open%20Channel%20Flow%20Meter" style="display:inline-block;background:#0b2239;color:#fff;padding:13px 22px;border-radius:9px;text-decoration:none;font-weight:600;font-size:14px">Request a quotation</a>&nbsp;&nbsp;<a href="https://wa.me/8615529283736?text=Hello%20XASHC%2C%20I%20need%20a%20quotation%20for%20SHCCS-3%20Ultrasonic%20Open%20Channel%20Flow%20Meter" target="_blank" rel="noopener nofollow" style="display:inline-block;border:1px solid #0b2239;color:#0b2239;padding:12px 20px;border-radius:9px;text-decoration:none;font-weight:600;font-size:14px">WhatsApp</a></p>
-<p style="font-size:13px;color:#5b6674;margin-top:10px">Or email <a href="mailto:shc-sensor@foxmail.com">shc-sensor@foxmail.com</a> &middot; +86 155 2928 3736</p>
-<h2>Fault finding quick reference</h2>
-<table>
-<thead><tr><th>Symptom</th><th>Most likely cause</th><th>First check</th></tr></thead>
+<h3>Can a clamp-on meter read through a lined pipe?</h3>
+<p>Only if the liner is bonded and its material and thickness are entered correctly. A loose liner, a thick rubber lining or a concrete-lined main will block the signal. Confirm the liner construction before ordering, not after.</p>
+<h3>Why does the reading drop when the pump speeds up?</h3>
+<p>Usually aeration or cavitation rather than an electronics fault: entrained gas scatters the signal and the meter loses the path. Raise the back pressure, move the meter upstream of the air ingress point, or fit an air release.</p>
+<h3>How accurate is a clamp-on meter really?</h3>
+<p>About ±1.0 % of reading on a clean, known pipe with adequate straight run, with repeatability better than 0.2 %. On an old pipe with unknown wall thickness, treat the first reading as an indicator and verify it against a second method before using it for a balance or a bill.</p>
+<h3>Does the couplant have to be renewed?</h3>
+<p>Yes, eventually. Grease and gel dry out, and solid pads degrade at high temperature. Plan for access to the transducers, and check the signal strength and gain as part of routine maintenance rather than waiting for a reading to fail.</p>
+<h3>Can it be used on plastic pipe?</h3>
+<p>Often yes, but the pipe material's sound velocity has to be entered correctly and the wall must be thick enough to carry the signal. Thin-wall PVC and some composites are marginal; test on site before committing to a permanent installation.</p>
+<h2>Fault Finding on a Clamp-On Installation</h2>
+<table class="xp-spec">
+<caption>Fault finding, clamp-on ultrasonic flow measurement</caption>
 <tbody>
-<tr><td>Reading with the pipe empty</td><td>Empty-pipe detection disabled or zero not set</td><td>Enable empty-pipe cut-off, re-zero on a full pipe</td></tr>
-<tr><td>Under-reads at low flow only</td><td>Straight run too short, distorted velocity profile</td><td>Check upstream and downstream lengths against the manual</td></tr>
-<tr><td>Reading unstable at steady flow</td><td>Air pockets or a partly filled pipe</td><td>Move the meter to a low point, vent the line</td></tr>
-<tr><td>Reading shifts after a medium change</td><td>Fouled liner or changed conductivity</td><td>Inspect the liner, verify the medium parameters</td></tr>
+<tr>
+<th scope="row">Reading consistently low, error grows with pipe size</th>
+<td>Bore or wall thickness entered wrong, or the liner thickness omitted. Re-measure the wall at the transducer position.</td>
+</tr>
+<tr>
+<th scope="row">Signal strength low, reading intermittent</th>
+<td>Rust, paint or a rough surface under the transducers, or dried couplant. Clean back to bare metal and re-couple.</td>
+</tr>
+<tr>
+<th scope="row">Reading unstable, drops out at night</th>
+<td>Entrained air or a part-full line. Check back pressure and whether the line can drain; move the meter if it can.</td>
+</tr>
+<tr>
+<th scope="row">Two meters disagree by several percent</th>
+<td>Different mounting positions relative to an elbow, or transducers fitted upstream and downstream the wrong way round. Compare positions before comparing instruments.</td>
+</tr>
+<tr>
+<th scope="row">Slow drift over months</th>
+<td>Scale building up on the inside wall reduces the true bore. Clean the line or correct the entered bore to match.</td>
+</tr>
+<tr>
+<th scope="row">Reading drifts high on a hot line</th>
+<td>Transducer temperature limit exceeded, or couplant breaking down. Use high-temperature transducers or change to an insertion meter.</td>
+</tr>
 </tbody>
 </table>
-<h2>Models used in this application</h2>
-<ul>
-<li><a href="/product/lwgy-flow-meter/">LWGY Flow Meter</a></li>
-<li><a href="/product/tuf-f-fixed-clamp-on-ultrasonic-flow-meter/">TUF-F Fixed Clamp-On Ultrasonic Flow Meter</a></li>
-<li><a href="/product/lz-flow-meter/">LZ Flow Meter</a></li>
-</ul></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>
+<h2>Models for this service</h2>
+<ul class="xp-related">
+<li><a href="/product/tuf-f-fixed-clamp-on-ultrasonic-flow-meter/">TUF-F Fixed Clamp-On Ultrasonic Flow Meter</a> &mdash; Time difference, about ±1.0 %, linearity better than 0.5 %, repeatability better than 0.2 %.</li>
+<li><a href="/product/lucb-flow-meter/">LUCB Flow Meter</a> &mdash; Insertion turbine for large pipe where a tapping is acceptable, about ±2.5 %, turndown 1:10 to 1:15.</li>
+<li><a href="/product/shccs-3-ultrasonic-open-channel-flow-meter/">SHCCS-3 Open Channel Flow Meter</a> &mdash; Level plus channel geometry for flumes, weirs and partially filled channels.</li>
+</ul>
+<p>Installation requirements shared by all flow technologies are covered in <a href="/articles/flow-meter-installation-straight-runs-air-pockets-empty-pipe/">flow meter installation: straight runs, air pockets and empty-pipe alarms</a>, and the choice between contacting technologies is set out in <a href="/articles/turbine-vs-vortex-vs-oval-gear-flow-meter-selection/">turbine, vortex and oval gear selection</a>. For a pipe survey or a selection review, contact XASHC at <a href="mailto:shc-sensor@foxmail.com">shc-sensor@foxmail.com</a> or +86 155 2928 3736.</p></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>

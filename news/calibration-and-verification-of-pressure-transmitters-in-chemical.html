@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Calibration and Verification of Pressure Transmitters in Chemical and Aggressive Media — XASHC</title><meta name="description" content="Calibration in Chemical and Aggressive Media fails more often because of the way the instrument is isolated and vented than because of the transmitter itself, s"><link rel="canonical" href="https://shcsensors.com/articles/calibration-and-verification-of-pressure-transmitters-in-chemical/"><style>body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2933;line-height:1.65;background:#fff}
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Calibration and Verification of Pressure Transmitters in Chemical and Aggressive Media — XASHC</title><meta name="description" content="In a chemical plant, calibration is a safety activity before it is a metrology one. The instrument is on a line that has held acid, the isolation is by two valv"><link rel="canonical" href="https://shcsensors.com/articles/calibration-and-verification-of-pressure-transmitters-in-chemical/"><style>body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2933;line-height:1.65;background:#fff}
 .wrap{max-width:900px;margin:0 auto;padding:0 20px}
 header{border-bottom:1px solid #e3e7ec;padding:18px 0;margin-bottom:8px}
 header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
@@ -20,49 +20,80 @@ footer{margin-top:56px;border-top:1px solid #e3e7ec;padding:24px 0 40px;font-siz
 .faq dt{font-weight:600;font-size:15px;margin:16px 0 6px;color:#0f1c2b}
 .faq dd{margin:0;font-size:14.5px;color:#3d4a58}
 a{color:#0b5cad}
-</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-24.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / Calibration and Verification of Pressure Transmitters in Chemical and Aggressive Media</p><h1>Calibration and Verification of Pressure Transmitters in Chemical and Aggressive Media</h1><p class="meta">Published 2026-12-24</p><article><p class="xp-lead">Calibration in Chemical and Aggressive Media fails more often because of the way the instrument is isolated and vented than because of the transmitter itself, so the procedure around the bench matters as much as the reference standard.</p>
-<h2>Process Conditions in Chemical and Aggressive Media</h2>
-<p>Aggressive media attack the wetted parts long before they affect the electronics, so material selection dominates service life. Many chemical processes run at elevated temperature where corrosion rates rise sharply with every additional ten degrees.</p>
-<p>A diaphragm that is chemically correct at ambient temperature can fail quickly at process temperature. Chloride stress corrosion cracking in stainless wetted parts is a hidden failure that appears as a sudden leak.</p>
-<h2>What Actually Needs Verifying</h2>
-<p>A calibration certificate confirms that the instrument matched a reference at the moment of test. It says nothing about how the reading will behave after a year of thermal cycling in service.</p>
-<p>The practical question is narrower: is the zero still where it was, and does the span still track within the tolerance the process actually needs? Most service verification can answer those two questions in a fraction of the time a full five-point calibration takes.</p>
-<p>Where the measurement feeds a control loop or a custody transfer, the full procedure is justified. Where it feeds an indicator watched by an operator, a zero check plus a single mid-scale point is usually proportionate.</p>
-<h2>Isolation, Venting and Residual Pressure</h2>
-<p>A transmitter that is isolated but not vented still contains line pressure at the diaphragm. Zeroing it in that condition records the process pressure as the new zero and silently shifts every subsequent reading.</p>
-<p>Three-valve manifolds exist for exactly this reason. Closing the process side, opening the equalise valve and venting to atmosphere is the sequence that produces a trustworthy zero, and the sequence is worth writing on the manifold tag.</p>
-<p>In high-temperature service the instrument should be allowed to reach ambient temperature before verification. A transmitter still at 80 degC will drift away from its own zero as it cools, and the technician will record a fault that does not exist.</p>
-<h2>What Fails in Practice</h2>
-<p>A diaphragm that is chemically correct at ambient temperature can fail quickly at process temperature. Chloride stress corrosion cracking in stainless wetted parts is a hidden failure that appears as a sudden leak. Crystallising media block the process port and freeze the reading at its last value.</p>
-<p>Select an anticorrosion level transmitter with a PTFE or equivalent faced diaphragm for strong acids and oxidisers. Verify material compatibility at the actual operating temperature, not at ambient. Provide a flush connection or a diaphragm seal where the medium can crystallise or polymerise.</p>
-<h2>Reference Standards and Traceability</h2>
-<p>The reference should be at least four times more accurate than the instrument under test. A deadweight tester remains the practical reference for high-pressure work where a digital standard of comparable accuracy is expensive.</p>
-<p>Traceability matters mainly when the measurement has a contractual or safety consequence. For internal process control, an annually verified digital standard with a recorded history is sufficient in most plants.</p>
-<p>Record the ambient temperature during calibration. A transmitter verified at 15 degC and installed at 45 degC will show an offset that is entirely explained by the difference, and it is easier to document that up front than to defend it later.</p>
-<h2>Adjusting Zero and Span Without Making It Worse</h2>
-<p>Zero and span adjustments interact on most analogue transmitters. Adjusting span moves zero, so the correct order is zero first, span second, then re-check zero.</p>
-<p>Many modern transmitters store both a factory characteristic and a user trim. Recording the trim values before adjustment means the instrument can be returned to its previous state if the new calibration turns out to be worse.</p>
-<p>If a transmitter needs a large zero correction every interval, the cause is usually mechanical rather than electronic: a strained diaphragm, a leaking seal or a permanently deformed process connection.</p>
-<p>Any measurement that operators have learned to distrust will be ignored regardless of its accuracy specification.</p>
-<h2>Building a Calibration Interval That Holds</h2>
-<p>A fixed annual interval is a default, not a decision. Where drift records show the instrument moving less than a quarter of its tolerance in a year, the interval can be extended without added risk.</p>
-<p>The interval should shorten where the instrument sees thermal cycling, pressure spikes or an aggressive medium, because those are the conditions that actually move a zero.</p>
-<p>Whatever interval is chosen, the record that matters is the trend across intervals, not the certificate from any single one.</p>
-<p>If the process is likely to change within a few years, a slightly wider range costs little now and avoids a replacement later.</p>
-<h2>Specifications of the Instrument Discussed</h2>
-<table class="xp-spec"><caption>Key specifications, SHC16 Flush Diaphragm Pressure Transmitter</caption><tbody><tr><th scope="row">Measuring range</th><td>-100 kPa ... 0~20 kPa ... 20 MPa</td></tr><tr><th scope="row">Pressure type</th><td>Gauge, absolute, sealed gauge</td></tr><tr><th scope="row">Supply voltage</th><td>24 VDC, 12 VDC</td></tr><tr><th scope="row">Output signal</th><td>4-20 mA, 1-5 V, 0-5 V, 0-10 V</td></tr><tr><th scope="row">Accuracy</th><td>0.1, 0.25, 0.5 %FS optional</td></tr><tr><th scope="row">Compensation temperature</th><td>-10 ~ 70 degC</td></tr><tr><th scope="row">Working temperature</th><td>-20 ~ 85 degC (standard); 0 ~ 150 degC or 0 ~ 300 degC (high temperature)</td></tr><tr><th scope="row">Process connection</th><td>C1 M20x1.5 / C2 G1/2 / C3 2 inch clamp / C4 2.5 inch clamp</td></tr><tr><th scope="row">Protection class</th><td>IP65</td></tr><tr><th scope="row">Wetted material</th><td>304 SS thread and clamp, 316L SS diaphragm</td></tr><tr><th scope="row">Long-term stability</th><td>+/-0.2 %FS/year</td></tr><tr><th scope="row">Overload capacity</th><td>150 %FS</td></tr></tbody></table>
-<p>The alternative considered here is the SHC1151/3051 Capacitance Smart Transmitter, which is often specified alongside the SHC16 Flush Diaphragm Pressure Transmitter where the duty spans two different protection concepts or two different pressure ranges.</p>
-<table class="xp-spec"><caption>Key specifications, SHC1151/3051 Capacitance Smart Transmitter</caption><tbody><tr><th scope="row">Output signal</th><td>4-20 mA, 1-5 V, 4-20 mA + HART</td></tr><tr><th scope="row">Range codes</th><td>A1 0-1.3~7.5 kPa / A2 0-6.2~37.4 kPa / A3 0-31.1~186.8 kPa / A4 0-117~690 kPa / A5 0-345~2068 kPa / A6 0-1170~6890 kPa</td></tr><tr><th scope="row">Max working pressure</th><td>E1 4 MPa / E2 10 MPa / E3 14 MPa</td></tr><tr><th scope="row">Wetted materials</th><td>J1 316L all / J2 316L + Hastelloy C / J3 316L + Monel / J4 Hastelloy C all / J5 Hastelloy C + Tantalum / J6 Monel all</td></tr><tr><th scope="row">Process connection</th><td>NPT1/2 on the manifold</td></tr><tr><th scope="row">Electrical connection</th><td>M20x1.5</td></tr><tr><th scope="row">Housing</th><td>Low copper die-cast aluminium</td></tr><tr><th scope="row">Weight</th><td>Approx. 5 kg without accessories</td></tr><tr><th scope="row">Power influence</th><td>Less than 0.005 %/V of output span</td></tr><tr><th scope="row">Range</th><td>A1 to A6</td></tr></tbody></table>
-<h2>Where This Measurement Is Used</h2>
-<p>Typical installation points include reactor pressure, acid dosing lines, solvent recovery, effluent neutralisation. The same instrument type is usually specified across all of them within one plant, which keeps spares and calibration procedures consistent.</p>
-<h2>Selection Criteria at a Glance</h2>
-<table class="xp-spec"><caption>Decision points for SHC16 Flush Diaphragm Pressure Transmitter</caption><tbody><tr><th scope="row">Process risk</th><td>A diaphragm that is chemically correct at ambient temperature can fail quickly at process temperature.</td></tr><tr><th scope="row">Mitigation</th><td>Select an anticorrosion level transmitter with a PTFE or equivalent faced diaphragm for strong acids and oxidisers.</td></tr><tr><th scope="row">Recommended range</th><td>Working pressure in the middle third of span, with 1.5x headroom on the highest repeatable peak</td></tr><tr><th scope="row">Wetted parts</th><td>304 SS thread and clamp, 316L SS diaphragm</td></tr><tr><th scope="row">Electrical protection</th><td>IP65</td></tr></tbody></table>
-<h2>Frequently Asked Questions</h2>
-<h3>Can a transmitter be calibrated in place without removing it?</h3><p>Yes, if it is fitted with an isolation manifold and a vent or test port. In-place verification is limited to zero and one or two check points, which is enough to detect drift but not enough to certify the full span.</p>
-<h3>How often should a pressure transmitter be recalibrated?</h3><p>Start from the manufacturer recommendation, then let the plant's own drift records adjust it. Instruments in clean, stable service often hold tolerance for several years; instruments exposed to thermal cycling or pressure spikes may need attention every six months.</p>
-<h3>What causes a transmitter to fail calibration repeatedly?</h3><p>Repeated failure after adjustment usually points to a mechanical cause rather than electronics: a distorted diaphragm, a leaking process seal, contamination in the sensing port or a process connection that transmits mechanical stress to the sensor.</p>
-<h2>Related Products</h2><ul class="xp-related">
-<li><a href="/product/shc16-flush-diaphragm-pressure-transmitter/">SHC16 Flush Diaphragm Pressure Transmitter</a> &mdash; The SHC16 flush diaphragm pressure transmitter measures pressure directly through a flush-mounted diaphragm. Silicone or vegetable oil transfers the pressure to a.</li>
-<li><a href="/product/shc1151-3051-capacitance-smart-transmitter/">SHC1151/3051 Capacitance Smart Transmitter</a> &mdash; The SHC1151/3051 capacitance smart transmitter adds communication, diagnostics and configuration on top of a proven analog platform. Digital signal processing and.</li>
+</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-25.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / Calibration and Verification of Pressure Transmitters in Chemical and Aggressive Media</p><h1>Calibration and Verification of Pressure Transmitters in Chemical and Aggressive Media</h1><p class="meta">Published 2026-12-24</p><article><p class="xp-lead">In a chemical plant, calibration is a safety activity before it is a metrology one. The instrument is on a line that has held acid, the isolation is by two valves and a bleed, and the medium that remains in the tapping is the material that makes the whole exercise worth doing carefully. The arithmetic is the easy part.</p>
+
+<h2>Safe Isolation Before Anything Else</h2>
+<p>Two valves in series with a bleed between them, or a single valve plus a bleed at the instrument — whichever the line design provides, the sequence is the same: close, bleed, confirm at zero, and wait long enough for the reading to stay at zero.</p>
+<p>"Confirm at zero" means on a gauge that is not the instrument being tested. An instrument that has failed at a reading above zero cannot be used to prove the line is depressurised.</p>
+<p>Where the medium is toxic or corrosive, the bleed point needs to be routed to a safe location, and the small volume in the tapping is drained rather than sprayed. That is a line-design question that is settled long before the calibration, and a tapping without a safe drain makes the calibration a two-person job at best.</p>
+
+<h2>What the Medium Does to the Calibration</h2>
+<p>Three effects, all specific to chemical service:</p>
+<ul>
+<li>Residue on the diaphragm face changes its stiffness, so the instrument reads differently after a wet calibration than after the face is cleaned.</li>
+<li>Crystallised product in the port produces a reading that appears to calibrate but responds slowly, because the pressure reaches the diaphragm through a plug.</li>
+<li>A diaphragm that has thinned in service shows an increasing gain, which is a material problem masquerading as a span error.</li>
 </ul>
-<p>For technical selection assistance, contact XASHC at <a href="mailto:shc-sensor@foxmail.com">shc-sensor@foxmail.com</a> or +86 155 2928 3736.</p></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>
+<p>Each of those means the calibration result cannot be interpreted without knowing the condition of the wetted face, which is why the face inspection belongs in the same procedure rather than in a separate maintenance task.</p>
+
+<h2>Wet Versus Dry Calibration</h2>
+<p>A dry calibration applies gas or hydraulic pressure to a clean, dry instrument. It is repeatable and it is what a workshop can do. A wet calibration, where the instrument stays on the line, is closer to the process but carries the residue and the temperature.</p>
+<p>The choice is not about which is better; it is about what question is being answered. Dry calibration answers "is the instrument within its specification". An in-line verification answers "is this measurement trustworthy today". Both are legitimate, and a plant that does only one of them has a gap.</p>
+
+<h2>Reference Traceability in a Chemical Plant</h2>
+<p>The reference needs a certificate whose chain reaches a national standard, and the certificate needs to be valid at the time of use — not merely on file.</p>
+<p>The practical failure here is environmental rather than procedural: a reference gauge carried into a corrosive atmosphere and left out of its case may corrode internally, and a corroded reference is a wrong reference even with a valid certificate. Keep it cased, and re-verify it on a schedule that accounts for how it is used.</p>
+
+<h2>Trim Versus True Calibration</h2>
+<p>A HART trim adjusts the instrument's interpretation of its own sensor output. It does not change the sensor, and it cannot correct a diaphragm that has changed mechanically.</p>
+<p>So: trim is correct for an offset with a known and non-recurring cause. It is wrong for a gain error, for a hysteresis that has grown, and for any shift that followed a process event. Applying a trim in those cases produces an instrument that passes a single-point check and fails a three-point one.</p>
+
+<h2>Interval by Consequence Class</h2>
+<p>A pressure instrument protecting a reactor from overpressure and a pressure instrument on a transfer line do not deserve the same interval. Classify by what happens if the reading is wrong, and set the interval per class.</p>
+<p>Then let the as-found results move it: two consecutive verifications within a quarter of the tolerance justify an extension; one result at half the tolerance justifies shortening. That is a defensible cycle, and it is the only one that uses the plant's own data.</p>
+
+<h2>Records</h2>
+<p>Per instrument: the medium and its condition at the time, whether the check was wet or dry, the as-found and as-left values, the reference with its certificate, the face condition if inspected, and the isolation method used.</p>
+<p>The medium entry looks trivial and is not: it is what allows a later failure to be correlated with a change of process, and it is the first thing missing when a batch is investigated.</p>
+
+<h2>Specifications: SHC16 and SHC20/21</h2>
+<p>The <a href="/product/shc16-flush-diaphragm-pressure-transmitter/">SHC16 Flush Diaphragm Pressure Transmitter</a> is calibrated with its face condition known, because a flush face can be inspected and cleaned without dismantling the line — which is what makes a wet calibration interpretable.</p>
+<table class="xp-spec">
+<caption>What to record with a chemical-service calibration</caption>
+<tbody>
+<tr><th scope="row">Face condition</th><td>Clean, filmed, crystallised or pitted — recorded before the adjustment, not after</td></tr>
+<tr><th scope="row">Wet or dry</th><td>Stated explicitly; the two results are not comparable without it</td></tr>
+<tr><th scope="row">Medium at the time</th><td>Product, concentration and temperature, so a later failure can be correlated</td></tr>
+<tr><th scope="row">Isolation method</th><td>Double valve and bleed, or single valve plus vent; and who confirmed zero</td></tr>
+</tbody>
+</table>
+<p>Classified areas require the <a href="/product/shc20-21-explosion-proof-pressure-transmitter/">SHC20/21</a>, and its calibration record has the same content plus the loop parameters, because a change to the loop affects compliance as well as accuracy.</p>
+
+<h2>Frequently Asked Questions</h2>
+<h3>Can I calibrate with the instrument still on the line?</h3>
+<p>Yes, as a verification, provided the line is isolated, bled and confirmed at zero, and provided the record says it was a verification rather than a calibration.</p>
+<h3>Does a HART trim fix a span error?</h3>
+<p>It can mask one. A gain error from a thinning diaphragm or a changed fill fluid is a physical condition, and trimming it produces an instrument that fails a three-point check.</p>
+<h3>Why does the instrument read differently after cleaning the face?</h3>
+<p>Because residue on the diaphragm changes its stiffness. That is why the face condition is recorded before the adjustment rather than after.</p>
+<h3>How do I know the reference is still good?</h3>
+<p>By its certificate and by re-verifying it against a higher-level standard on a schedule that reflects how it is carried and stored, not just how often it is used.</p>
+
+<h2>Fault Finding When the Calibration Is the Problem</h2>
+<table>
+<caption>Symptom to cause</caption>
+<tbody>
+<tr><th scope="row">Passes single-point check, fails three-point</th><td>Gain error trimmed away as an offset</td><td>Re-test at 0, 50 and 100 %; replace if the gain error is real</td></tr>
+<tr><th scope="row">Reading slow after calibration</th><td>Plug or residue in the port</td><td>Inspect and clean the face; confirm response with a step test</td></tr>
+<tr><th scope="row">Result differs from last year with no process change</th><td>Different reference or different ambient</td><td>Compare the reference certificates and the recorded temperatures</td></tr>
+<tr><th scope="row">Zero shifts each time after a batch</th><td>Residue accumulating between cleanings</td><td>Shorten the cleaning interval; review the connection geometry</td></tr>
+<tr><th scope="row">Instrument passes, loop still reads wrong</th><td>Cable, terminal or barrier, not the instrument</td><td>Check loop resistance and insulation; verify the input at the rack</td></tr>
+</tbody>
+</table>
+
+<h2>Models for this service</h2>
+<ul>
+<li><a href="/product/shc16-flush-diaphragm-pressure-transmitter/">SHC16 Flush Diaphragm Pressure Transmitter</a> — flush, inspectable face for aggressive media, calibrated as a line measurement.</li>
+<li><a href="/product/shc20-21-explosion-proof-pressure-transmitter/">SHC20/21 Explosion-proof Pressure Transmitter</a> — classified areas, where the calibration record also carries the loop parameters.</li>
+</ul>
+<p>How the material is chosen is in <a href="/articles/wetted-material-and-diaphragm-selection-for-chemical-and-aggressive/">wetted material and diaphragm selection</a>, and the installation rules in <a href="/articles/installing-pressure-transmitters-in-chemical-and-aggressive-media/">installing pressure transmitters in chemical service</a>. The hydraulic equivalent of this procedure is in <a href="/articles/calibration-and-verification-of-pressure-transmitters-in-hydraulic/">calibration in hydraulic systems</a>. Full range under <a href="/product-category/pressure-measurement/">pressure measurement</a>.</p></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>

@@ -1,5 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Load Cells in Weighing Systems: Capacity, Accuracy Class and Mounting — XASHC</title><meta name="description" content="A load cell is chosen on three numbers and one geometry: rated capacity, combined accuracy and the way
-force enters the cell. Cable, connector and display follo"><link rel="canonical" href="https://shcsensors.com/articles/load-cell-capacity-accuracy-and-mounting-in-weighing-systems/"><style>body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2933;line-height:1.65;background:#fff}
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Load Cells in Weighing Systems: Capacity, Accuracy Class and Mounting — XASHC</title><meta name="description" content="A load cell is chosen on three numbers and one geometry: rated capacity, combined accuracy and the way force enters the cell. Cable, junction box and indicator "><link rel="canonical" href="https://shcsensors.com/articles/load-cell-capacity-accuracy-and-mounting-in-weighing-systems/"><style>body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2933;line-height:1.65;background:#fff}
 .wrap{max-width:900px;margin:0 auto;padding:0 20px}
 header{border-bottom:1px solid #e3e7ec;padding:18px 0;margin-bottom:8px}
 header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
@@ -21,108 +20,134 @@ footer{margin-top:56px;border-top:1px solid #e3e7ec;padding:24px 0 40px;font-siz
 .faq dt{font-weight:600;font-size:15px;margin:16px 0 6px;color:#0f1c2b}
 .faq dd{margin:0;font-size:14.5px;color:#3d4a58}
 a{color:#0b5cad}
-</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-24.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / Load Cells in Weighing Systems: Capacity, Accuracy Class and Mounting</p><h1>Load Cells in Weighing Systems: Capacity, Accuracy Class and Mounting</h1><p class="meta">Published 2026-12-20</p><article><p class="xp-lead">A load cell is chosen on three numbers and one geometry: rated capacity, combined accuracy and the way
-force enters the cell. Cable, connector and display follow from those. This note covers how the three numbers behave in service,
-from 1 kg bench scales to 20 t vessel weighing, and where a weighing module is worth the extra hardware.</p>
-
-<h2>What rated capacity leaves on the table</h2>
-<p>Rated capacity is the load the cell is calibrated at, not the load it breaks at. The cells we build carry a safe overload of
-150 %FS, so a 500 kg cell tolerates a 750 kg event without a permanent zero shift. That margin is intended for occasional events
-- a person stepping on a platform, a vessel filled too fast - not for continuous operation above rating.</p>
-<p>Choose capacity from the static load plus the dynamic factor of the application. A vessel on four cells distributes its dead
-weight and its maximum charge over four points, but wind load, agitator torque and thermal expansion do not divide evenly. In
-practice the sum of the four rated capacities is kept at 1.3 to 1.5 times the maximum static load, which keeps each cell below
-about 70 % of rating in normal service and leaves the overload margin intact.</p>
-
-<h2>Combined accuracy: what 0.05 %FS means in kilograms</h2>
-<p>Combined accuracy folds non-linearity, hysteresis and repeatability into one figure. On our SHC-W cell it is 0.05 to 0.1 %FS,
-on the SHC-9 column cell 0.5 %FS. The unit matters: %FS refers to rated capacity, not to the reading. A 50 kg cell at 0.05 %FS
-is within ±25 g anywhere in its range; a 10 t cell at 0.5 %FS is within ±50 kg. If the process needs 1 kg resolution at 10 t,
-the cell class is the limiting element and no amount of display resolution recovers it.</p>
+</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-25.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / Load Cells in Weighing Systems: Capacity, Accuracy Class and Mounting</p><h1>Load Cells in Weighing Systems: Capacity, Accuracy Class and Mounting</h1><p class="meta">Published 2026-12-20</p><article><p class="xp-lead">A load cell is chosen on three numbers and one geometry: rated capacity, combined accuracy and the way force enters the cell. Cable, junction box and indicator follow from those. This note covers how the three numbers behave in service, from 1 kg bench scales to 20 t vessel weighing, and what separates a weighing system that stays stable for years from one that needs re-zeroing every shift.</p>
+<h2>What Rated Capacity Leaves on the Table</h2>
+<p>Rated capacity is the load the cell is calibrated at, not the load it breaks at. The cells we build carry a safe overload of 150 %FS, so a 500 kg cell tolerates a 750 kg event without a permanent zero shift. That margin is intended for occasional events — a person stepping on a platform, a vessel filled too fast — not for continuous operation above rating.</p>
+<p>Choose capacity from the static load plus the dynamic factor of the application. A vessel on four cells distributes its dead weight and its maximum charge over four points, but wind load, agitator torque and thermal expansion do not divide evenly. In practice the sum of the four rated capacities is kept at 1.3 to 1.5 times the maximum static load, which keeps each cell below about 70 % of rating in normal service and leaves the overload margin intact.</p>
+<p>At the heavy end the pattern is different. A road weighbridge or a heavy platform does not use four small cells but bridge cells rated 5 t to 50 t each, such as the <a href="/product/shc-6b-load-cell/">SHC-6B</a>, and there the capacity margin is set by axle loading and by the number of supports rather than by the vessel dead weight.</p>
+<h2>Combined Accuracy: What 0.05 %FS Means in Kilograms</h2>
+<p>Combined accuracy folds non-linearity, hysteresis and repeatability into one figure. On the <a href="/product/shc-w-load-cell/">SHC-W cell</a> it is 0.05 to 0.1 %FS, on the <a href="/product/shc-9-load-cell/">SHC-9 column cell</a> 0.5 %FS. The unit matters: %FS refers to rated capacity, not to the reading. A 50 kg cell at 0.05 %FS is within ±25 g anywhere in its range; a 10 t cell at 0.5 %FS is within ±50 kg. If the process needs 1 kg resolution at 10 t, the cell class is the limiting element and no amount of display resolution recovers it.</p>
 <table class="xp-spec">
+<caption>Combined accuracy and bridge data</caption>
 <tbody>
-<tr><th>Parameter</th><th>SHC-W</th><th>SHC-9</th></tr>
-<tr><td>Rated capacity</td><td>1, 3, 5, 10, 20, 30, 50 kg</td><td>5 to 20 t</td></tr>
-<tr><td>Combined accuracy</td><td>0.05 to 0.1 %FS</td><td>0.5 %FS</td></tr>
-<tr><td>Sensitivity</td><td>2.0 ±0.1 mV/V</td><td>1.5 ±0.1 mV/V</td></tr>
-<tr><td>Creep (30 min)</td><td>±0.05 to ±0.1 %FS</td><td>±0.5 %FS</td></tr>
-<tr><td>Temperature effect</td><td>±0.05 to ±0.1 %FS per 10 °C</td><td>±0.5 %FS per 10 °C</td></tr>
-<tr><td>Safe overload</td><td>150 %FS</td><td>150 %FS</td></tr>
-<tr><td>Body material</td><td>Aluminium alloy</td><td>Stainless steel</td></tr>
+<tr>
+<th>Parameter</th>
+<th>SHC-W</th>
+<th>SHC-9</th>
+</tr>
+<tr>
+<td>Rated capacity</td>
+<td>1, 3, 5, 10, 20, 30, 50 kg</td>
+<td>5 to 20 t</td>
+</tr>
+<tr>
+<td>Combined accuracy</td>
+<td>0.05 to 0.1 %FS</td>
+<td>0.5 %FS</td>
+</tr>
+<tr>
+<td>Sensitivity</td>
+<td>2.0 ±0.1 mV/V</td>
+<td>1.5 ±0.1 mV/V</td>
+</tr>
+<tr>
+<td>Creep (30 min)</td>
+<td>±0.05 to ±0.1 %FS</td>
+<td>±0.5 %FS</td>
+</tr>
+<tr>
+<td>Temperature effect</td>
+<td>±0.05 to ±0.1 %FS per 10 °C</td>
+<td>±0.5 %FS per 10 °C</td>
+</tr>
+<tr>
+<td>Safe overload</td>
+<td>150 %FS</td>
+<td>150 %FS</td>
+</tr>
+<tr>
+<td>Body material</td>
+<td>Aluminium alloy</td>
+<td>Stainless steel</td>
+</tr>
 </tbody>
 </table>
-
-<h2>Sensitivity, excitation and bridge impedance</h2>
-<p>Both cells are bridges excited at 10 VDC and return millivolts: 2 mV/V on the SHC-W, 1.5 mV/V on the SHC-9. At 10 V excitation
-that is 20 mV and 15 mV at full load - a signal a weighing indicator resolves easily, but one that a generic 0-10 V analogue input
-does not. The indicator or transmitter must be a bridge input, not a voltage input.</p>
-<p>Bridge impedance decides cable length. The SHC-W presents 400 ±10 ohm input and 350 ±2 ohm output; the SHC-9 750 ±30 and
-700 ±10 ohm. Higher impedance cells tolerate longer four-wire runs before lead resistance trims the excitation at the bridge.
-Where the run exceeds roughly 10 m, six-wire connection with sense leads removes the error entirely.</p>
-
-<h2>How force enters the cell</h2>
-<p>Most weighing faults are mechanical, not electrical. Side load, off-axis loading and torsional load on a cell rated for
-vertical force produce zero drift that looks like electronics drift. Three rules cover most installations: the load must pass
-through the cell axis, the mounting surfaces must be parallel within the tolerance of the cell, and the vessel must be restrained
-horizontally without being restrained vertically.</p>
-<p>That last point is what a weighing module solves. The SHC-M module, built around a column load cell, adds three things a bare
-cell does not have: automatic self-centring so force transfer stays axial as the vessel expands, horizontal limit stops so
-agitator and wind loads do not reach the cell, and a jacking structure that lifts the vessel off the cell for replacement. A
-load cell can then be changed without dismantling the vessel or emptying it, which is the difference between a two-hour job and
-a two-day one.</p>
-
-<h2>Temperature, creep and the warm-up question</h2>
-<p>Zero and span shift with temperature is specified per 10 °C: ±0.05 to ±0.1 %FS on the SHC-W, ±0.5 %FS on the SHC-9. Over a
-40 °C swing that is up to 0.4 %FS on the small cell - significant when the display reads to 0.1 kg. The remedy is to calibrate
-at the working temperature where the process runs hot, or to accept the shift and re-zero at shift start.</p>
-<p>Creep is the slow change in output under constant load, quoted over 30 minutes. On the SHC-W it stays within ±0.05 to
-±0.1 %FS; on the SHC-9 within ±0.5 %FS. For a batching scale with a 30-second cycle, creep contributes less than the resolution
-of the display. For a silo weighed over 24 hours, it contributes directly to the total, which is why long-duration inventory
-weighing is usually paired with periodic re-zero rather than a tighter cell.</p>
-
-<h2>When stainless steel is the right answer</h2>
-<p>The SHC-W is aluminium alloy, sealed, and correct for bench scales, platform scales and light hopper weighing in dry
-environments. The SHC-9 is stainless steel with a welded body, and is the right choice for washdown, food contact areas and
-outdoor silos where condensate forms inside aluminium housings. The cost difference is real; the failure mode of an aluminium
-cell in a washdown area - corrosion at the strain gauge cavity - is more expensive.</p>
-
+<h2>Sensitivity, Excitation and Bridge Impedance</h2>
+<p>Both cells are bridges excited at 10 VDC and return millivolts: 2 mV/V on the SHC-W, 1.5 mV/V on the SHC-9. At 10 V excitation that is 20 mV and 15 mV at full load — a signal a weighing indicator resolves easily, but one that a generic 0-10 V analogue input does not. The indicator or transmitter must be a bridge input, not a voltage input.</p>
+<p>Bridge impedance decides cable length. The SHC-W presents 400 ±10 ohm input and 350 ±2 ohm output; the SHC-9 750 ±30 and 700 ±10 ohm. Higher impedance cells tolerate longer four-wire runs before lead resistance trims the excitation at the bridge. Where the run exceeds roughly 10 m, six-wire connection with sense leads removes the error entirely.</p>
+<p>The signal is also small enough that the choice of indicator is part of the measurement. A 20 mV full-scale signal amplified by an indicator with 1 µV resolution gives a usable count of a few thousand divisions; the same signal into a 12-bit analogue card gives 4,000 counts across the whole range and nothing usable in the low end.</p>
+<h2>How Force Enters the Cell</h2>
+<p>Most weighing faults are mechanical, not electrical. Side load, off-axis loading and torsional load on a cell rated for vertical force produce zero drift that looks like electronics drift. Three rules cover most installations: the load must pass through the cell axis, the mounting surfaces must be parallel within the tolerance of the cell, and the vessel must be restrained horizontally without being restrained vertically.</p>
+<p>That last point is where most installations fail. Piping connected to the vessel acts as a spring and a bypass at the same time: it takes load away from the cells and it pulls the vessel back when thermal expansion moves it. Flexible connections on every line, with the flexible section running in the direction of movement rather than across it, are part of the weighing system, not part of the piping.</p>
+<h2>Four Cells, Four Corners: Why a Vessel Does Not Weigh Evenly</h2>
+<p>A four-cell vessel is a bridge in the electrical sense and a platform in the mechanical one. If one corner carries more load than the others, the total is still the sum of four readings, but every cell is now running at a different point on its own accuracy curve, and the sum drifts as the load redistributes.</p>
+<p>Corner adjustment — trimming each cell so that a test weight placed over each corner gives the same reading — is what makes the sum meaningful. It is done at installation, and it drifts when the mounting bolts settle, when a limit stop starts touching, or when one cell is replaced without repeating the trim.</p>
+<p>The junction box is where the four signals are summed, and it is the part of the system most often forgotten. A box that collects condensation, or whose cable glands face upward, produces a slow drift that is diagnosed as a cell fault for months. Mount it above the platform, gland downward, and check the desiccant when the reading starts wandering.</p>
+<h2>Temperature, Creep and the Warm-up Question</h2>
+<p>Zero and span shift with temperature is specified per 10 °C: ±0.05 to ±0.1 %FS on the SHC-W, ±0.5 %FS on the SHC-9. Over a 40 °C swing that is up to 0.4 %FS on the small cell — significant when the display reads to 0.1 kg. The remedy is to calibrate at the working temperature where the process runs hot, or to accept the shift and re-zero at shift start.</p>
+<p>Creep is the slow change in output under constant load, quoted over 30 minutes. On the SHC-W it stays within ±0.05 to ±0.1 %FS; on the SHC-9 within ±0.5 %FS. For a batching scale with a 30-second cycle, creep contributes less than the resolution of the display. For a silo weighed over 24 hours, it contributes directly to the total, which is why long-duration inventory weighing is usually paired with periodic re-zero rather than a tighter cell.</p>
+<p>The thermal part is often geometry rather than electronics. A vessel that grows 3 mm taller when it is filled with hot product moves its own supports, and the cells see a change in load that has nothing to do with the quantity inside. Re-zeroing at working temperature removes it; recalibrating the span does not.</p>
+<h2>Cabling, Junction Boxes and Where Interference Enters</h2>
+<p>The cell output is a few millivolts on a line that may run past contactors, variable-frequency drives and welding sets. Shielded cable with the shield earthed at the indicator end only is the standard answer, and it is the answer because earthing both ends creates a loop that carries the interference straight into the signal.</p>
+<p>Separate the cell cable from motor and drive cables. Where they must cross, cross at right angles. A weighing system that reads steadily with the plant idle and jumps when a conveyor starts has a cabling or earthing problem, not a cell problem.</p>
+<p>The indicator or transmitter turns the bridge signal into something the control system can use. A <a href="/product/tr700-weight-transmitter-for-din-rail/">DIN-rail weight transmitter such as the TR700</a> with a 4-20 mA or bus output is the practical choice where the vessel is weighed continuously and the value goes to a PLC; a standalone indicator is the right choice where an operator reads the weight and presses a button.</p>
+<h2>When Stainless Steel Is the Right Answer</h2>
+<p>The SHC-W is aluminium alloy, sealed, and correct for bench scales, platform scales and light hopper weighing in dry environments. The SHC-9 is stainless steel with a welded body, and is the right choice for washdown, food contact areas and outdoor silos where condensate forms inside aluminium housings. The cost difference is real; the failure mode of an aluminium cell in a washdown area — corrosion at the strain gauge cavity — is more expensive.</p>
+<h2>What a Weighing Module Actually Solves</h2>
+<p>The <a href="/product/shc-m-weighing-module/">SHC-M module</a>, built around a column load cell, adds three things a bare cell does not have: automatic self-centring so force transfer stays axial as the vessel expands, horizontal limit stops so agitator and wind loads do not reach the cell, and a jacking structure that lifts the vessel off the cell for replacement.</p>
+<p>The jacking screw is the part that pays for itself. A load cell can be changed without dismantling the vessel or emptying it, which is the difference between a two-hour job and a two-day one. On a vessel that is part of a continuous process, that difference is the whole business case.</p>
+<p>Where a vessel needs neither limit stops nor jacking — a small platform with only vertical load — a bare cell bolted directly is correct, and a module is money spent on nothing.</p>
 <h2>Frequently Asked Questions</h2>
 <h3>Can I use a 50 kg cell for a 45 kg load?</h3>
-<p>Only if the load is static and well centred. At 90 % of rating there is little margin for dynamic events, and the 150 %FS
-safe overload is a survival rating, not an operating range. A 100 kg cell would be the normal choice.</p>
+<p>Only if the load is static and well centred. At 90 % of rating there is little margin for dynamic events, and the 150 %FS safe overload is a survival rating, not an operating range. A 100 kg cell would be the normal choice.</p>
 <h3>Why does my scale read differently after the vessel is filled with hot product?</h3>
-<p>Thermal expansion changes the geometry between cells and shifts zero; the temperature coefficient adds a further
-±0.05 to ±0.1 %FS per 10 °C on the SHC-W. Both effects are removed by re-zeroing at working temperature, not by re-calibrating
-the span.</p>
+<p>Thermal expansion changes the geometry between cells and shifts zero; the temperature coefficient adds a further ±0.05 to ±0.1 %FS per 10 °C on the SHC-W. Both effects are removed by re-zeroing at working temperature, not by re-calibrating the span.</p>
 <h3>Do I need a weighing module or can I bolt the cell directly?</h3>
-<p>Direct mounting works for small platforms where the cell sees only vertical load. Vessels with agitators, outdoor silos and
-any installation where the cell may need replacement should use a module with limit stops and a jacking screw.</p>
+<p>Direct mounting works for small platforms where the cell sees only vertical load. Vessels with agitators, outdoor silos and any installation where the cell may need replacement should use a module with limit stops and a jacking screw.</p>
 <h3>What cable length is acceptable?</h3>
-<p>With 350 ohm output impedance, runs of 10 m to 20 m are routine with four-wire connection. Beyond that, use six-wire
-connection so the indicator compensates the excitation drop in the cable.</p>
-
-<h2>Products for this application</h2>
-<ul class="xp-related"><li><a href="/product/shc-w-load-cell/">SHC-W Load Cell</a> &mdash; 1 kg to 50 kg, combined accuracy 0.05 to 0.1 %FS, 2 mV/V, aluminium alloy, 150 %FS safe overload.</li><li><a href="/product/shc-9-load-cell/">SHC-9 Load Cell</a> &mdash; 5 t to 20 t column cell, 0.5 %FS, 1.5 mV/V, welded stainless steel body.</li><li><a href="/product/shc-m-weighing-module/">SHC-M Weighing Module</a> &mdash; Column cell in a self-centring module with horizontal limit stops and a jacking screw.</li></ul>
-<p>Full range: <a href="/product-category/motion-force/load-cells/">load cell range</a>.</p>
-<h2>Related reading</h2>
-<ul class="xp-related"><li><a href="/articles/draw-wire-linear-potentiometer-or-magnetostrictive-displacement-sensor/">Draw-Wire, Linear Potentiometer or Magnetostrictive: Choosing a Displacement Sensor</a></li><li><a href="/articles/pt100-temperature-transmitters-two-wire-loops-and-exia-selection/">Pt100 Temperature Transmitters: Two-Wire Loops, Head Mounting and Ex ia Selection</a></li></ul>
-<h2>Specify from your process conditions</h2>
-<p>Send the medium, measuring range, temperature, process connection, output signal and quantity. Our engineers return a model code, lead time and price within one business day (Mon-Sat, 08:30-18:00 GMT+8).</p>
-<p style="margin:18px 0 0"><a href="/contact-us/?model=SHC-W%20Load%20Cell" style="display:inline-block;background:#0b2239;color:#fff;padding:13px 22px;border-radius:9px;text-decoration:none;font-weight:600;font-size:14px">Request a quotation</a>&nbsp;&nbsp;<a href="https://wa.me/8615529283736?text=Hello%20XASHC%2C%20I%20need%20a%20quotation%20for%20SHC-W%20Load%20Cell" target="_blank" rel="noopener nofollow" style="display:inline-block;border:1px solid #0b2239;color:#0b2239;padding:12px 20px;border-radius:9px;text-decoration:none;font-weight:600;font-size:14px">WhatsApp</a></p>
-<p style="font-size:13px;color:#5b6674;margin-top:10px">Or email <a href="mailto:shc-sensor@foxmail.com">shc-sensor@foxmail.com</a> &middot; +86 155 2928 3736</p>
-<h2>Fault finding quick reference</h2>
-<table>
-<thead><tr><th>Symptom</th><th>Most likely cause</th><th>First check</th></tr></thead>
+<p>With 350 ohm output impedance, runs of 10 m to 20 m are routine with four-wire connection. Beyond that, use six-wire connection so the indicator compensates the excitation drop in the cable.</p>
+<h3>Why do four cells on one vessel not simply add up?</h3>
+<p>They add up electrically but not mechanically. Corner adjustment is what makes the sum valid, and it has to be repeated after the mounting settles, after a limit stop starts touching, or after a cell is replaced.</p>
+<h2>Fault Finding in Weighing Systems</h2>
+<table class="xp-spec">
+<caption>Fault finding, load cells and vessel weighing</caption>
 <tbody>
-<tr><td>Zero drifts with temperature</td><td>Mounting torque or creep in the load path</td><td>Re-check mounting, re-calibrate at working temperature</td></tr>
-<tr><td>Reading low under load</td><td>Mechanical bypass through piping, cable or stops</td><td>Check that the load passes only through the cell</td></tr>
-<tr><td>Reading unstable at standstill</td><td>Flexible foundation or vibration</td><td>Check base stiffness and isolation</td></tr>
-<tr><td>Large hysteresis on unloading</td><td>Overload history or a damaged element</td><td>Review overload events, replace the cell</td></tr>
+<tr>
+<th scope="row">Zero drifts with temperature, span looks correct</th>
+<td>Mounting torque or thermal expansion in the load path, plus the cell's own coefficient. Re-check mounting, then re-zero at working temperature.</td>
+</tr>
+<tr>
+<th scope="row">Reading low under load, worst at full charge</th>
+<td>Mechanical bypass through piping, cable, or a limit stop that is touching. Confirm the load passes only through the cells.</td>
+</tr>
+<tr>
+<th scope="row">Reading unstable at standstill, worse when a conveyor runs</th>
+<td>Vibration, or interference on the cell cable. Check base stiffness, cable routing and single-end shield earthing.</td>
+</tr>
+<tr>
+<th scope="row">One corner reads low, sum is stable only at one fill level</th>
+<td>Corner adjustment lost, or that cell is being partly bypassed. Repeat the corner trim with a test weight.</td>
+</tr>
+<tr>
+<th scope="row">Slow downward drift over weeks, no load change</th>
+<td>Moisture in the junction box, or a cable gland facing upward. Dry the box, replace the desiccant, re-gland downward.</td>
+</tr>
+<tr>
+<th scope="row">Large hysteresis on unloading</th>
+<td>Overload history or a damaged element. Review overload events and replace the cell.</td>
+</tr>
+<tr>
+<th scope="row">Reading jumps only when a welder works nearby</th>
+<td>Welding current through the vessel or the shield. Earth the vessel separately and disconnect the indicator during welding.</td>
+</tr>
 </tbody>
 </table>
-<h2>Models used in this application</h2>
-<ul>
-<li><a href="/product/shc-6b-load-cell/">SHC-6B Bridge Load Cell (5-50 t)</a></li>
-<li><a href="/product/shc-w-load-cell/">SHC-W Miniature Load Cell (1-50 kg)</a></li>
-<li><a href="/product/tr700-weight-transmitter-for-din-rail/">TR700 Weight Transmitter for DIN Rail</a></li>
-</ul></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>
+<h2>Models for this service</h2>
+<ul class="xp-related">
+<li><a href="/product/shc-w-load-cell/">SHC-W Load Cell</a> &mdash; 1 kg to 50 kg, combined accuracy 0.05 to 0.1 %FS, 2 mV/V, aluminium alloy, 150 %FS safe overload.</li>
+<li><a href="/product/shc-9-load-cell/">SHC-9 Load Cell</a> &mdash; 5 t to 20 t column cell, 0.5 %FS, 1.5 mV/V, welded stainless steel body.</li>
+<li><a href="/product/shc-m-weighing-module/">SHC-M Weighing Module</a> &mdash; Column cell in a self-centring module with horizontal limit stops and a jacking screw.</li>
+<li><a href="/product/shc-6b-load-cell/">SHC-6B Bridge Load Cell</a> &mdash; 5 t to 50 t for road weighbridges and heavy platform weighing.</li>
+<li><a href="/product/tr700-weight-transmitter-for-din-rail/">TR700 Weight Transmitter</a> &mdash; DIN-rail bridge input for continuous vessel weighing with a 4-20 mA or bus output.</li>
+</ul>
+<p>The full range is listed under <a href="/product-category/motion-force/load-cells/">load cells</a>. Where the application measures position rather than force, the equivalent comparison is in <a href="/articles/draw-wire-linear-potentiometer-or-magnetostrictive-displacement-sensor/">draw-wire, linear potentiometer or magnetostrictive displacement sensors</a>. For capacity and accuracy sizing, send the vessel dead weight, maximum charge, number of support points and the resolution you need; contact XASHC at <a href="mailto:shc-sensor@foxmail.com">shc-sensor@foxmail.com</a> or +86 155 2928 3736.</p></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>

@@ -20,134 +20,143 @@ footer{margin-top:56px;border-top:1px solid #e3e7ec;padding:24px 0 40px;font-siz
 .faq dt{font-weight:600;font-size:15px;margin:16px 0 6px;color:#0f1c2b}
 .faq dd{margin:0;font-size:14.5px;color:#3d4a58}
 a{color:#0b5cad}
-</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-24.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / Installing Pressure Transmitters by Industry: Power, Pharmaceutical, Steam and Metallurgy</p><h1>Installing Pressure Transmitters by Industry: Power, Pharmaceutical, Steam and Metallurgy</h1><p class="meta">Published 2026-12-21</p><article><p>Installation decides more of a pressure transmitter's service life than its datasheet does. The same instrument that runs for eight years on a water line can fail in eleven months on a steam header, and the difference is almost never the electronics. It is the impulse line, the mounting angle, the temperature at the diaphragm and the way the loop is earthed.</p>
-
-<p>This guide collects the installation practice for the four industries where pressure measurement is hardest on hardware: power generation, pharmaceutical and bioprocess, steam and high-temperature service, and metallurgy and heavy industry. The shared rules come first, then the differences that matter per industry, and a selection table that maps medium and condition to a mounting method and a wetted-parts choice.</p>
-
-<h2>What all four industries have in common</h2>
-
-<p>Four rules apply in every one of these plants. Getting them right removes most of the failures that look like instrument faults but are really installation faults.</p>
-
-<h2>Impulse lines must slope, and they must be short</h2>
-
-<p>A horizontal impulse line is a trap. Gas pockets collect at the high point of a liquid line and liquid slugs collect at the low point of a gas line; either one adds an error to the reading that no zero adjustment can remove. Run liquid lines with a fall of at least 1:12 toward the process or toward a vent, and gas lines with a rise of the same slope toward the process. Keep total length under about three metres where the layout allows it, and minimise the number of fittings, because each additional union is another place for a leak or a blockage to start.</p>
-
-<h2>Mount so the drain and vent are actually usable</h2>
-
-<p>Differential transmitters have a high and a low side, and both need a way to be bled and drained in place. If the manifold is rotated so the vent screw faces the wall or the pipe, commissioning and later maintenance both become guesswork. Decide the orientation from the manifold drawing, not from what looks tidy.</p>
-
-<h2>Isolate before you pressurise, and label the valves</h2>
-
-<p>Every installation should have a root valve at the tapping and, for differential service, a three-valve or five-valve manifold. Label the equalising valve. Most damaged diaphragms on new installations come from a transmitter being pressurised on one side only, with the equalising valve closed, before the second side is connected.</p>
-
-<h2>Earth the loop once, at the right end</h2>
-
-<p>Shielded cable should be earthed at the control-panel end only. Earthing both ends creates a loop that carries circulating current through the shield and injects noise into the signal. In plants with heavy variable-frequency drives, run signal cable in its own tray or conduit, and cross power cables at right angles rather than running parallel to them.</p>
-
-<h2>Power generation: steam, vibration and long cable runs</h2>
-
-<p>In a power station the pressure transmitter is usually measuring steam, feedwater or condensate, and it is usually mounted a long way from the control room.</p>
-
-<h2>Condensate pots are not optional on steam service</h2>
-
-<p>On a steam line the transmitter must see a column of condensate, not live steam. Fit a condensate pot at the same height on both impulse lines of a differential transmitter so the static head cancels, and fill both legs before commissioning. If one leg fills faster than the other, the differential reading will drift for days until the levels equalise.</p>
-
-<h2>Keep the diaphragm below the steam temperature</h2>
-
-<p>A transmitter rated to 85 °C at the process connection will not survive a steam line at 300 °C if the impulse line is short and uninsulated. Either use a standoff or capillary that puts distance between the diaphragm and the hot medium, or select a high-temperature version with a suitable fill fluid. Insulating the impulse line but leaving the transmitter body exposed is the common mistake: the line stays hot and heat conducts into the electronics housing.</p>
-
-<h2>Vibration shortens the life of the connector before it shortens the sensor</h2>
-
-<p>On turbine decks and near feed pumps, the failure point is usually the cable entry, not the sensor. Use a rigid mounting bracket, strain-relieve the cable within 300 mm of the housing, and prefer a fixed cable over a plug connector where vibration is continuous.</p>
-
-<h2>Pharmaceutical and bioprocess: cleanliness, cleanability and documentation</h2>
-
-<p>In bioprocess service the instrument is part of a validated system, so the installation has to be cleanable and traceable as well as accurate.</p>
-
-<h2>Flush diaphragm, not a pocket</h2>
-
-<p>A standard threaded connection leaves a small dead volume between the diaphragm and the process. In a bioreactor or a media line that volume cannot be cleaned in place and becomes a hold-up point. Use a flush-diaphragm connection with a hygienic clamp or an appropriate sanitary thread so the diaphragm sits flush with the pipe bore.</p>
-
-<h2>Mount for drainability</h2>
-
-<p>Install the transmitter so that the process connection drains by gravity into the line or into a defined low point. Horizontal mounting with the diaphragm at the bottom of a dead leg is the classic source of residue and of slow response after cleaning.</p>
-
-<h2>Temperature at the diaphragm after SIP</h2>
-
-<p>Steam-in-place cycles put the diaphragm at temperatures well above the process condition. Check the maximum diaphragm temperature of the selected fill fluid against the SIP cycle, not against the normal process temperature. Where the margin is thin, a diaphragm seal with a longer capillary is cheaper than a shorter service life.</p>
-
-<h2>Keep the installation record</h2>
-
-<p>Record the model, serial number, range, calibration date, connection type and the materials of the wetted parts for every instrument installed in a validated area. When a deviation is investigated later, this record is what makes the investigation short.</p>
-
-<h2>Steam and high-temperature service: the temperature budget</h2>
-
-<p>High-temperature service punishes any assumption that the housing temperature follows the ambient temperature.</p>
-
-<h2>Work out the real diaphragm temperature</h2>
-
-<p>The diaphragm temperature is set by the medium, the length and insulation of the impulse line, and the ambient air around the transmitter. A short uninsulated line on a 250 °C header can put the diaphragm well above 100 °C even when the ambient is 30 °C. Add a standoff, a capillary or a condensing section until the calculated diaphragm temperature sits at least 20 °C below the rated maximum of the fill fluid.</p>
-
-<h2>Zero drift on hot service is usually a fill-fluid effect</h2>
-
-<p>When a transmitter on hot service drifts at zero but reads correctly at pressure, the cause is often a partially vaporised fill fluid or a diaphragm that has been stressed beyond its elastic range. Check the temperature history before replacing the instrument.</p>
-
-<h2>Metallurgy and heavy industry: dust, slag and water cooling</h2>
-
+</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-25.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / Installing Pressure Transmitters by Industry: Power, Pharmaceutical, Steam and Metallurgy</p><h1>Installing Pressure Transmitters by Industry: Power, Pharmaceutical, Steam and Metallurgy</h1><p class="meta">Published 2026-12-21</p><article><p class="xp-lead">Installation decides more of a pressure transmitter's service life than its datasheet does. The same instrument that runs for eight years on a water line can fail in eleven months on a steam header, and the difference is almost never the electronics. It is the impulse line, the mounting angle, the temperature at the diaphragm and the way the loop is earthed.</p>
+<h2>Why Installation Outlives the Datasheet</h2>
+<p>A datasheet describes an instrument on a bench at 25 °C. A plant subjects it to a hot medium, a pipe that moves, a cable tray next to a drive, and a maintenance team that has four hours to commission it. Where those conditions are handled, the instrument meets its specification for years; where they are not, the specification is irrelevant.</p>
+<p>The four industries below — power generation, pharmaceutical and bioprocess, steam and high temperature, and metallurgy — are the ones that punish assumptions hardest, and they punish them differently. Power generation punishes heat and vibration. Pharmaceutical punishes anything that cannot be cleaned or documented. Steam punishes any underestimate of diaphragm temperature. Metallurgy punishes dust, radiant heat and water.</p>
+<p>The shared rules come first because they remove most of what looks like an instrument fault but is really an installation fault. The per-industry sections then cover what the shared rules do not.</p>
+<h2>Four Rules That Apply in Every Plant</h2>
+<p><b>Impulse lines must slope and must be short.</b> A horizontal impulse line is a trap: gas collects at the high point of a liquid line, liquid collects at the low point of a gas line, and either adds an error that no zero adjustment can remove.</p>
+<p><b>The drain and vent must be usable where they end up.</b> Differential transmitters have a high and a low side, and both need to be bled in place. If the manifold is rotated so the vent screw faces the wall, commissioning and every later maintenance visit become guesswork.</p>
+<p><b>Isolate before pressurising, and label the equalising valve.</b> Every installation needs a root valve at the tapping and, for differential service, a three-valve or five-valve manifold. Most diaphragms damaged on new installations were pressurised on one side with the equalising valve closed.</p>
+<p><b>Earth the shield once, at the panel end.</b> Earthing both ends creates a loop that carries circulating current through the shield and injects noise into the signal. In plants with heavy variable-frequency drives, run signal cable in its own tray and cross power cables at right angles.</p>
+<h2>Impulse Lines: Slope, Length and the Traps Nobody Sees</h2>
+<p>Run liquid lines with a fall of at least 1:12 toward the process or toward a vent, and gas lines with a rise of the same slope toward the process. The slope is not cosmetic: it decides whether the line fills with the medium it is meant to carry or with the other phase.</p>
+<p>Keep the total length under about three metres where the layout allows, and minimise the number of fittings. Every additional union is another place for a leak, a blockage or an air pocket, and the failure usually appears months later as a reading that moves slowly and reads low.</p>
+<p>Support the line along its run. An unsupported impulse line on a vibrating pipe fatigues at the fitting, and the leak that follows is often blamed on the transmitter's connection thread.</p>
+<h2>Manifolds, Isolation and the Valve You Must Label</h2>
+<p>The equalising valve exists to keep both sides of a differential transmitter at the same pressure while the installation is being commissioned. Its position during pressurisation is the difference between a working diaphragm and a stretched one, which is why it has to be labelled conspicuously rather than left as the middle handle.</p>
+<p>Three-valve and five-valve manifolds add drain and vent isolation. Whichever pattern is used, the sequence matters: open the equalising valve, bring both sides live, then close it. Reversing that order on a hot line is how a diaphragm gets pushed through its range in one direction.</p>
+<p>Write the sequence on the manifold tag. A commissioning procedure that lives only in a document is not available to the technician who is standing on a ladder at night.</p>
+<h2>Earthing and Cable Routing Where Drives Run</h2>
+<p>Shielded cable earthed at the control-panel end only is the standard answer, and it is the answer because earthing both ends creates a loop. In a plant with large drives, the shield will pick up the drive's common-mode voltage unless it is routed away from the motor cables.</p>
+<p>Where signal and power must cross, cross at right angles. Where they must run parallel, keep at least 300 mm of separation, more where the drive cable is unshielded. These are not preferences; a 4-20 mA loop carrying a few microamps of noise shows up as a reading that steps in time with a conveyor.</p>
+<p>Check the earth at the transmitter housing too. A housing that is intentionally isolated from earth, and then bolted to an earthed bracket, has just become a second earth point for the shield.</p>
+<h2>Power Generation: Condensate Pots, Heat and Vibration</h2>
+<p>In a power station the transmitter usually measures steam, feedwater or condensate, and it usually sits a long way from the control room. That combination makes the installation, not the instrument, the thing that fails.</p>
+<p><b>Condensate pots are not optional on steam service.</b> The transmitter must see a column of condensate, not live steam. Fit a pot at the same height on both impulse lines of a differential transmitter so the static head cancels, and fill both legs before commissioning. If one leg fills faster than the other, the differential reading drifts for days until the levels equalise — and the drift will be investigated as a transmitter fault.</p>
+<p><b>Keep the diaphragm below the steam temperature.</b> A transmitter rated to 85 °C at the process connection will not survive a 300 °C header if the impulse line is short and uninsulated. Use a standoff or a capillary to put distance between the diaphragm and the hot medium, or select a high-temperature version with a suitable fill fluid. Insulating the impulse line and leaving the housing exposed is the common mistake: the line stays hot and heat conducts into the electronics.</p>
+<p><b>Vibration breaks the connector before it breaks the sensor.</b> On turbine decks and near feed pumps, the failure point is the cable entry. Use a rigid bracket tied to a stiff member, strain-relieve the cable within 300 mm of the housing, and prefer a fixed cable over a plug connector where vibration is continuous.</p>
+<p>Differential measurements on feedwater and condensate are usually taken with a <a href="/product/shc3351-differential-pressure-transmitter/">differential transmitter</a> rather than two gauge units, because the static head on both legs then cancels by construction.</p>
+<h2>Pharmaceutical: Cleanability, Drainability and SIP</h2>
+<p>In bioprocess service the instrument is part of a validated system, so the installation has to be cleanable and traceable as well as accurate. A measurement that is correct but cannot be cleaned is a deviation waiting to be written.</p>
+<p><b>Flush diaphragm, not a pocket.</b> A standard threaded connection leaves a small dead volume between the diaphragm and the process. In a bioreactor or a media line that volume cannot be cleaned in place and becomes a hold-up point. The <a href="/product/shc16-flush-diaphragm-pressure-transmitter/">SHC16 flush diaphragm transmitter</a> uses a hygienic clamp or sanitary thread so the diaphragm sits flush with the bore.</p>
+<p><b>Mount for drainability.</b> Install so the process connection drains by gravity into the line or into a defined low point. Horizontal mounting with the diaphragm at the bottom of a dead leg is the classic source of residue and of slow response after cleaning.</p>
+<p><b>Temperature at the diaphragm after SIP.</b> Steam-in-place cycles put the diaphragm well above the process condition. Check the fill fluid's maximum diaphragm temperature against the SIP cycle, not against the normal process temperature. Where the margin is thin, a diaphragm seal with a longer capillary is cheaper than a shorter service life.</p>
+<p><b>Keep the installation record.</b> Model, serial number, range, calibration date, connection type and the materials of the wetted parts, for every instrument in a validated area. When a deviation is investigated two years later, this record is what makes the investigation short.</p>
+<h2>Steam and High Temperature: Calculate the Diaphragm Temperature</h2>
+<p>High-temperature service punishes any assumption that housing temperature follows ambient temperature. It does not: the diaphragm sits at the end of a heat path that starts in the medium.</p>
+<p>The real diaphragm temperature is set by the medium, the length and insulation of the impulse line, and the air around the transmitter. A short uninsulated line on a 250 °C header can put the diaphragm well above 100 °C with the ambient at 30 °C. Add a standoff, a capillary or a condensing section until the calculated diaphragm temperature sits at least 20 °C below the rated maximum of the fill fluid.</p>
+<p>Zero drift on hot service is usually a fill-fluid effect. When a transmitter drifts at zero but reads correctly at pressure, the cause is often a partially vaporised fill fluid or a diaphragm stressed beyond its elastic range. Check the temperature history before replacing the instrument — a replacement will fail the same way.</p>
+<p>Superheated steam adds a second problem: the medium is dry, so there is no condensate film to protect the diaphragm, and the heat transfer coefficient at the metal is high. A <a href="/product/shc1151-3051-capacitance-smart-transmitter/">capacitance smart transmitter</a> with a high-temperature fill and a condensing section is the usual configuration.</p>
+<h2>Metallurgy: Dust, Slag and Cooling Water</h2>
 <p>In a steel plant or a foundry the transmitter is exposed to radiant heat, abrasive dust, water spray from cooling systems and occasional slag splatter.</p>
-
-<h2>Protect the housing, not just the diaphragm</h2>
-
-<p>An IP65 housing is adequate for dust but not for continuous water spray from a cooling line. Where wash-down or spray is routine, specify IP67 and mount with the cable entry pointing down. A simple sheet-metal heat shield between the transmitter and the furnace side will often do more for service life than a higher temperature rating.</p>
-
-<h2>Flush and purge points on slurry and dust-laden media</h2>
-
-<p>In slurry service the tapping blocks within weeks unless there is a flush connection. Fit a flushing ring or a purge port, and size the root valve so that the line can be blown through without removing the transmitter.</p>
-
-<h2>Watch the mounting on vibrating structures</h2>
-
-<p>Mounting directly on a vibrating structure transfers that vibration into the sensor. Use a bracket tied to a stiffer member, or a short flexible impulse line, and keep the transmitter mass off long unsupported pipework.</p>
-
-<h2>Selection table by industry</h2>
-
-<table>
-<thead><tr><th>Industry</th><th>Typical medium</th><th>Mounting practice</th><th>Wetted parts</th><th>Starting model</th></tr></thead>
+<p><b>Protect the housing, not just the diaphragm.</b> An IP65 housing is adequate for dust but not for continuous spray from a cooling line. Where wash-down is routine, specify IP67 and mount with the cable entry pointing down. A sheet-metal heat shield between the transmitter and the furnace side will often do more for service life than a higher temperature rating.</p>
+<p><b>Flush and purge points on slurry and dust-laden media.</b> In slurry service the tapping blocks within weeks unless there is a flush connection. Fit a flushing ring or purge port, and size the root valve so the line can be blown through without removing the transmitter.</p>
+<p><b>Watch the mounting on vibrating structures.</b> Mounting directly on a vibrating structure transfers that vibration into the sensor. Use a bracket tied to a stiffer member or a short flexible impulse line, and keep the transmitter mass off long unsupported pipework.</p>
+<p>Where the area is classified, the housing question becomes a certification question: an <a href="/product/shc20-21-explosion-proof-pressure-transmitter/">explosion-proof transmitter</a> is selected on the area classification first and the pressure range second, not the other way round.</p>
+<h2>Selection Table by Industry</h2>
+<table class="xp-spec">
+<caption>Mounting practice and wetted parts by industry</caption>
 <tbody>
-<tr><td>Power generation</td><td>Steam, feedwater, condensate</td><td>Condensate pots both legs, standoff on hot lines, rigid bracket</td><td>316L diaphragm, high-temperature fill</td><td><a href="/product/shc3351-differential-pressure-transmitter-equivalent/">3051S equivalent</a></td></tr>
-<tr><td>Pharmaceutical / bioprocess</td><td>Media, buffer, WFI</td><td>Flush diaphragm, hygienic clamp, drainable orientation</td><td>316L, Ra 0.4 µm, SIP-rated fill</td><td><a href="/product/shc16-flush-diaphragm-pressure-transmitter/">SHC16 flush diaphragm</a></td></tr>
-<tr><td>Steam / high temperature</td><td>Saturated and superheated steam</td><td>Condensing section, capillary or standoff, insulated line only</td><td>316L or Hastelloy diaphragm, high-temperature fill</td><td><a href="/product/shc1151-3051-capacitance-smart-transmitter/">3051 equivalent</a></td></tr>
-<tr><td>Metallurgy / heavy industry</td><td>Hydraulic oil, cooling water, slurry</td><td>Heat shield, IP67 housing, purge port, stiff bracket</td><td>316L, flush or extended diaphragm</td><td><a href="/product/shc30-industrial-pressure-transmitter/">SHC30 industrial</a></td></tr>
+<tr>
+<th>Industry</th>
+<th>Typical medium</th>
+<th>Mounting practice</th>
+<th>Wetted parts</th>
+<th>Starting model</th>
+</tr>
+<tr>
+<td>Power generation</td>
+<td>Steam, feedwater, condensate</td>
+<td>Condensate pots both legs, standoff on hot lines, rigid bracket</td>
+<td>316L diaphragm, high-temperature fill</td>
+<td><a href="/product/shc3351-differential-pressure-transmitter/">SHC3351 differential</a></td>
+</tr>
+<tr>
+<td>Pharmaceutical / bioprocess</td>
+<td>Media, buffer, WFI</td>
+<td>Flush diaphragm, hygienic clamp, drainable orientation</td>
+<td>316L, Ra 0.4 µm, SIP-rated fill</td>
+<td><a href="/product/shc16-flush-diaphragm-pressure-transmitter/">SHC16 flush diaphragm</a></td>
+</tr>
+<tr>
+<td>Steam / high temperature</td>
+<td>Saturated and superheated steam</td>
+<td>Condensing section, capillary or standoff, insulated line only</td>
+<td>316L or Hastelloy diaphragm, high-temperature fill</td>
+<td><a href="/product/shc1151-3051-capacitance-smart-transmitter/">SHC1151/3051 capacitance</a></td>
+</tr>
+<tr>
+<td>Metallurgy / heavy industry</td>
+<td>Hydraulic oil, cooling water, slurry</td>
+<td>Heat shield, IP67 housing, purge port, stiff bracket</td>
+<td>316L, flush or extended diaphragm</td>
+<td><a href="/product/shc30-industrial-pressure-transmitter/">SHC30 industrial</a></td>
+</tr>
 </tbody>
 </table>
-
-<h2>Commissioning checklist</h2>
-
+<h2>Commissioning Checklist</h2>
 <ul>
 <li>Impulse lines sloped, supported and leak-tested before the transmitter is connected.</li>
 <li>Condensate pots filled on both legs of differential steam service.</li>
 <li>Equalising valve open during pressurisation, then closed after both sides are live.</li>
 <li>Zero checked at process conditions, not only at ambient.</li>
-<li>Shield earthed at the panel end only.</li>
+<li>Shield earthed at the panel end only, with no second earth at the housing.</li>
 <li>Diaphragm temperature calculated and recorded against the fill-fluid limit.</li>
 <li>Housing orientation and cable entry arranged so water cannot run into the entry.</li>
+<li>Valve tag and commissioning sequence left on the manifold, not only in the file.</li>
 </ul>
-
-<p>If the medium is aggressive rather than hot, the material question dominates instead of the temperature question; that case is covered in the guide on <a href="/articles/wetted-material-and-diaphragm-selection-for-chemical-and-aggressive-media/">wetted material and diaphragm selection</a>. Where the application needs a specific reference model, the equivalent-model pages state the published specification and the points to check before substitution.</p>
-
-<h2>Fault finding quick reference</h2>
-<table>
-<thead><tr><th>Symptom</th><th>Most likely cause</th><th>First check</th></tr></thead>
+<h2>Fault Finding by Industry</h2>
+<table class="xp-spec">
+<caption>Fault finding, installation-related faults by industry</caption>
 <tbody>
-<tr><td>Zero drifts but span is correct</td><td>Fill fluid partly vaporised or diaphragm stressed</td><td>Check diaphragm temperature against the fill-fluid limit</td></tr>
-<tr><td>Reading spikes when a pump starts</td><td>Air in the impulse line, or a loose cable entry</td><td>Bleed the lines, check the connector and strain relief</td></tr>
-<tr><td>Reading reads low and moves slowly</td><td>Impulse line partly blocked by process deposit</td><td>Open the root valve, purge the tapping, check the slope</td></tr>
-<tr><td>Differential zero shifts after a steam shutdown</td><td>Condensate levels unequal in the two legs</td><td>Refill both legs, verify pots are at the same height</td></tr>
-<tr><td>Output pinned at 3.6 mA or 21 mA</td><td>Loop supply, wiring or a saturated range</td><td>Measure loop voltage at the transmitter terminals</td></tr>
+<tr>
+<th scope="row">Zero drifts but span is correct</th>
+<td>Fill fluid partly vaporised or diaphragm stressed beyond its elastic range. Check the diaphragm temperature history against the fill limit before replacing anything.</td>
+</tr>
+<tr>
+<th scope="row">Reading spikes when a pump starts</th>
+<td>Air in the impulse line, or a loose cable entry on a vibrating bracket. Bleed the lines, then check the connector and strain relief.</td>
+</tr>
+<tr>
+<th scope="row">Reading reads low and moves slowly</th>
+<td>Impulse line partly blocked by process deposit. Open the root valve, purge the tapping, verify the slope and the number of fittings.</td>
+</tr>
+<tr>
+<th scope="row">Differential zero shifts after a steam shutdown</th>
+<td>Condensate levels unequal in the two legs. Refill both legs and verify the pots are at the same height.</td>
+</tr>
+<tr>
+<th scope="row">Output pinned at 3.6 mA or 21 mA</th>
+<td>Loop supply, wiring, or a saturated range on a pressurised line. Measure loop voltage at the transmitter terminals.</td>
+</tr>
+<tr>
+<th scope="row">Clean-in-place returns a slow response for days</th>
+<td>Dead volume in a threaded connection holding residue. Move to a flush diaphragm and re-orient to drain.</td>
+</tr>
+<tr>
+<th scope="row">Reading steps in time with a conveyor or a drive</th>
+<td>Noise on the signal cable, or a double-earthed shield. Separate the trays, cross at right angles, earth at one end.</td>
+</tr>
 </tbody>
 </table>
-<h2>Models used in this application</h2>
-<ul>
-<li><a href="/product/shc30-industrial-pressure-transmitter/">SHC30 Industrial Pressure Transmitter</a></li>
-<li><a href="/product/shc16-flush-diaphragm-pressure-transmitter/">SHC16 Flush Diaphragm Pressure Transmitter</a></li>
-<li><a href="/product/shc1151-3051-capacitance-smart-transmitter/">SHC1151/3051 Capacitance Smart Transmitter</a></li>
-</ul></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>
+<h2>Models for this service</h2>
+<ul class="xp-related">
+<li><a href="/product/shc3351-differential-pressure-transmitter/">SHC3351 Differential Pressure Transmitter</a> &mdash; Feedwater and condensate differential, both legs condensing.</li>
+<li><a href="/product/shc16-flush-diaphragm-pressure-transmitter/">SHC16 Flush Diaphragm Pressure Transmitter</a> &mdash; Hygienic clamp connections, high-temperature variants to 150 °C or 300 °C.</li>
+<li><a href="/product/shc1151-3051-capacitance-smart-transmitter/">SHC1151/3051 Capacitance Smart Transmitter</a> &mdash; Steam and high-temperature service with a condensing section.</li>
+<li><a href="/product/shc30-industrial-pressure-transmitter/">SHC30 Industrial Pressure Transmitter</a> &mdash; Heavy industry, IP65 or IP67 housing, heat shield mounting.</li>
+<li><a href="/product/shc20-21-explosion-proof-pressure-transmitter/">SHC20/21 Explosion-proof Pressure Transmitter</a> &mdash; Classified areas, Exd IIC T6.</li>
+</ul>
+<p>The full range is listed under <a href="/product-category/pressure-measurement/">pressure measurement</a>. Where the medium is aggressive rather than hot, the material question dominates instead of the temperature question; that case is covered in <a href="/articles/wetted-material-and-diaphragm-selection-for-chemical-and-aggressive/">wetted material and diaphragm selection</a>. For an installation review, contact XASHC at <a href="mailto:shc-sensor@foxmail.com">shc-sensor@foxmail.com</a> or +86 155 2928 3736.</p></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>

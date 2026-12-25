@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How to Specify a Pressure Transmitter for Water and Wastewater — XASHC</title><meta name="description" content="Specification for Water and Wastewater is less about the datasheet headline range and more about the four or five conditions that will decide whether the instru"><link rel="canonical" href="https://shcsensors.com/articles/how-to-specify-a-pressure-transmitter-for-water-and-wastewater/"><style>body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2933;line-height:1.65;background:#fff}
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How to Specify a Pressure Transmitter for Water and Wastewater — XASHC</title><meta name="description" content="Most specification failures in water and wastewater are not range errors. They are moisture, fouling and hydrogen sulphide, three conditions that decide whether"><link rel="canonical" href="https://shcsensors.com/articles/how-to-specify-a-pressure-transmitter-for-water-and-wastewater/"><style>body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2933;line-height:1.65;background:#fff}
 .wrap{max-width:900px;margin:0 auto;padding:0 20px}
 header{border-bottom:1px solid #e3e7ec;padding:18px 0;margin-bottom:8px}
 header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
@@ -20,47 +20,185 @@ footer{margin-top:56px;border-top:1px solid #e3e7ec;padding:24px 0 40px;font-siz
 .faq dt{font-weight:600;font-size:15px;margin:16px 0 6px;color:#0f1c2b}
 .faq dd{margin:0;font-size:14.5px;color:#3d4a58}
 a{color:#0b5cad}
-</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-24.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / How to Specify a Pressure Transmitter for Water and Wastewater</p><h1>How to Specify a Pressure Transmitter for Water and Wastewater</h1><p class="meta">Published 2026-12-24</p><article><p class="xp-lead">Specification for Water and Wastewater is less about the datasheet headline range and more about the four or five conditions that will decide whether the instrument survives its first year in service.</p>
+</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-25.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / How to Specify a Pressure Transmitter for Water and Wastewater</p><h1>How to Specify a Pressure Transmitter for Water and Wastewater</h1><p class="meta">Published 2026-12-24</p><article><p class="xp-lead">Most specification failures in water and wastewater are not range errors. They are moisture, fouling and hydrogen sulphide, three conditions that decide whether a transmitter is still reading correctly after its first year in a wet well.</p>
 <h2>Process Conditions in Water and Wastewater</h2>
-<p>Municipal and industrial water systems combine low static pressure with a high risk of moisture ingress at the cable gland and the housing seal. Level measurement in wet wells and sumps is usually done with a submersible transmitter referenced to atmosphere through a vented cable.</p>
-<p>Lightning-induced surges on long cable runs destroy transmitters that have no surge protection. Condensation inside the housing after a temperature swing is a more common failure cause than the sensor itself.</p>
-<h2>Start From the Process, Not the Datasheet</h2>
-<p>The range printed on a datasheet is a measurement capability, not a recommendation for the application. The working point of the process, its normal fluctuation band and its worst-case excursion together define what the transmitter actually has to do.</p>
-<p>A useful rule is to place the normal operating pressure in the middle third of the selected range. That keeps resolution usable at the low end and leaves headroom for the peaks that every process produces but few drawings record.</p>
-<p>Overpressure capability deserves separate attention. A transmitter that is accurate at nominal pressure but permanently shifted after a single spike is not suitable, however good its steady-state specification looks.</p>
-<h2>Range, Overpressure and the Cost of Headroom</h2>
-<p>Selecting a range that is too wide degrades resolution and makes a small but real pressure change invisible. Selecting one that is too tight trades that resolution for a shorter service life.</p>
-<p>Where the process includes pump start-up, valve closure or thermal expansion, the peak pressure rather than the steady pressure should drive the range decision. A safety factor of 1.5 on the peak is a practical starting point for most liquid systems.</p>
-<p>The instrument is usually the cheapest part of the measurement; the piping, cabling and labour around it cost more.</p>
-<h2>What Fails in Practice</h2>
-<p>Condensation inside the housing after a temperature swing is a more common failure cause than the sensor itself. Silt and debris block the sensing port of a submersible unit and produce a reading that slowly drifts low. Lightning-induced surges on long cable runs destroy transmitters that have no surge protection.</p>
-<p>Choose an IP68 submersible design with a sealed vented cable for sump and wet-well duty rather than a standard IP65 unit. For differential pressure across filters, a micro-differential transmitter resolves the small pressure drop that a standard unit cannot. Add surge protection at the panel end where the cable run exceeds roughly 30 m in exposed locations.</p>
-<h2>Wetted Materials and the Process Connection</h2>
-<p>The diaphragm and the process connection see the medium first. Material selection follows the chemistry of the process, its temperature and its concentration, in that order of importance.</p>
-<p>Thread type affects both sealing reliability and maintenance time. A connection that needs a specific sealant or a precise torque is a recurring source of leaks in plants where maintenance staff rotate.</p>
-<p>Nothing in the specification prevents a good installation from being made bad by a rushed commissioning, and vice versa.</p>
-<h2>Output, Supply and Electrical Environment</h2>
-<p>The output signal should match what the control system already accepts. Adding a signal converter to accommodate an unusual output adds a failure point and a calibration step.</p>
-<p>Supply voltage tolerance matters in plants with long cable runs, where the voltage at the transmitter can be noticeably lower than at the panel.</p>
-<p>Instrument selection in this area is usually reviewed once every few years, so the decision tends to outlive the person who made it.</p>
-<h2>A Practical Specification Checklist</h2>
-<p>Write down the medium, the normal and maximum pressure, the temperature at the diaphragm, the required accuracy, the output signal, the supply, the process connection, the electrical connection and the area classification.</p>
-<p>If any of those nine items is unknown, the specification is not finished. Filling them in before ordering is cheaper than correcting them after commissioning.</p>
-<p>Where the plant has no recorded history for this measurement point, a short commissioning log is the cheapest way to create one.</p>
-<h2>Specifications of the Instrument Discussed</h2>
-<table class="xp-spec"><caption>Key specifications, SHC40 Differential Pressure Transmitter</caption><tbody><tr><th scope="row">Measuring range</th><td>0 ~ 20 kPa ... 5 MPa</td></tr><tr><th scope="row">Pressure type</th><td>Differential pressure</td></tr><tr><th scope="row">Supply voltage</th><td>24 VDC, 12 VDC</td></tr><tr><th scope="row">Output signal</th><td>4-20 mA, 1-5 V, 0-5 V, 0-10 V</td></tr><tr><th scope="row">Accuracy</th><td>0.1, 0.25, 0.5 %FS optional</td></tr><tr><th scope="row">Compensation temperature</th><td>-10 ~ 70 degC</td></tr><tr><th scope="row">Working temperature</th><td>-20 ~ 85 degC</td></tr><tr><th scope="row">Process connection</th><td>C1 M20x1.5 / C2 G1/2 / C3 NPT1/2</td></tr><tr><th scope="row">Protection class</th><td>IP65</td></tr><tr><th scope="row">Wetted material</th><td>304 SS thread, 316L SS sensor</td></tr><tr><th scope="row">Long-term stability</th><td>+/-0.2 %FS/year</td></tr><tr><th scope="row">Overload capacity</th><td>150 %FS</td></tr></tbody></table>
-<p>The alternative considered here is the SHC42 Micro Differential Pressure Transmitter, which is often specified alongside the SHC40 Differential Pressure Transmitter where the duty spans two different protection concepts or two different pressure ranges.</p>
-<table class="xp-spec"><caption>Key specifications, SHC42 Micro Differential Pressure Transmitter</caption><tbody><tr><th scope="row">Measuring range</th><td>-100 kPa ... 0~0.5 kPa ... 600 kPa</td></tr><tr><th scope="row">Pressure type</th><td>Differential pressure</td></tr><tr><th scope="row">Supply voltage</th><td>24 VDC, 12 VDC</td></tr><tr><th scope="row">Output signal</th><td>4-20 mA, 1-5 V, 0-5 V, 0-10 V</td></tr><tr><th scope="row">Accuracy</th><td>0.5 %FS</td></tr><tr><th scope="row">Compensation temperature</th><td>0 ~ 50 degC</td></tr><tr><th scope="row">Working temperature</th><td>-10 ~ 60 degC</td></tr><tr><th scope="row">Process connection</th><td>C1 M10x1</td></tr><tr><th scope="row">Protection class</th><td>IP65</td></tr><tr><th scope="row">Housing material</th><td>Aluminium alloy</td></tr><tr><th scope="row">Long-term stability</th><td>+/-0.2 %FS/year</td></tr><tr><th scope="row">Overload capacity</th><td>150 %FS</td></tr></tbody></table>
-<h2>Where This Measurement Is Used</h2>
-<p>Typical installation points include pump discharge headers, filter differential pressure, aeration basins, wet wells and sumps. The same instrument type is usually specified across all of them within one plant, which keeps spares and calibration procedures consistent.</p>
-<h2>Selection Criteria at a Glance</h2>
-<table class="xp-spec"><caption>Decision points for SHC40 Differential Pressure Transmitter</caption><tbody><tr><th scope="row">Process risk</th><td>Condensation inside the housing after a temperature swing is a more common failure cause than the sensor itself.</td></tr><tr><th scope="row">Mitigation</th><td>Choose an IP68 submersible design with a sealed vented cable for sump and wet-well duty rather than a standard IP65 unit.</td></tr><tr><th scope="row">Recommended range</th><td>Working pressure in the middle third of span, with 1.5x headroom on the highest repeatable peak</td></tr><tr><th scope="row">Wetted parts</th><td>304 SS thread, 316L SS sensor</td></tr><tr><th scope="row">Electrical protection</th><td>IP65</td></tr></tbody></table>
+<p>Municipal and industrial water systems combine low static pressure with a high risk of moisture ingress at the cable gland and the housing seal. Apart from pump discharge headers and filter banks, most measurement points sit below 1 MPa, and many sit below 100 kPa. A wide range chosen out of habit throws away most of the resolution on those points.</p>
+<p>Wet wells, sumps and aeration basins need a submersible transmitter referenced to atmosphere through a vented cable. The reference side is the weak point: if the vent tube takes water, the reading drifts high and no amount of zero adjustment brings it back.</p>
+<h2>Sizing the Range Around Pump Transients</h2>
+<p>On a pump discharge header the steady pressure is the least interesting number. Pump start-up and check valve closure produce a peak that can reach two to three times the running pressure within a few hundred milliseconds, and that peak is what damages the sensor.</p>
+<p>Size the range on the highest repeatable peak rather than the steady value, then check that the normal operating point still lands in the middle third of the span. Where both cannot be met, the honest choice is a higher overpressure rating instead of a wider range, because widening the range costs resolution on every reading for the life of the instrument.</p>
+<p>Filter differential pressure is the opposite case. A clean filter on a municipal water line often drops only 5 to 15 kPa, and a transmitter with a 1 MPa span cannot resolve the change that tells you the filter is loading. A <a href="/product/shc42-micro-differential-pressure-transmitter/">micro-differential unit</a> ranged at a few hundred kPa or below is the correct instrument here, not a scaled-down process transmitter.</p>
+<h2>Wet-well Level and Pump Cycling</h2>
+<p>Wet wells account for a large share of the level transmitters in a plant and for most of the ones that fail early. The duty is a slow level change punctuated by pump cycling, and each cycle brings both a pressure transient and a mechanical disturbance in the well.</p>
+<p>Two installation choices decide the service life. Mount the transmitter where the pump suction cannot draw air past the sensing face, because a vortex forming at the suction inlet will pull the reading around with the pump instead of with the water. Keep the reference end of the vented cable in dry air, inside the well head or in a junction box above the high-water line, never in a low loop where condensate collects.</p>
+<p>Where the level signal drives pump start and stop, response time and damping matter more than the accuracy class. A fast noisy signal cycles pumps on ripple; the same signal damped over a few seconds gives a stable duty without losing real level changes. The <a href="/product/shc-4t-submersible-level-transmitter/">SHC-4T submersible level transmitter</a> covers this duty, and the installation limits are set out in more detail in <a href="/articles/submersible-level-transmitters-deep-wells-and-wastewater-sumps/">this article on deep wells and wastewater sumps</a>.</p>
+<h2>Rag, Grit and Sensor Fouling</h2>
+<p>Raw sewage carries material that no process transmitter was designed for. Rags wrap around a submersible body, grit settles on a horizontal diaphragm, and grease coats the sensing face until the reading stops following the level.</p>
+<p>A flush diaphragm mounted vertically with the sensing face pointing down sheds most of this material. Where the medium is heavy with solids, an open face is better than a small port, and a port that can be rodded out without removing the instrument saves a confined space entry later.</p>
+<p>Fouling does not appear as a fault. It appears as a slow drift that gets accepted as normal because nobody compares the reading against a manual dip. A monthly dip check on critical wells catches it before the drift turns into a pump running dry.</p>
+<h2>Hydrogen Sulphide Attack on Wetted Parts</h2>
+<p>Sulphide in sewage and in sludge digesters attacks a thin diaphragm in a way that a general corrosion table does not capture. The failure is pitting through the diaphragm rather than uniform wastage, and it appears fastest where the medium is stagnant and sulphide concentration builds up.</p>
+<p>316L is the minimum for this service and is adequate in most municipal sewage once the diaphragm is flush and the medium keeps moving. Where the reading is taken in a stagnant sump, or where the works receives industrial discharge with high sulphide, a Hastelloy diaphragm or a coated face is worth the extra cost. A diaphragm that pits through leaks process fluid into the sensor and gives no warning until the output goes open circuit. The material trade-offs are covered in more detail in <a href="/articles/wetted-material-and-diaphragm-selection-for-chemical-and-aggressive/">this article on wetted material selection</a>.</p>
+<h2>What Actually Fails in a Wet Well</h2>
+<p>Condensation inside the housing after a temperature swing is a more common failure cause than the sensor itself, and it usually starts at a cable gland that was tightened by hand in the rain. Lightning-induced surges on long cable runs destroy transmitters that have no surge protection; a run beyond roughly 30 m in an exposed location should be treated as needing a surge arrester at the panel end.</p>
+<p>Silt and debris block the sensing port of a submersible unit and produce a reading that drifts low without any error indication. A blocked port looks exactly like a falling level, which is why the dip check matters more than any diagnostic in the transmitter.</p>
+<h2>Materials for Sewage, Sludge and Chlorinated Water</h2>
+<p>In water service the diaphragm sees three things that matter: chloride, sulphide and abrasion. Chloride decides whether 316L holds, sulphide decides whether it pits, and grit decides how long a thin diaphragm lasts.</p>
+<p>Thread type affects both sealing reliability and maintenance time. In plants where maintenance staff rotate, a connection that needs a specific sealant or a precise torque becomes a recurring leak. G1/2 and NPT1/2 are the practical choices, and having the same thread on every point in the plant matters more than which of the two is selected.</p>
+<p>Do not specify a flush-face or hygienic connection on a clean water line out of habit. It costs more, it is harder to seal, and it buys nothing where the medium carries no solids.</p>
+<h2>Signals, Supply and Enclosure Rating in Wet Areas</h2>
+<p>The output signal should match what the control system already accepts. Adding a signal converter to accommodate an unusual output adds a failure point and a calibration step, and in a wet well the converter is usually the part that dies first.</p>
+<p>Supply voltage tolerance matters in plants with long cable runs, where the voltage at the transmitter can be noticeably lower than at the panel. A 24 VDC two-wire loop over 200 m of thin cable can drop enough to make a marginal transmitter unreliable at the top of its range.</p>
+<p>Enclosure rating is where water plants differ from most other industries. IP65 is adequate for a dry pump house. It is not adequate for a wet well, a sump, or any point that gets hosed down during cleaning. There, IP68 with a sealed vented cable is the starting point rather than an upgrade.</p>
+<h2>SHC40 and SHC42 Specifications</h2>
+<table class="xp-spec">
+<caption>Key specifications, SHC40 Differential Pressure Transmitter</caption>
+<tbody>
+<tr>
+<th scope="row">Measuring range</th>
+<td>0 ~ 20 kPa &#8230; 5 MPa</td>
+</tr>
+<tr>
+<th scope="row">Pressure type</th>
+<td>Differential pressure</td>
+</tr>
+<tr>
+<th scope="row">Supply voltage</th>
+<td>24 VDC, 12 VDC</td>
+</tr>
+<tr>
+<th scope="row">Output signal</th>
+<td>4-20 mA, 1-5 V, 0-5 V, 0-10 V</td>
+</tr>
+<tr>
+<th scope="row">Accuracy</th>
+<td>0.1, 0.25, 0.5 %FS optional</td>
+</tr>
+<tr>
+<th scope="row">Compensation temperature</th>
+<td>-10 ~ 70 degC</td>
+</tr>
+<tr>
+<th scope="row">Working temperature</th>
+<td>-20 ~ 85 degC</td>
+</tr>
+<tr>
+<th scope="row">Process connection</th>
+<td>C1 M20x1.5 / C2 G1/2 / C3 NPT1/2</td>
+</tr>
+<tr>
+<th scope="row">Protection class</th>
+<td>IP65</td>
+</tr>
+<tr>
+<th scope="row">Wetted material</th>
+<td>304 SS thread, 316L SS sensor</td>
+</tr>
+<tr>
+<th scope="row">Long-term stability</th>
+<td>+/-0.2 %FS/year</td>
+</tr>
+<tr>
+<th scope="row">Overload capacity</th>
+<td>150 %FS</td>
+</tr>
+</tbody>
+</table>
+<p>The SHC42 micro differential transmitter covers the low end of the same plant: strainer and filter differentials, and level in a shallow wet well where a 20 kPa span is already more than the application needs.</p>
+<table class="xp-spec">
+<caption>Key specifications, SHC42 Micro Differential Pressure Transmitter</caption>
+<tbody>
+<tr>
+<th scope="row">Measuring range</th>
+<td>-100 kPa &#8230; 0~0.5 kPa &#8230; 600 kPa</td>
+</tr>
+<tr>
+<th scope="row">Pressure type</th>
+<td>Differential pressure</td>
+</tr>
+<tr>
+<th scope="row">Supply voltage</th>
+<td>24 VDC, 12 VDC</td>
+</tr>
+<tr>
+<th scope="row">Output signal</th>
+<td>4-20 mA, 1-5 V, 0-5 V, 0-10 V</td>
+</tr>
+<tr>
+<th scope="row">Accuracy</th>
+<td>0.5 %FS</td>
+</tr>
+<tr>
+<th scope="row">Compensation temperature</th>
+<td>0 ~ 50 degC</td>
+</tr>
+<tr>
+<th scope="row">Working temperature</th>
+<td>-10 ~ 60 degC</td>
+</tr>
+<tr>
+<th scope="row">Process connection</th>
+<td>C1 M10x1</td>
+</tr>
+<tr>
+<th scope="row">Protection class</th>
+<td>IP65</td>
+</tr>
+<tr>
+<th scope="row">Housing material</th>
+<td>Aluminium alloy</td>
+</tr>
+<tr>
+<th scope="row">Long-term stability</th>
+<td>+/-0.2 %FS/year</td>
+</tr>
+<tr>
+<th scope="row">Overload capacity</th>
+<td>150 %FS</td>
+</tr>
+</tbody>
+</table>
 <h2>Frequently Asked Questions</h2>
-<h3>What range should I choose if the working pressure fluctuates widely?</h3><p>Size the range on the highest repeatable peak, then confirm that the normal operating point still falls within the middle third of the span. If both conditions cannot be met, a transmitter with a wider turndown or a higher overpressure rating is the better answer than a compromise on either end.</p>
-<h3>Is a higher accuracy class always worth the extra cost?</h3><p>Only where the measured pressure is used for control or billing. For indication and alarm duty, long-term stability usually matters more than the accuracy figure printed on the certificate.</p>
-<h3>Should I specify the process connection before or after the diaphragm material?</h3><p>Material first. The connection can often be adapted with a fitting, but a diaphragm that is chemically wrong cannot be corrected without replacing the instrument.</p>
-<h2>Related Products</h2><ul class="xp-related">
+<h3>What range should I choose if the working pressure fluctuates widely?</h3>
+<p>Size the range on the highest repeatable peak, then confirm that the normal operating point still falls within the middle third of the span. If both conditions cannot be met, a transmitter with a higher overpressure rating is the better answer than a compromise at either end.</p>
+<h3>Is a higher accuracy class always worth the extra cost?</h3>
+<p>Only where the measured pressure is used for control or billing. For indication and alarm duty, long-term stability usually matters more than the accuracy figure printed on the certificate.</p>
+<h3>Should I specify the process connection before or after the diaphragm material?</h3>
+<p>Material first. The connection can often be adapted with a fitting, but a diaphragm that is chemically wrong cannot be corrected without replacing the instrument.</p>
+<h3>What protection class does a wet well actually need?</h3>
+<p>IP68 with a sealed vented cable. IP65 units are sold into sump duty regularly and fail regularly, because the gland is the first place water enters and the vent tube is the second. If the well floods above the instrument, only a fully sealed assembly survives.</p>
+<h3>Why does my submersible level reading drift upwards over time?</h3>
+<p>Almost always because the reference side has taken water. The vent tube is the only path to atmosphere, and once condensate or process water plugs it, the sensor measures against a trapped pressure instead of atmosphere and the reading climbs. Check the junction box and the cable end first, before suspecting the sensor.</p>
+<h2>Fault Finding in Water and Wastewater Service</h2>
+<table class="xp-spec">
+<caption>Fault finding, water and wastewater service</caption>
+<tbody>
+<tr>
+<th scope="row">Reading drifts high slowly</th>
+<td>Vent tube plugged or water in the reference line. Dry and re-terminate the vent; check the junction box position against the high-water line.</td>
+</tr>
+<tr>
+<th scope="row">Reading drifts low, no error</th>
+<td>Silt or grease blocking the sensing port. Remove and clean; a port that cannot be rodded out in place is the wrong design for raw sewage.</td>
+</tr>
+<tr>
+<th scope="row">Reading follows the pump</th>
+<td>Suction vortex reaching the sensing face, or a damping setting that is too low for the well volume. Reposition or increase damping before replacing the instrument.</td>
+</tr>
+<tr>
+<th scope="row">Output goes open circuit</th>
+<td>Diaphragm pitted through and process fluid in the sensor. Check sulphide level and material selection; a replacement of the same material will fail the same way.</td>
+</tr>
+<tr>
+<th scope="row">Sudden failure after a storm</th>
+<td>Surge on a long exposed cable run. Fit a surge arrester at the panel; replace the transmitter only after the arrester is in place.</td>
+</tr>
+</tbody>
+</table>
+<h2>Models for this service</h2>
+<ul class="xp-related">
 <li><a href="/product/shc40-differential-pressure-transmitter/">SHC40 Differential Pressure Transmitter</a> &mdash; The SHC40 differential pressure transmitter uses a diffused silicon differential pressure sensor as its measuring element. The body is a one-piece all-stainless.</li>
 <li><a href="/product/shc42-micro-differential-pressure-transmitter/">SHC42 Micro Differential Pressure Transmitter</a> &mdash; The SHC42 micro differential pressure transmitter is assembled from a diffused silicon differential pressure die. The housing is all aluminium alloy with two M10.</li>
+<li><a href="/product/shc-4t-submersible-level-transmitter/">SHC-4T Submersible Level Transmitter</a> &mdash; Submersible level transmitter for wet wells, sumps and boreholes, with a sealed vented cable for atmospheric reference.</li>
 </ul>
 <p>For technical selection assistance, contact XASHC at <a href="mailto:shc-sensor@foxmail.com">shc-sensor@foxmail.com</a> or +86 155 2928 3736.</p></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>

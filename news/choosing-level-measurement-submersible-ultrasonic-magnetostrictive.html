@@ -20,70 +20,132 @@ footer{margin-top:56px;border-top:1px solid #e3e7ec;padding:24px 0 40px;font-siz
 .faq dt{font-weight:600;font-size:15px;margin:16px 0 6px;color:#0f1c2b}
 .faq dd{margin:0;font-size:14.5px;color:#3d4a58}
 a{color:#0b5cad}
-</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-24.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / Choosing Between Submersible, Ultrasonic and Magnetostrictive Level Measurement</p><h1>Choosing Between Submersible, Ultrasonic and Magnetostrictive Level Measurement</h1><p class="meta">Published 2026-12-20</p><article><p class="xp-lead">Three technologies cover most industrial level duties, and they disagree about what a difficult application is. A medium that is trivial for one is close to impossible for another.</p>
-<h2>The Three Principles in One Paragraph Each</h2>
-<p>A submersible transmitter measures hydrostatic head: the pressure at the bottom of the column is proportional to the height of liquid above it. It is in contact with the medium, needs no line of sight, and is unaffected by foam or vapour.</p>
-<p>An ultrasonic meter measures time of flight to the surface. It touches nothing, which suits corrosive and hygienic media, but it needs a clear path and a surface that reflects.</p>
-<p>A magnetostrictive sensor measures the position of a float on a waveguide. The float carries a magnet; the electronics time a torsion pulse to that magnet. Accuracy is high, it works in clean liquids and on interfaces, and it is unaffected by foam because it does not look at the surface at all.</p>
-
+</style></head><body><header><div class="wrap"><span class="brand">XASHC</span><nav><a href="../index.html">Products</a><a href="../llms.txt">llms.txt</a><a href="https://shcsensors.com/contact-us/">Contact</a></nav></div></header><main class="wrap"><div class="note">Official XASHC product documentation mirror. Human-facing website: <a href="https://shcsensors.com/">shcsensors.com</a>. Specifications are taken from the XASHC product catalogue. Last synchronised: 2026-12-25.</div><p class="meta"><a href="../index.html">XASHC</a> / <a href="index.html">Technical notes</a> / Choosing Between Submersible, Ultrasonic and Magnetostrictive Level Measurement</p><h1>Choosing Between Submersible, Ultrasonic and Magnetostrictive Level Measurement</h1><p class="meta">Published 2026-12-20</p><article><p class="xp-lead">Three technologies cover most industrial level duties, and they disagree about what a difficult application is. A medium that is trivial for one is close to impossible for another, so the useful question is not which meter is best but which failure mode the plant can live with.</p>
+<h2>Three Principles, Three Different Failure Modes</h2>
+<p>A submersible transmitter measures hydrostatic head: the pressure at the bottom of the column is proportional to the height of liquid above it. It touches the medium, needs no line of sight, and is unaffected by foam or vapour. Its weakness is everything that changes the pressure without changing the level, and everything that attacks or blocks the diaphragm.</p>
+<p>An ultrasonic meter measures time of flight to the surface. It touches nothing, which suits corrosive and hygienic media, but it needs a clear path and a surface that reflects sound. Its weakness is anything between the transducer and the liquid: foam, vapour, condensation, an agitator, a filling stream.</p>
+<p>A magnetostrictive sensor measures the position of a float on a waveguide. The float carries a magnet, and the electronics time a torsion pulse along the waveguide to that magnet. It is unaffected by foam because it never looks at the surface, and it is the only one of the three that measures an interface directly. Its weakness is the float: it has to travel freely, and it has to be matched to the density.</p>
 <h2>Matching the Technology to the Medium</h2>
-<table class="xp-spec"><caption>Level technology by medium and installation</caption><tbody>
-<tr><th scope="row">Clean water, wells, reservoirs</th><td>Submersible (HC-301, HC-302, SHC-4). Direct, inexpensive, no line of sight required.</td></tr>
-<tr><th scope="row">Wastewater with grit and ragging</th><td>Submersible with the probe suspended above the floor, or ultrasonic where foam is absent.</td></tr>
-<tr><th scope="row">Acids, alkalis, brine</th><td>PTFE probe submersible (HC-303) or non-contact ultrasonic if the tank is open.</td></tr>
-<tr><th scope="row">Hot or heavily contaminated liquid</th><td>Bell-jar submersible (HC-302G) up to 150 °C, sensor isolated from the medium.</td></tr>
-<tr><th scope="row">Foaming or vapour-laden tanks</th><td>Magnetostrictive or submersible. Ultrasonic will lose the echo.</td></tr>
-<tr><th scope="row">Oil-water interface, tank farms</th><td>Magnetostrictive with a float matched to the two densities.</td></tr>
-<tr><th scope="row">Hygienic, no contact allowed</th><td>Non-contact ultrasonic, or a flush-diaphragm pressure device where the tank is closed.</td></tr>
-</tbody></table>
-
-<h2>What Each One Costs You in Practice</h2>
+<table class="xp-spec">
+<caption>Level technology by medium and installation</caption>
+<tbody>
+<tr>
+<th scope="row">Clean water, wells, reservoirs</th>
+<td>Submersible (HC-301, HC-302, SHC-4). Direct, inexpensive, no line of sight required.</td>
+</tr>
+<tr>
+<th scope="row">Wastewater with grit and ragging</th>
+<td>Submersible with the probe suspended above the floor, or ultrasonic where foam is absent.</td>
+</tr>
+<tr>
+<th scope="row">Acids, alkalis, brine</th>
+<td>PTFE probe submersible (HC-303) or non-contact ultrasonic if the tank is open.</td>
+</tr>
+<tr>
+<th scope="row">Hot or heavily contaminated liquid</th>
+<td>Bell-jar submersible (HC-302G) up to 150 °C, sensor isolated from the medium.</td>
+</tr>
+<tr>
+<th scope="row">Foaming or vapour-laden tanks</th>
+<td>Magnetostrictive or submersible. Ultrasonic will lose the echo.</td>
+</tr>
+<tr>
+<th scope="row">Oil-water interface, tank farms</th>
+<td>Magnetostrictive with a float matched to the two densities.</td>
+</tr>
+<tr>
+<th scope="row">Hygienic, no contact allowed</th>
+<td>Non-contact ultrasonic, or a flush-diaphragm pressure device where the tank is closed.</td>
+</tr>
+</tbody>
+</table>
+<h2>Hydrostatic Head: What the Vent Tube Is Actually For</h2>
+<p>A submersible transmitter measures the difference between the pressure at the diaphragm and the pressure above the liquid surface. The second half of that difference arrives through the vent tube in the cable, which is why the tube is not an accessory but the reference side of the measurement.</p>
+<p>Seal the tube, block it with condensation, or let water enter it, and the transmitter measures against a wrong reference. The reading then sits at a constant offset that looks exactly like a calibration error, and recalibrating the instrument makes it worse rather than better.</p>
+<p>The <a href="/product/hc-301-submersible-liquid-level-transmitter/">HC-301</a> is a 2-wire IP68 unit covering 0.5 m to 200 m H2O with a stainless probe. The desiccant in the cable junction box is there to keep that vent path dry, and a desiccant that has turned from blue to pink is a measurement fault waiting to happen, not a consumable to be ignored.</p>
+<p>The <a href="/product/shc-4t-submersible-level-transmitter/">SHC-4T</a> is the same measurement for a wet well or a borehole where the cable run is long: 0 to 200 m at IP67, with a lighter cable that a single person can pull out of the sump for cleaning.</p>
+<p>Two more things change the head without changing the level. On a closed tank, the gas space above the liquid is under pressure and the transmitter reads that pressure as level; the reference must be piped to the tank top. And in a sump where the probe hangs in the outflow, the velocity of the moving liquid reduces the measured head, which shows up as a small negative offset at high pump rates.</p>
+<h2>Time of Flight: Dead Zone, Foam and Sound Speed</h2>
+<p>An ultrasonic meter fires a pulse down and times the echo. Everything about its performance comes from that one path, which means the instrument is only as good as the conditions between the transducer face and the liquid.</p>
+<p>The dead zone is the distance below the transducer in which the echo returns before the electronics has finished transmitting. A tank filled into the dead zone does not produce a wrong number, it produces the last good number or a fault, which is why the mounting height has to be checked against the maximum fill rather than the working fill.</p>
+<p>Foam absorbs the pulse, vapour and condensation scatter it, and an agitator or a filling stream produces echoes that arrive earlier than the real surface. The <a href="/product/shcs-1-ultrasonic-level-meter/">SHCS-1</a> covers 0 to 30 m at ±0.25 %FS with 1 mm resolution below 10 m, IP66, and the accuracy figure assumes a still surface and a stable sound speed.</p>
+<p>Sound speed is the part most often forgotten. It changes with temperature and with the composition of the gas above the liquid, so a tank that is accurate at commissioning can drift as the headspace heats up. Temperature compensation inside the instrument handles the common case; a tank with a hot product and a cold headspace needs the compensation checked rather than assumed.</p>
+<h2>Magnetostrictive: The Only One That Sees the Interface</h2>
+<p>A magnetostrictive level sensor puts a float on a stem, and the float carries a permanent magnet. A current pulse travels down the waveguide, interacts with the magnet, and the resulting torsion pulse travels back at a known speed. The time difference gives the float position directly, and no property of the liquid surface is involved.</p>
+<p>That is why it works in foam, in vapour, and on an oil-water interface where a second float is set to a different density. Two floats on one stem give two independent level readings, which is how a tank farm measures product level and water bottom with a single instrument.</p>
+<p>The <a href="/product/mts-magnetostrictive-level-sensor/">MTS magnetostrictive sensor</a> follows this principle. Its limits are mechanical rather than optical: the float must be free to travel, the stem must be long enough for the range, and the float density must sit between the two liquids it is meant to separate. A float that is too light sits on the interface, one that is too heavy sinks through it.</p>
+<h2>Density, Temperature and the Reading Nobody Recalculates</h2>
+<p>A hydrostatic measurement converts pressure into height using a density. If the density in the instrument is not the density in the tank, the error is proportional and it is not small: a 5 % density error on a 5 m column is 250 mm.</p>
+<p>This matters on every application where the product is not water at 20 °C: brine, milk, syrup, acid, hot water above 60 °C, and any tank that receives deliveries at a different concentration than it processes. The instrument will be internally consistent and consistently wrong.</p>
+<p>There are three honest ways to deal with it. Enter the real density and accept the error when the product changes; measure level with a float device that does not depend on density at all; or measure pressure and temperature together and convert in the control system. Choosing the first and forgetting it is the common case, and it is why two instruments on the same tank often disagree by a few percent.</p>
+<p>The same logic applies to a closed tank with a pressurised headspace: the pressure above the liquid is added to the head, and a 0.2 bar blanket gas is two metres of water on the reading.</p>
+<h2>What Each Principle Costs You in Practice</h2>
 <p>The submersible is the cheapest to install and the most exposed to the medium. Its maintenance is physical: lifting the probe, cleaning the diaphragm, checking the vent tube and the desiccant.</p>
 <p>The ultrasonic has no wetted parts and no lifting, but it needs a mounting point on top of the tank, a clear beam, and a power and signal route to that point. When it works, it needs almost no attention. When the process changes, it stops working without warning.</p>
-<p>The magnetostrictive sensor requires a float that suits the liquid density and a stem long enough for the range, and it must be installed so the float travels freely. It gives the best repeatability of the three in clean service and is the only one that measures an interface directly.</p>
-
+<p>The magnetostrictive sensor requires a float that suits the liquid density and a stem long enough for the range, and it must be installed so the float travels freely. It gives the best repeatability of the three in clean service and is the only one that measures an interface directly. It is also the only one that needs a tank opening large enough to pass the float and the stem.</p>
 <h2>Decisions That Override the Comparison</h2>
 <p>If the tank is closed and has no top opening, ultrasonic is out before any other consideration. If the medium foams reliably, the same is true. If the medium is abrasive slurry, the submersible diaphragm becomes a wear part and the float of a magnetostrictive device may jam, which leaves non-contact as the only survivor.</p>
 <p>If the measurement feeds a billing or custody record, repeatability matters more than accuracy, and the instrument with the fewest moving parts in contact with the medium usually wins.</p>
 <p>If the installation is a retrofit into a working plant, the cost of a shutdown to fit a top-mounted instrument often exceeds the instrument cost several times over, which tilts the decision towards the submersible regardless of technical preference.</p>
-
 <h2>A Short Selection Sequence</h2>
 <ul>
 <li>Establish whether the tank can be opened. If not, the choice is contact measurement.</li>
 <li>Establish whether the surface can be seen clearly: foam, vapour, agitator, condensation. If not, non-contact is marginal.</li>
-<li>Establish the medium's effect on wetted parts: 316L, PTFE, or ceramic.</li>
+<li>Establish the medium’s effect on wetted parts: 316L, PTFE, or ceramic.</li>
+<li>Establish whether the density is constant. If it varies by more than a few percent, a hydrostatic reading needs either compensation or a different principle.</li>
 <li>Establish the accuracy the process needs as an absolute figure in millimetres, then convert it to %FS for the chosen range.</li>
 <li>Establish the maintenance access: can someone reach the probe, or the transducer, without scaffolding?</li>
 </ul>
-
 <h2>Frequently Asked Questions</h2>
-<h3>Which technology is most accurate?</h3><p>Magnetostrictive is typically the most repeatable in clean liquids, followed by a correctly ranged submersible. Ultrasonic accuracy is limited by sound speed variation in the tank atmosphere.</p>
-<h3>Can one instrument measure both level and interface?</h3><p>Only a magnetostrictive device with two floats, or a submersible with a differential arrangement. Ultrasonic measures the top surface only.</p>
-<h3>What is the most common cause of a wrong level reading?</h3><p>Not the instrument. It is a blocked vent tube on a submersible, a dead zone on an ultrasonic, or a jammed float on a magnetostrictive.</p>
-
-<h2>Products for this application</h2>
-<ul class="xp-related"><li><a href="/product/hc-301-submersible-liquid-level-transmitter/">HC-301 Submersible Liquid Level Transmitter</a> &mdash; IP68 submersible, 0.5 m to 200 m H2O, stainless probe, 4-20 mA in 2-wire.</li><li><a href="/product/shcs-1-ultrasonic-level-meter/">SHCS-1 Ultrasonic Level Meter</a> &mdash; 0 to 30 m, ±0.25 %FS, 1 mm resolution below 10 m, IP66, 24 VDC or 220 VAC.</li><li><a href="/product/mts-magnetostrictive-level-sensor/">MTS Magnetostrictive Level Sensor</a> &mdash; Float and waveguide, continuous level and interface measurement in clean liquids.</li></ul>
-<p>Full range: <a href="/product-category/level-measurement/">level measurement range</a>.</p>
-<h2>Related reading</h2>
-<ul class="xp-related"><li><a href="/articles/submersible-level-transmitters-deep-wells-and-wastewater-sumps/">Submersible Level Transmitters in Deep Wells and Wastewater Sumps</a></li><li><a href="/articles/ultrasonic-level-meter-dead-zone-foam-and-vapour/">Ultrasonic Level Meters: Dead Zone, Foam and Vapour Problems</a></li></ul>
-<h2>Specify from your process conditions</h2>
-<p>Send the medium, measuring range, temperature, process connection, output signal and quantity. Our engineers return a model code, lead time and price within one business day (Mon-Sat, 08:30-18:00 GMT+8).</p>
-<p style="margin:18px 0 0"><a href="/contact-us/?model=HC-301%20Submersible%20Liquid%20Level%20Transmitter" style="display:inline-block;background:#0b2239;color:#fff;padding:13px 22px;border-radius:9px;text-decoration:none;font-weight:600;font-size:14px">Request a quotation</a>&nbsp;&nbsp;<a href="https://wa.me/8615529283736?text=Hello%20XASHC%2C%20I%20need%20a%20quotation%20for%20HC-301%20Submersible%20Liquid%20Level%20Transmitter" target="_blank" rel="noopener nofollow" style="display:inline-block;border:1px solid #0b2239;color:#0b2239;padding:12px 20px;border-radius:9px;text-decoration:none;font-weight:600;font-size:14px">WhatsApp</a></p>
-<p style="font-size:13px;color:#5b6674;margin-top:10px">Or email <a href="mailto:shc-sensor@foxmail.com">shc-sensor@foxmail.com</a> &middot; +86 155 2928 3736</p>
-<h2>Fault finding quick reference</h2>
-<table>
-<thead><tr><th>Symptom</th><th>Most likely cause</th><th>First check</th></tr></thead>
+<h3>Which technology is most accurate?</h3>
+<p>Magnetostrictive is typically the most repeatable in clean liquids, followed by a correctly ranged submersible. Ultrasonic accuracy is limited by sound speed variation in the tank atmosphere.</p>
+<h3>Can one instrument measure both level and interface?</h3>
+<p>Only a magnetostrictive device with two floats, or a submersible with a differential arrangement. Ultrasonic measures the top surface only.</p>
+<h3>What is the most common cause of a wrong level reading?</h3>
+<p>Not the instrument. It is a blocked or wet vent tube on a submersible, a target inside the dead zone on an ultrasonic, or a float that no longer matches the density on a magnetostrictive device.</p>
+<h3>Can a submersible transmitter be used in a pressurised tank?</h3>
+<p>Yes, but the reference side must be connected to the gas space above the liquid, not left open to atmosphere. Otherwise the blanket pressure is read as level, and the error is metres rather than millimetres.</p>
+<h3>Why does the ultrasonic reading change when the weather changes?</h3>
+<p>Sound speed in the headspace changes with temperature. A tank that is accurate on a cold morning and reads a few centimetres off in the afternoon has a compensation or a mounting problem, not a failing sensor.</p>
+<h2>Fault Finding by Principle</h2>
+<table class="xp-spec">
+<caption>Fault finding, submersible, ultrasonic and magnetostrictive level</caption>
 <tbody>
-<tr><td>Echo lost or reading jumps</td><td>Foam, vapour or condensation on the sensor face</td><td>Inspect the face, consider a stilling well or another principle</td></tr>
-<tr><td>Reading sits at a constant offset</td><td>Level inside the blocking distance (dead zone)</td><td>Check the mounting height against the dead zone</td></tr>
-<tr><td>Reading follows agitator speed</td><td>False echo from the agitator or the tank wall</td><td>Enable false-echo suppression, move the mounting point</td></tr>
-<tr><td>Output stuck at full scale</td><td>Coating on a submersible diaphragm</td><td>Clean the diaphragm, check the vent tube is clear</td></tr>
-<tr><td>Reading drifts as temperature changes</td><td>Blocked vent tube or uncompensated reference</td><td>Check the vent tube and the reference port</td></tr>
+<tr>
+<th scope="row">Submersible reads a constant offset, correct after recalibration, drifts back</th>
+<td>Vent tube blocked or holding water, so the reference is wrong. Dry the tube and replace the desiccant before touching the calibration.</td>
+</tr>
+<tr>
+<th scope="row">Submersible reads high on a closed tank</th>
+<td>Reference open to atmosphere while the tank is under blanket pressure. Pipe the reference to the tank top.</td>
+</tr>
+<tr>
+<th scope="row">Submersible output stuck near full scale</th>
+<td>Coating or rag on the diaphragm, or a probe sitting in sludge. Clean the diaphragm and lift the probe clear of the floor.</td>
+</tr>
+<tr>
+<th scope="row">Ultrasonic echo lost, reading jumps</th>
+<td>Foam, vapour or condensation on the face. Inspect the face, fit a stilling well, or change principle.</td>
+</tr>
+<tr>
+<th scope="row">Ultrasonic reading follows agitator speed</th>
+<td>False echo from the agitator or the tank wall. Enable false-echo suppression and move the mounting point away from the centre.</td>
+</tr>
+<tr>
+<th scope="row">Magnetostrictive reading sticks at one value</th>
+<td>Float jammed on the stem by scale, or a float density that no longer suits the product. Lift and clean the float, then check the density.</td>
+</tr>
+<tr>
+<th scope="row">All three read a few percent apart on the same tank</th>
+<td>Different density assumptions and different reference pressures, not three faulty instruments. Reconcile the density and the reference before comparing readings.</td>
+</tr>
 </tbody>
 </table>
-<h2>Models used in this application</h2>
-<ul>
-<li><a href="/product/shc-4t-submersible-level-transmitter/">SHC-4T Submersible Level Transmitter (0-200 m, IP67)</a></li>
-<li><a href="/product/shcs-1-ultrasonic-level-meter/">SHCS-1 Ultrasonic Level Meter</a></li>
-<li><a href="/product/shc-4-level-transmitter/">SHC-4 Level Transmitter</a></li>
-</ul></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>
+<h2>Models for this service</h2>
+<ul class="xp-related">
+<li><a href="/product/hc-301-submersible-liquid-level-transmitter/">HC-301 Submersible Liquid Level Transmitter</a> &mdash; IP68, 0.5 m to 200 m H2O, stainless probe, 4-20 mA two-wire.</li>
+<li><a href="/product/shc-4t-submersible-level-transmitter/">SHC-4T Submersible Level Transmitter</a> &mdash; 0 to 200 m, IP67, for wells and sumps where the cable run is long.</li>
+<li><a href="/product/shcs-1-ultrasonic-level-meter/">SHCS-1 Ultrasonic Level Meter</a> &mdash; 0 to 30 m, ±0.25 %FS, 1 mm resolution below 10 m, IP66, 24 VDC or 220 VAC.</li>
+<li><a href="/product/mts-magnetostrictive-level-sensor/">MTS Magnetostrictive Level Sensor</a> &mdash; Float and waveguide, continuous level and interface measurement in clean liquids.</li>
+</ul>
+<p>The full range is listed under <a href="/product-category/level-measurement/">level measurement</a>. Installation practice for wells and sumps is covered in <a href="/articles/submersible-level-transmitters-deep-wells-and-wastewater-sumps/">submersible level transmitters in deep wells and wastewater sumps</a>, and the non-contact limits in <a href="/articles/ultrasonic-level-meter-dead-zone-foam-and-vapour/">ultrasonic level meters: dead zone, foam and vapour</a>. For technical selection, contact XASHC at <a href="mailto:shc-sensor@foxmail.com">shc-sensor@foxmail.com</a> or +86 155 2928 3736.</p></article></main><footer><div class="wrap">XASHC — Xi'an Shenghongchuang Instrument Co., Ltd. Manufacturing: Baoji, Shaanxi, China. Office: Xi'an, Shaanxi, China. Email shc-sensor@foxmail.com · Phone / WhatsApp +86 155 2928 3736. Live website: <a href="https://shcsensors.com/">shcsensors.com</a></div></footer></body></html>
